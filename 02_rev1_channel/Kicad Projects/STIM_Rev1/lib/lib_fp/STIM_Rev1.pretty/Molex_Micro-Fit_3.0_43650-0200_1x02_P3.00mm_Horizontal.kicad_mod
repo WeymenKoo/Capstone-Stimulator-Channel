@@ -249,15 +249,15 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
+	(model "${KIPRJMOD}/lib/3d_models/Molex_Micro-Fit_3.0_43650-0203.step"
 		(offset
-			(xyz 0 0 0)
-		)
+				(xyz 1.5 -0.98 0)
+			)
 		(scale
-			(xyz 1 1 1)
-		)
+				(xyz 1 1 1)
+			)
 		(rotate
-			(xyz 0 0 0)
-		)
+				(xyz 0 0 0)
+			)
 	)
 )
