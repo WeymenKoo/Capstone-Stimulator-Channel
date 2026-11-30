@@ -14,3 +14,6 @@ fp-info-cache
 # OS / editor
 .DS_Store
 ~$*.xlsx
+
+# Local dated backups made before each scripted board edit (about 1 GB, kept on the design PC only)
+_backup_*/

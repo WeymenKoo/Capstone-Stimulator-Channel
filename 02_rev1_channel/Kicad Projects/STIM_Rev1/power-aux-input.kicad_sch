@@ -16,164 +16,6 @@
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
-		(symbol "STIM_Rev1:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "STIM_Rev1:+12V"
 			(power global)
 			(pin_numbers
@@ -581,6 +423,164 @@
 					(at 0 -3.81 90)
 					(length 2.794)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1702,6 +1702,145 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 27.94 43.18)
+		(end 158.75 99.06)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aa900a83-5084-5056-88cc-66e0088d99cc")
+	)
+	(rectangle
+		(start 165.1 43.18)
+		(end 271.78 95.25)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d611bc91-e98a-50df-a16b-47e669500d78")
+	)
+	(rectangle
+		(start 27.94 109.22)
+		(end 158.75 134.62)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "eb1aa7c8-7333-53c9-b5fc-f0d0445bb5a3")
+	)
+	(text "ISOLATION BARRIER (7.0 mm rule)"
+		(exclude_from_sim no)
+		(at 105.41 95.25 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "19113318-e5af-5edb-b2b0-86113db14dfd")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 166.37 41.91 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "316531cc-4998-5fa7-8bf8-8083e93d8897")
+	)
+	(text "A  VBAT input and isolated +/-12 V (U1)"
+		(exclude_from_sim no)
+		(at 29.21 41.91 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "492efd04-5b17-5325-9b99-69ec15ecea3b")
+	)
+	(text "Aux Input & Isolated +/-12 V"
+		(exclude_from_sim no)
+		(at 148.5 22.86 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 7 7)
+				(thickness 1.4)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "8d48d2d8-7cab-5217-a82e-a940e6b3ea01")
+	)
+	(text "B  ISO_GND test loops (scope and DMM ground clips)"
+		(exclude_from_sim no)
+		(at 29.21 107.95 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3411b92-1d30-5480-b5e5-75c5d11f2fbf")
+	)
+	(text "Board side (ISO_GND)"
+		(exclude_from_sim no)
+		(at 109.22 50.8 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc32099a-2694-5cc3-9112-7fd34797b738")
+	)
+	(text "FPGA side (GND)"
+		(exclude_from_sim no)
+		(at 45.72 50.8 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3c52d4b-578d-5364-bd0b-957f1b230435")
+	)
 	(text_box "LAYOUT NOTE L1:\n• J2 and C3 on the FPGA island; U1 straddles the barrier (pins 1-3 FPGA side, 5-8 board side)\n• Pads 3 / 5 are 3.28 mm apart: own rule in the .kicad_dru"
 		(exclude_from_sim no)
 		(at 171.45 78.74 0)
@@ -1750,7 +1889,7 @@
 		)
 		(uuid "a0e5c39c-bfe7-4c0a-95d5-8ad4d4c3e4cc")
 	)
-	(text_box "DESIGN NOTE D2:\n• J2 Micro-Fit 3.0 43650-0203, keyed (VBAT 9-12.6 V); check the -0203 pegs against the 43650-0200 footprint"
+	(text_box "DESIGN NOTE D2:\n• J2 Micro-Fit 3.0 43650-0203, keyed (VBAT 9-12.6 V); footprint is the vendor land pattern for -0203 (two 2.46 mm clip holes)"
 		(exclude_from_sim no)
 		(at 171.45 66.04 0)
 		(size 92.71 11.43)
@@ -1773,6 +1912,335 @@
 			(justify left top)
 		)
 		(uuid "ea18c500-7e71-41af-827e-7e30256bd426")
+	)
+	(junction
+		(at 55.88 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57dd45f1-2017-586a-b793-fb60806eebd8")
+	)
+	(junction
+		(at 83.82 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6151bd9a-5bad-5dab-a08d-2fde93c8c053")
+	)
+	(junction
+		(at 73.66 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f078c8c-c940-576e-8322-f94ac26f8598")
+	)
+	(junction
+		(at 73.66 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4e80fe5-9358-564f-8db1-91f894027255")
+	)
+	(junction
+		(at 63.5 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac055d29-5b1a-511b-bac8-7fef828b3383")
+	)
+	(no_connect
+		(at 93.98 68.58)
+		(uuid "42c3a539-040e-5859-a0ce-ac488349614a")
+	)
+	(wire
+		(pts
+			(xy 45.72 66.04) (xy 63.5 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01fd59d3-4b22-51ac-939f-aa63e25b9507")
+	)
+	(wire
+		(pts
+			(xy 83.82 66.04) (xy 93.98 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02bd80f2-d255-5a22-ab4b-a5eebf49f2d4")
+	)
+	(wire
+		(pts
+			(xy 73.66 78.74) (xy 88.9 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0449de3c-b4c5-5f32-aa51-b89a0df08f83")
+	)
+	(polyline
+		(pts
+			(xy 104.14 50.8) (xy 104.14 96.52)
+		)
+		(stroke
+			(width 0.5)
+			(type dash)
+			(color 255 0 0 1)
+		)
+		(uuid "1c06a776-408c-5e7c-b032-72c96eca25b1")
+	)
+	(wire
+		(pts
+			(xy 109.22 119.38) (xy 109.22 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bf148d8-3434-5886-90c1-a2c2aa782976")
+	)
+	(wire
+		(pts
+			(xy 40.64 119.38) (xy 40.64 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8b925d-ad28-5a78-bbad-b373160f35e8")
+	)
+	(wire
+		(pts
+			(xy 55.88 68.58) (xy 55.88 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3708bb54-26db-5cb4-a391-dfd157f2b7a5")
+	)
+	(wire
+		(pts
+			(xy 88.9 78.74) (xy 88.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "384b2cfb-75c9-554c-af48-6ae8f53b0e47")
+	)
+	(wire
+		(pts
+			(xy 132.08 119.38) (xy 132.08 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d3f5998-ed50-50b8-829b-c98556d5b3be")
+	)
+	(wire
+		(pts
+			(xy 127 68.58) (xy 127 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75aeb394-5f58-51be-b915-128b59ce9949")
+	)
+	(wire
+		(pts
+			(xy 88.9 71.12) (xy 93.98 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85c67a7f-46cb-510d-aef1-d698dd47c3b6")
+	)
+	(wire
+		(pts
+			(xy 116.84 85.09) (xy 134.62 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4843bca-1ddf-5e37-9311-872a4bb0e18d")
+	)
+	(wire
+		(pts
+			(xy 73.66 66.04) (xy 83.82 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a96bf202-9ba6-5f33-b5f6-bfb29721898e")
+	)
+	(wire
+		(pts
+			(xy 73.66 66.04) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abdb0a7a-6965-5c85-a5c3-4146df45cdeb")
+	)
+	(wire
+		(pts
+			(xy 73.66 76.2) (xy 73.66 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b80d6d30-a463-5fa4-aee8-f2da30323bee")
+	)
+	(wire
+		(pts
+			(xy 114.3 71.12) (xy 116.84 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9df2be0-296a-507b-a38a-fc88de4a4bcb")
+	)
+	(wire
+		(pts
+			(xy 55.88 78.74) (xy 73.66 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c00674d0-2e5a-5e0b-9e1d-b99a12e45779")
+	)
+	(wire
+		(pts
+			(xy 63.5 66.04) (xy 63.5 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5d302d2-2cff-566a-a508-e964c9e001a8")
+	)
+	(wire
+		(pts
+			(xy 114.3 68.58) (xy 127 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6e3c6d1-d0be-55f1-bddc-eab66e0d791d")
+	)
+	(wire
+		(pts
+			(xy 63.5 66.04) (xy 73.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce819809-da10-5122-a050-f96863ef400f")
+	)
+	(wire
+		(pts
+			(xy 114.3 66.04) (xy 134.62 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cef267bb-60a0-535f-928a-eff32bb2cf60")
+	)
+	(wire
+		(pts
+			(xy 86.36 119.38) (xy 86.36 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daeea1f7-c9d5-5a86-9a76-79748d9a4b85")
+	)
+	(wire
+		(pts
+			(xy 83.82 66.04) (xy 83.82 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5a3d7e4-e446-5749-a5df-a417b166fb71")
+	)
+	(wire
+		(pts
+			(xy 116.84 71.12) (xy 116.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f101f26a-c634-50fb-a9b3-8e0c001ee46f")
+	)
+	(wire
+		(pts
+			(xy 55.88 78.74) (xy 55.88 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3554202-4755-5296-803a-05fea8839b82")
+	)
+	(wire
+		(pts
+			(xy 63.5 119.38) (xy 63.5 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f70e530a-1caa-59e1-bbdc-d764a03d7431")
+	)
+	(wire
+		(pts
+			(xy 45.72 68.58) (xy 55.88 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb7b4a65-d090-5707-a249-b0421ba50cae")
+	)
+	(hierarchical_label "+12V"
+		(shape passive)
+		(at 134.62 66.04 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "199b391a-7a86-596c-a4ce-5df7520f548b")
+	)
+	(hierarchical_label "-12V"
+		(shape passive)
+		(at 134.62 85.09 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "724b612c-b17a-54ea-a22e-1b3d1f1c9162")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:VBAT")
@@ -2346,7 +2814,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "8038b5f1-8f19-4b29-8c09-0c48c31f6205")
 		(property "Reference" "TP3"
 			(at 41.91 113.665 0)
@@ -2520,10 +2988,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "90a63a30-09a9-489f-be24-0c432d848d2b")
 		(property "Reference" "J2"
 			(at 40.64 60.96 0)
@@ -2547,7 +3015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "STIM_Rev1:Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal"
+		(property "Footprint" "STIM_Rev1:Molex_Micro-Fit_3.0_43650-0203_1x02_P3.00mm_Horizontal"
 			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2642,7 +3110,7 @@
 				)
 			)
 		)
-		(property "Alternate" "43650-0200 (KiCad footprint used; check the -0203 pegs / locks against the Molex drawing)"
+		(property "Alternate" "43650-0200 needs a different footprint (single 3.0 mm centre peg hole)"
 			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2754,10 +3222,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b9bb245c-b966-5ba6-a023-14737cb9fb55")
 		(property "Reference" "TP6"
 			(at 87.63 113.665 0)
@@ -2849,10 +3317,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d652204c-378a-5ee0-a98b-a2f2fac98e18")
 		(property "Reference" "TP7"
 			(at 110.49 113.665 0)
@@ -2944,10 +3412,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e043b512-8d39-505d-acb2-cffc6419c011")
 		(property "Reference" "TP8"
 			(at 133.35 113.665 0)
@@ -3230,7 +3698,7 @@
 			)
 		)
 		(property "Value" "10u X5R 25V 0805"
-			(at 71.12 73.66 0)
+			(at 73.66 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3238,7 +3706,6 @@
 					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0805_2012Metric"
@@ -3384,7 +3851,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "eb898710-bc9c-46b8-b99e-7731f1e5cbbc")
 		(property "Reference" "TP4"
 			(at 64.77 113.665 0)
@@ -3469,468 +3936,5 @@
 				)
 			)
 		)
-	)
-	(text "Aux Input & Isolated +/-12 V"
-		(exclude_from_sim no)
-		(at 148.5 22.86 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 6 6)
-				(thickness 0.9)
-				(bold yes)
-				(color 132 0 0 1)
-			)
-		)
-		(uuid "8d48d2d8-7cab-5217-a82e-a940e6b3ea01")
-	)
-	(wire
-		(pts
-			(xy 45.72 66.04) (xy 63.5 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01fd59d3-4b22-51ac-939f-aa63e25b9507")
-	)
-	(wire
-		(pts
-			(xy 63.5 66.04) (xy 73.66 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce819809-da10-5122-a050-f96863ef400f")
-	)
-	(wire
-		(pts
-			(xy 73.66 66.04) (xy 83.82 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a96bf202-9ba6-5f33-b5f6-bfb29721898e")
-	)
-	(wire
-		(pts
-			(xy 83.82 66.04) (xy 93.98 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02bd80f2-d255-5a22-ab4b-a5eebf49f2d4")
-	)
-	(wire
-		(pts
-			(xy 63.5 66.04) (xy 63.5 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5d302d2-2cff-566a-a508-e964c9e001a8")
-	)
-	(wire
-		(pts
-			(xy 83.82 66.04) (xy 83.82 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5a3d7e4-e446-5749-a5df-a417b166fb71")
-	)
-	(wire
-		(pts
-			(xy 73.66 66.04) (xy 73.66 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abdb0a7a-6965-5c85-a5c3-4146df45cdeb")
-	)
-	(wire
-		(pts
-			(xy 45.72 68.58) (xy 55.88 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb7b4a65-d090-5707-a249-b0421ba50cae")
-	)
-	(wire
-		(pts
-			(xy 55.88 68.58) (xy 55.88 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3708bb54-26db-5cb4-a391-dfd157f2b7a5")
-	)
-	(wire
-		(pts
-			(xy 55.88 78.74) (xy 73.66 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c00674d0-2e5a-5e0b-9e1d-b99a12e45779")
-	)
-	(wire
-		(pts
-			(xy 73.66 78.74) (xy 88.9 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0449de3c-b4c5-5f32-aa51-b89a0df08f83")
-	)
-	(wire
-		(pts
-			(xy 88.9 78.74) (xy 88.9 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "384b2cfb-75c9-554c-af48-6ae8f53b0e47")
-	)
-	(wire
-		(pts
-			(xy 88.9 71.12) (xy 93.98 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85c67a7f-46cb-510d-aef1-d698dd47c3b6")
-	)
-	(wire
-		(pts
-			(xy 55.88 78.74) (xy 55.88 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3554202-4755-5296-803a-05fea8839b82")
-	)
-	(wire
-		(pts
-			(xy 73.66 76.2) (xy 73.66 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b80d6d30-a463-5fa4-aee8-f2da30323bee")
-	)
-	(wire
-		(pts
-			(xy 114.3 66.04) (xy 134.62 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef267bb-60a0-535f-928a-eff32bb2cf60")
-	)
-	(hierarchical_label "+12V"
-		(shape passive)
-		(at 134.62 66.04 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "199b391a-7a86-596c-a4ce-5df7520f548b")
-	)
-	(wire
-		(pts
-			(xy 114.3 68.58) (xy 127 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6e3c6d1-d0be-55f1-bddc-eab66e0d791d")
-	)
-	(wire
-		(pts
-			(xy 127 68.58) (xy 127 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75aeb394-5f58-51be-b915-128b59ce9949")
-	)
-	(wire
-		(pts
-			(xy 114.3 71.12) (xy 116.84 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9df2be0-296a-507b-a38a-fc88de4a4bcb")
-	)
-	(wire
-		(pts
-			(xy 116.84 71.12) (xy 116.84 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f101f26a-c634-50fb-a9b3-8e0c001ee46f")
-	)
-	(wire
-		(pts
-			(xy 116.84 85.09) (xy 134.62 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4843bca-1ddf-5e37-9311-872a4bb0e18d")
-	)
-	(hierarchical_label "-12V"
-		(shape passive)
-		(at 134.62 85.09 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "724b612c-b17a-54ea-a22e-1b3d1f1c9162")
-	)
-	(no_connect
-		(at 93.98 68.58)
-		(uuid "42c3a539-040e-5859-a0ce-ac488349614a")
-	)
-	(polyline
-		(pts
-			(xy 104.14 50.8) (xy 104.14 96.52)
-		)
-		(stroke
-			(width 0.5)
-			(type dash)
-			(color 255 0 0 1)
-		)
-		(uuid "1c06a776-408c-5e7c-b032-72c96eca25b1")
-	)
-	(text "ISOLATION BARRIER (7.0 mm rule)"
-		(exclude_from_sim no)
-		(at 105.41 95.25 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "19113318-e5af-5edb-b2b0-86113db14dfd")
-	)
-	(text "FPGA side (GND)"
-		(exclude_from_sim no)
-		(at 45.72 50.8 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3c52d4b-578d-5364-bd0b-957f1b230435")
-	)
-	(text "Board side (ISO_GND)"
-		(exclude_from_sim no)
-		(at 109.22 50.8 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc32099a-2694-5cc3-9112-7fd34797b738")
-	)
-	(rectangle
-		(start 27.94 43.18)
-		(end 158.75 99.06)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "aa900a83-5084-5056-88cc-66e0088d99cc")
-	)
-	(text "A  VBAT input and isolated +/-12 V (U1)"
-		(exclude_from_sim no)
-		(at 29.21 41.91 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.5 2.5)
-				(thickness 0.375)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "492efd04-5b17-5325-9b99-69ec15ecea3b")
-	)
-	(wire
-		(pts
-			(xy 40.64 119.38) (xy 40.64 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e8b925d-ad28-5a78-bbad-b373160f35e8")
-	)
-	(wire
-		(pts
-			(xy 63.5 119.38) (xy 63.5 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f70e530a-1caa-59e1-bbdc-d764a03d7431")
-	)
-	(wire
-		(pts
-			(xy 86.36 119.38) (xy 86.36 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "daeea1f7-c9d5-5a86-9a76-79748d9a4b85")
-	)
-	(wire
-		(pts
-			(xy 109.22 119.38) (xy 109.22 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bf148d8-3434-5886-90c1-a2c2aa782976")
-	)
-	(wire
-		(pts
-			(xy 132.08 119.38) (xy 132.08 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d3f5998-ed50-50b8-829b-c98556d5b3be")
-	)
-	(rectangle
-		(start 27.94 109.22)
-		(end 158.75 134.62)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "eb1aa7c8-7333-53c9-b5fc-f0d0445bb5a3")
-	)
-	(text "B  ISO_GND test loops (scope and DMM ground clips)"
-		(exclude_from_sim no)
-		(at 29.21 107.95 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.5 2.5)
-				(thickness 0.375)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "b3411b92-1d30-5480-b5e5-75c5d11f2fbf")
-	)
-	(rectangle
-		(start 165.1 43.18)
-		(end 271.78 95.25)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d611bc91-e98a-50df-a16b-47e669500d78")
-	)
-	(text "Notes"
-		(exclude_from_sim no)
-		(at 166.37 41.91 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.5 2.5)
-				(thickness 0.375)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "316531cc-4998-5fa7-8bf8-8083e93d8897")
-	)
-	(junction
-		(at 63.5 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac055d29-5b1a-511b-bac8-7fef828b3383")
-	)
-	(junction
-		(at 73.66 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8f078c8c-c940-576e-8322-f94ac26f8598")
-	)
-	(junction
-		(at 83.82 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6151bd9a-5bad-5dab-a08d-2fde93c8c053")
-	)
-	(junction
-		(at 55.88 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57dd45f1-2017-586a-b793-fb60806eebd8")
-	)
-	(junction
-		(at 73.66 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a4e80fe5-9358-564f-8db1-91f894027255")
 	)
 )

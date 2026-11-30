@@ -419,15 +419,15 @@
 		(uuid "aea8329d-4f69-42dc-9a6d-41ad1a67aa94")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector.3dshapes/CalTest_CT3151.step"
+	(model "${KIPRJMOD}/lib/3d_models/CalTest_CT3151_Black.step"
 		(offset
-			(xyz 0 0 0)
-		)
+				(xyz 2.63 -2.54 0)
+			)
 		(scale
-			(xyz 1 1 1)
-		)
+				(xyz 1 1 1)
+			)
 		(rotate
-			(xyz 0 0 0)
-		)
+				(xyz 90 180 -90)
+			)
 	)
 )

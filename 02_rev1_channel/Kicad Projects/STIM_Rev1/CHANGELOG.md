@@ -6,6 +6,53 @@ All notable changes to the STIM Rev 1 channel KiCad project. Format: [Keep a Cha
 
 Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (decision D-H). Netlist checked against the 2.0.0-dev capture: only the nets listed here change.
 
+### Changed (2.1.0-dev, 2026-11-27 c, one enable for all channels, 1x15 test header, FPGA pin table, breakouts)
+
+- One enable. The FPGA is out of pins, so ENABLE (J3-17) -> U6 A -> ISO_ENABLE now drives Q3 of all four channels. Nets
+  ISO_EN_CH1..4 merged into ISO_ENABLE; port name = net name on every sheet. J3-14, J3-16, J3-18 are free (no-connect).
+  U19 (ISO7740F) keeps only CLR: inputs A-C tied to GND, outputs A-C open. Fault was already one line (FAULT_N, J3-12).
+  Per-channel enable is gone: all four electrodes switch together.
+- J4 is 1x15 (was 1x18, never on the PCB): 1-8 as before, 9 ISO_CLR, 10 ISO_CS_ADC_B, 11 ISO_CONVST, 12 ISO_ADC_RST,
+  13 ISO_BUSY, 14 ISO_EN2, 15 ISO_GND (shunt on 14-15). Symbol Conn_01x15 and footprint PinHeader_1x15 in the libraries;
+  PinHeader_1x18 footprint left in the library unused.
+- Sheet [2]: block D, a table of every Red Pitaya E1 pin, its J3 pin, net, the part it controls with a link to that page, and why.
+- [3] DAC and [22] ADC: ports broken out in long columns, the longest label lined up with the outermost shelf capacitor; ADC
+  reference and regulator caps wired from their pins as nested rungs; DAC spare-output test points in one column.
+- Channel page drawn as a signal-flow diagram like the cover. Frames removed on single-system pages (DAC, clamp, channel,
+  return, HV input, LDO); the ADC front end has one frame per system.
+- Checks: netlist equals the previous export plus the edits above (membership and names), ERC 0. PCB not updated.
+
+### Changed (2.1.0-dev, 2026-11-27 b, every sheet re-drawn to one style, port names equal net names, cover rebuilt)
+
+- Port names now equal the net they carry. Channel sheet: CMD_IN -> DAC_CMD, EN -> ISO_EN_CH; limiter sheet: ENABLE -> ISO_EN_CH,
+  V_ELEC_DIV -> V_MON. Root nets renamed to match: ISO_ENABLE -> ISO_EN_CH1 (FPGA side ENABLE -> EN_CH1, J3 pin 17),
+  I_SENSE1..4 -> I_MON1..4 (the U15 output; I_SENSE inside a channel is still the load side of R24). Rule: port stem + channel
+  number = root net (DAC_CMD1, ISO_EN_CH1, V_MON1, I_MON1). Six net names change, no net gains or loses a pin. TP29 value follows.
+  ICD_J3.md still says ENABLE for pin 17 and needs the same edit.
+- [3] DAC, [21] ADC front end, [22] ADC re-drawn by script: decoupling as rungs on a rail at the supply pins it serves (was a
+  separate block), DAC supply filters R44 / R45 at the end of their rails, pull-ups R46 / R47 and TP43-TP47 on the pin they
+  serve, ground pins on one bar. ADC reference and regulator caps are a labelled rung row beside the pins (four wired runs
+  would be 60+ mm long). [22] frame and note box no longer sit on the title block.
+- Cover: block diagram rebuilt inside the area left of and above the title block; title centred like the other sheets; SPI and
+  ADC-control bus drawn under the blocks; legend, note key and mounting holes bottom left.
+- Small fixes: clamp sheet frame and notes clear of the title block and C127 value clear of the output node; C128 text off the
+  DAC_BUF port; J6 and C3 value text moved off a wire / the frame; LDO sheet framed.
+- Checks: netlist by membership identical to the export taken before this pass, ERC 0, per-sheet style score in the report.
+  PCB still not updated.
+
+### Changed (2.1.0-dev, 2026-11-27, U15 sense input, one test header, sheet [2] and pump block C re-drawn)
+
+- U15 (INA149 current-sense amplifier; U115 / U215 / U315 / U415) pin 2 (-IN) moved from I_SENSE to PUMP_REF. On I_SENSE its
+  ~399 kOhm input path took V_electrode / 399k out of the regulated current (0.25 % per kOhm of load, 3.4 % at 13.75 kOhm). On
+  PUMP_REF that current comes from U11. DC network check only; loop stability with this wiring (gate sim G3) is still open.
+- J4 (1x10), J7 (1x5) and JP1 merged into one 1x18 test header J4: pins 1-8 as before, 9-11 ISO_EN_CH2..4, 12 ISO_CLR,
+  13 ISO_CS_ADC_B, 14 ISO_CONVST, 15 ISO_ADC_RST, 16 ISO_BUSY, 17 ISO_EN2, 18 ISO_GND (a shunt on 17-18 does what JP1 did).
+  New symbol Conn_01x18 and footprint PinHeader_1x18_P2.54mm_Vertical in the project libraries (3D model pending). MPN / LCSC TBD.
+- Sheet [2] re-drawn by script (tools/sch_tidy_2026-11-27): three framed blocks, four isolator cells with the same geometry,
+  decoupling as rungs at VCC1 / VCC2, R12 / R13 / R43 / R42 wired at the isolator pin they serve, C50 / C51 values shown.
+  Pump sheet block C re-drawn the same way. Netlist diff against the pre-edit export: only the changes above. ERC 0.
+- PCB not updated yet: Update PCB from Schematic will swap the J4 footprint, delete J7 / JP1 and move U15 pin 2 to PUMP_REF.
+
 ### Changed (2.1.0-dev, 2026-11-18 f, test points thinned, isolation barrier and L2 / L3 ground zones, silk, schematic overlaps)
 
 - Test points removed (16): TP3 +12V, TP4 -12V, TP5 VBAT, TP9 +5V, TP10 +3V3, TP11 +9V, TP12 -9V, TP14 GND, TP20 DAC_CLAMP,
@@ -33,7 +80,7 @@ Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (
   "CLOSE=BYP" at JP1 and "CLOSE <=50V" at JP2 / JP3; HV warning lines and a triangle under J1, second triangle at the output,
   ESD logo on the FPGA island; board name and revision vertical between the LDOs and F2; FPGA | BOARD at the barrier, LV | HV at
   the HV line. Back: title block and warning block turned 90 degrees to fit. Designators re-placed around them.
-- PCB silk, third pass (on the designer's re-arranged labels): connector labels are knockout text against the connector body, pin
+- PCB silk, third pass (on the user's re-arranged labels): connector labels are knockout text against the connector body, pin
   labels 2.0 mm at J1 and 1.5 mm at J2 / J5, names 1.2-1.5 mm. Barrier: dashes 0.2 mm and no longer broken under part bodies,
   "ISOLATION BARRIER" 1.5 mm (one beside J2, one below the isolators); the 7.0 mm gap itself is unchanged. The four ISO_GND
   loops (TP6, TP7, TP8, TP18) carry a ground symbol and their designators are hidden. All text is at 0 or 90 degrees. Back:
@@ -65,20 +112,20 @@ Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (
 - **Stack-up** confirmed signal / GND / GND / signal (In1.Cu, In2.Cu type power, JLC04161H-7628); no change needed.
 - **BoM** regenerated from the netlist: 64 lines, 152 fitted parts; J2 + J5 and J3 + J4 one line each; gaps flagged (JP1, JP2 / JP3 no MPN; test loops Keystone 5001 without LCSC number).
 - **Floorplan** `Documentation/rev1_floorplan_2026-11-18.png`: 100 x 100 mm zones sized from the placed clusters, connector edges, the isolation barrier drawn as a constant 7.0 mm gap around the FPGA island, HV / LV line. A proposal: nothing on the board was moved.
-- **Open (designer decisions).** HV bench-bias jumpers JP2 / JP3: no off-the-shelf shunt found with a DC rating >= 150 V that is also touch-safe; options in the review reply. Net names on [8] still carry the S01 names. R20A1 / R20B1 read like R20 (pump).
+- **Open (user decisions).** HV bench-bias jumpers JP2 / JP3: no off-the-shelf shunt found with a DC rating >= 150 V that is also touch-safe; options in the review reply. Net names on [8] still carry the S01 names. R20A1 / R20B1 read like R20 (pump).
 
 ### Changed (2.1.0-dev, 2026-11-18 d, VBAT on the FPGA ground, U32 RECOM RS3-1212D, schematic text, LV / HV placement)
 
 - **VBAT moves to the FPGA-side ground (D-L).** J2 pin 2, U32 pin 1 and C38 on GND instead of ISO_GND; U32 now straddles the FPGA barrier (pins 1-3 VBAT / GND, pins 5-8 ISO_GND / +/-12 V). U46 / U47 (+5V, +3V3) and the PhotoMOS LED string (D6 anode, [9]) move from VBAT to +12V. Power symbols swapped: [3] #PWR068 / #PWR069 / #PWR073 ISO_GND -> GND; [4] #PWR360 / #PWR366 and [9] #PWR053 VBAT -> +12V. +12V load ~65 mA of 125 mA [H]; U46 / U47 dissipation unchanged (0.11 / 0.22 W). LED string ~7-9 mA from a fixed 12 V (was 4-9 mA over VBAT). Net classes: VBAT and */VBAT AUX12 -> FPGA_ISO; unconnected-(U32-CTRL-Pad3) in FPGA_ISO. **Battery negative is now the Red Pitaya ground: the power team has to confirm the pack is not also tied to HV COM (ISO_GND).**
-- **U32 WRA1212S-3WR2 -> RECOM RS3-1212D** (DigiKey.ca 945-1563-5-ND, 505 in stock, CAD 29.61, read 2026-11-18; Traco TMR 3-1222 as alternate, 55 in stock, 20 wk). Datasheet RS3 rev 4/2024 [DS]: 9-18 V in, +/-12 V +/-125 mA regulated, 1 kVDC, SIP-8 with no pin 4; pin-out 1 -Vin, 2 +Vin, 3 CTRL, 5 NC, 6 +Vout, 7 Com, 8 -Vout, the same as the symbol: **closes review M1**. External parts per the datasheet: input fuse required (note 6; the power board's VBAT fuse, PWR_Rev1 P6, no local fuse, the designer 2026-11-18); C38 10 uF is the class A input cap; class B LC filter not fitted; CTRL open, never driven low; min load 10 % (-12 V ~9 mA is under it: specs, not damage). New symbol `RS3-1212D` (WRA symbol without pin 4), new footprint `Converter_DCDC_RECOM_RS3_SIP-8_P2.54mm` (1.0 mm holes, pin 1 2.00 mm from the body end, pin row 3.20 mm from the back face, body 21.8 x 9.2 mm). BoM row updated.
+- **U32 WRA1212S-3WR2 -> RECOM RS3-1212D** (DigiKey.ca 945-1563-5-ND, 505 in stock, CAD 29.61, read 2026-11-18; Traco TMR 3-1222 as alternate, 55 in stock, 20 wk). Datasheet RS3 rev 4/2024 [DS]: 9-18 V in, +/-12 V +/-125 mA regulated, 1 kVDC, SIP-8 with no pin 4; pin-out 1 -Vin, 2 +Vin, 3 CTRL, 5 NC, 6 +Vout, 7 Com, 8 -Vout, the same as the symbol: **closes review M1**. External parts per the datasheet: input fuse required (note 6; the power board's VBAT fuse, PWR_Rev1 P6, no local fuse, Weymen 2026-11-18); C38 10 uF is the class A input cap; class B LC filter not fitted; CTRL open, never driven low; min load 10 % (-12 V ~9 mA is under it: specs, not damage). New symbol `RS3-1212D` (WRA symbol without pin 4), new footprint `Converter_DCDC_RECOM_RS3_SIP-8_P2.54mm` (1.0 mm holes, pin 1 2.00 mm from the body end, pin row 3.20 mm from the back face, body 21.8 x 9.2 mm). BoM row updated.
 - **Barrier exception at U32** (`.kicad_dru`, rule "U32 module barrier, unconnected pads 3 and 5"): 3.2 mm for the pairs that include the unconnected pads 3 (CTRL) and 5 (NC) only; VBAT pad 2 to +12V pad 6 is 8.36 mm and passes the 7.0 mm rule. The board-level gap at the module is now 3.28 mm, set by the SIP-8 pitch.
 - **Schematic text**: every font in the 11 live sheets, the symbol library and the title-block template is JetBrains Mono; sheet titles, block captions, cover headline and sheet names italic. Every DESIGN / LAYOUT / MISC note rewritten as bullet points (one bullet per sentence or clause; [3] D1 / L1, [4] D1 / L1 / M1 / M2, [5] L1 / D4 and [9] D2 rewritten for D-L); note boxes resized for the wider font and re-stacked; [3] D1 widened, L1 moved under the test points; [5] L3 and the colour key moved down; [7] M1 / D2 and [8] M1 / D2 widened and lifted off the circuit; [10] M1 moved left. Five captions shrunk to 1.8-2.4 mm to stay on one line. Title-block fields: comments, sheet title and file name 1.0 mm, project name 2.0 mm. [12] column 4 updated. `interface-fpga.kicad_sch` (out of the hierarchy) untouched.
-- **PCB placement** (not routed): U32 centred on the barrier strip, pads 2 / 6 0.8 mm outside it; J2, C38, TP7 in the FPGA island top left. U31, U46, U47 laid out as copies of the designer's U30 cluster (same offsets and rotations for CIN, COUT, NR/SS, FB divider), the four clusters in a 2 x 2 block right of U32 (+9 V, +5 V top; -9 V, +3V3 below); rail pads TP5 / TP6 / TP8 / TP9 / TP36 / TP37 in a row under them, TP11 ISO_GND clip and the PWR LED (R62, D8) beside them. HV input block (J1, F1 / F2, RSP1 / RSN1, D10 / D11, C2 / C3, R23 / R24) moved 36 mm left as one block, J1 centred over the pump. J3 (FPGA) and J4 (electrodes) already sat centred on the left and right edges: not moved. U32 footprint swapped on the board with its path and fields; pads re-netted to match.
+- **PCB placement** (not routed): U32 centred on the barrier strip, pads 2 / 6 0.8 mm outside it; J2, C38, TP7 in the FPGA island top left. U31, U46, U47 laid out as copies of Weymen's U30 cluster (same offsets and rotations for CIN, COUT, NR/SS, FB divider), the four clusters in a 2 x 2 block right of U32 (+9 V, +5 V top; -9 V, +3V3 below); rail pads TP5 / TP6 / TP8 / TP9 / TP36 / TP37 in a row under them, TP11 ISO_GND clip and the PWR LED (R62, D8) beside them. HV input block (J1, F1 / F2, RSP1 / RSN1, D10 / D11, C2 / C3, R23 / R24) moved 36 mm left as one block, J1 centred over the pump. J3 (FPGA) and J4 (electrodes) already sat centred on the left and right edges: not moved. U32 footprint swapped on the board with its path and fields; pads re-netted to match.
 - **J1 HV input -> WAGO 2606-1103** (push-in CAGE CLAMP with a lever per pole, 7.5 mm pitch, 630 V IEC 60664-1 PD2 / 600 V UL, 41 A; bare fine-stranded wire 0.2-10 mm2 without ferrule or tool, strip 11-13 mm so no copper shows [DS WAGO 2606-1103, 06.11.2026]). DigiKey.ca 2946-2606-1103-ND, 707 in stock, CAD 15.46; LCSC C3817916 (/020-000 variant, 80 pcs) as the alternate. New footprint `TerminalBlock_WAGO_2606-1103_1x03_P7.50mm_Horizontal` (two pins per pole 12.5 mm apart, 2.05 mm holes, 3.2 mm pads, pin 1 on the left seen from the wire side so +HV stays on the F1 side). Pad-to-pad gap between poles 4.3 mm (rule 2.7 mm). Placed with the wire entry on the top edge (pin row y 72.25), pole 2 near the pump; the +HV chain (F1, RSP1, D10, C2, R23) and the -HV chain (F2, RSN1, D11, C3, R24) rebuilt as two mirrored two-column blocks either side of J1 (outer column fuse / shunt / diode, inner column cap / bleeder). [2] M1 gains a wiring bullet. This also clears the old C3 / R23 HV creepage error.
 - **J2 VBAT -> WAGO 2604-1102** (5 mm, lever push-in, 320 V IEC / 300 V UL, bare stranded 24-12 AWG, strip 9-11 mm; DigiKey.ca 18197 in stock, CAD 6.21; LCSC C3309286) and **J4 electrodes -> WAGO 2606-1102** (7.5 mm, as J1, 630 V IEC / 300 V UL; DigiKey.ca 6063 in stock, CAD 10.78; LCSC C3817152; /020-000 is the 600 V UL variant). New footprints `TerminalBlock_WAGO_2604-1102_1x02_P5.00mm_Horizontal` (pins 8.2 mm apart, 1.35 mm holes, 2.0 mm pads) and `TerminalBlock_WAGO_2606-1102_1x02_P7.50mm_Horizontal` (from a common generator; J1 geometry). J2 wire entry on the left edge in the FPGA island, its back pin row ends at the barrier edge (x 90.15, pads allowed in the rule area, 7 mm to board copper held by the barrier rule); C38 moved under U32 pins 1 / 2, TP7 beside it. J4 wire entry on the right edge, centred on y 115. All three field connectors are now push-in lever blocks: no crimp, no ferrule, no screwdriver. BoM: the shared J2 / J4 row split in two.
 - **HV input columns re-stacked** to respect the HV / LV boundary silk line at x = 160: each rail is one column (fuse, shunt, diode, cap, bleeder, top to bottom), -HV at x 160.7-169.3, +HV at x 197.2-205.8, J1 moved 1.5 mm right (pole 2 at x 181.5). This replaces the two-column blocks above, whose -HV half crossed the line. Connector silk labels moved with their parts: -HV / COM / +HV under the J1 poles, VBAT / GND vertical in the barrier strip beside J2, "VBAT 9-12.6 V" under J2, RET / STIM beside J4, ELECTRODES above it, LV / HV boundary labels under the columns; the upper ISOLATION BARRIER label moved to y 136 (it crossed U32), the lower one to y 154.5.
 - **3D bodies** for U32, J1, J2 and J4 (`lib/3d_models/Converter_DCDC_RECOM_RS3_SIP-8_P2.54mm.step`, `TerminalBlock_WAGO_2606-1103_...`, `..._2606-1102_...`, `..._2604-1102_...`), linked in the library footprints and on the board. Built with build123d from the datasheet drawings (body, pin positions and sizes, standoff, levers and their overhang, wire openings), not the manufacturer CAD: WAGO publishes STEP through CADENAS PARTcommunity (wago.partcommunity.com) and RECOM through SnapEDA, both behind an account. Replace each file with the manufacturer STEP under the same name; the footprints need no change if the origin is pad 1 (check the offset in the 3D viewer).
-- **Manufacturer 3D models** replace the datasheet bodies where the designer downloaded them (Ultra Librarian packages, 2026-11-19): RECOM RS3-1212D (U32, coloured), WAGO 2606-1103/020-000 (J1; same body as the 2606-1103 fitted) and 2606-1102 (J4), both CADENAS models delivered as one uncoloured solid (set to WAGO grey, levers not separable). Each was re-placed into the footprint frame from its own pin positions (U32: (X,Y,Z) -> (X+8.9, -(Z+1.4), Y); WAGO: (X,Y,Z) -> (Z - Z_pin1, X, Y)) and checked: pins land on the pads, bodies match the footprint outlines; the UL footprints in the packages agree with ours (pads, body 6.85 mm beyond pin 1, 3.5 mm beyond the last pin). J2 2604-1102 keeps the datasheet body. CADENAS terms of use apply to the WAGO files (https://www.cadenas.de/terms-of-use-3d-cad-models): decide before pushing them to a public repository.
+- **Manufacturer 3D models** replace the datasheet bodies where Weymen downloaded them (Ultra Librarian packages, 2026-11-19): RECOM RS3-1212D (U32, coloured), WAGO 2606-1103/020-000 (J1; same body as the 2606-1103 fitted) and 2606-1102 (J4), both CADENAS models delivered as one uncoloured solid (set to WAGO grey, levers not separable). Each was re-placed into the footprint frame from its own pin positions (U32: (X,Y,Z) -> (X+8.9, -(Z+1.4), Y); WAGO: (X,Y,Z) -> (Z - Z_pin1, X, Y)) and checked: pins land on the pads, bodies match the footprint outlines; the UL footprints in the packages agree with ours (pads, body 6.85 mm beyond pin 1, 3.5 mm beyond the last pin). J2 2604-1102 keeps the datasheet body. CADENAS terms of use apply to the WAGO files (https://www.cadenas.de/terms-of-use-3d-cad-models): decide before pushing them to a public repository.
 - **3D models for every connector**: J3 / J5 IDC 2x13 pointed at a missing project file: copied the KiCad stock `IDC-Header_2x13_P2.54mm_Vertical.step` into `lib/3d_models/` and pointed the library footprint and the board at it. JP1 / JP2 / JP4 / JP5 / JP6 (`PinHeader_1x02_P5.08mm_Vertical`, no MPN yet) had no model: new generic body (2.54 mm housing of a 1x03 header, two 0.64 mm pins at 0 / 5.08 mm). Logos, mounting holes and bare test pads stay without a body.
 - **New symbols `Terminal_PushIn_01x02` / `_01x03`** (spring-clamp graphic with a lever per pole) replace `Screw_Terminal_01x02` / `_01x03` on J1, J2 and J4; pins are at the same positions, netlist unchanged. J1 / J2 value and MPN fields right-aligned clear of the body.
 - **Connector rating notes**: [2] D3 (J1), [3] D2 (J2, badge beside J2), [9] D5 (J4, badge beside J4): IEC 60664-1 and UL 1059 / CSA ratings from the WAGO datasheets, the voltage each connector sees on this board, wire range, strip length.
@@ -125,7 +172,7 @@ Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (
 - Rail symbols (+/-HV, +/-HV_IN, +12V_IN, +/-12V, +/-9V, +5V, +3V3, +3V3_FPGA) drawn as a bar instead of an arrow.
 - [3] keeps J2, U32, C38 and the +12V_IN / +/-12 V / ISO_GND test points (TP10-TP12 now at 12.7 mm pitch). U30 / U31 with R30-R33, C32-C37, the PWR LED (R62, D8) and TP8 / TP9 moved to [4] (now A3) beside U46 / U47; the LDO inputs are +12V / -12V power symbols (#PWR377, #PWR378) instead of a wire from U32. One layout note L1 covers all four LDOs; the old [13] M1 is M2.
 - [5]: J3 and its two PWR_FLAGs moved in from the FPGA sheet; SPI_* / ENABLE are local labels; +3V3_FPGA and GND power symbols (#PWR379, #PWR380) replace the J3 ports. The FPGA sheet's notes D1 / L1 / M1 are D4 / L3 / M2. `interface-fpga.kicad_sch` is out of the hierarchy (still on disk: delete it with the commit).
-- Cover: block positions as the designer drew them. [5] block and its +3V3_FPGA / GND_FPGA symbols deleted; every sheet pin rewired with the HEAD label names; [5] -> [6] ISO_SCLK / ISO_MOSI / ISO_CS_DAC run straight across ([5] ISO pins re-ordered, [6] inputs moved 1.27 mm); +9V / -9V pins moved from [3] to [4].
+- Cover: block positions as Weymen drew them. [5] block and its +3V3_FPGA / GND_FPGA symbols deleted; every sheet pin rewired with the HEAD label names; [5] -> [6] ISO_SCLK / ISO_MOSI / ISO_CS_DAC run straight across ([5] ISO pins re-ordered, [6] inputs moved 1.27 mm); +9V / -9V pins moved from [3] to [4].
 - ISO_GND labels are longer than GND: duplicate labels hidden on #PWR031, #PWR039, #PWR340, #PWR353; #PWR318, #PWR334, #PWR338, #PWR347, #PWR351 label moved 1.27 mm.
 - PCB (WIP, not reviewed): nets GND -> ISO_GND and GND_FPGA -> GND renamed in one pass, zones GND_PLANE -> ISO_GND_PLANE and GND_FPGA_PLANE -> GND_PLANE; footprint paths of the 17 moved parts (U30, U31, R30-R33, C32-C37, R62, D8, TP8, TP9, J3) and every sheet name updated so Update PCB keeps their placement. Silkscreen texts "GND" / "GNDF" left as drawn.
 - Checks (kicad-cli 10.0.6): ERC 0 errors, the same 8 warnings as 2026-11-16. Netlist against the 2026-11-16 export: same 187 parts and 119 nets with the same pins; only net names (GND, GND_FPGA, sheet prefixes, SPI nets now under [5]) and the five test-point values change. DRC parity on the edited board: the 153 net conflicts are those renames plus the 2026-11-16 changes; 7 footprints to add (D9, D10, D11, R96, R97, TP41, U48). Pre-edit files: local backup `2026-11-17_pre-restructure`.
@@ -149,10 +196,10 @@ Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (
 - Outline 138 x 100 -> **100 x 74 mm** (-46 % area). Corners filleted R4 concentric with H1-H4 (M3, 3.4 mm NPTH, unchanged footprint). Scripts: `tools/pcb_place_2026-11-12/` (`place.py`, `finish.py`, `sch_testpads.py`; record only, do not re-run over a routed board). Picture: `Documentation/rev1_placement_2026-11-12.png`. The 2026-11-10 board is kept in `STIM_Rev1-backups/` (gitignored).
 - Floorplan: LV supplies along the top left (rail test pads in one labelled column on the left edge), DAC top middle, ADCs under it, read-back amplifier U22 / VMID reference below them; HV input top right; pump under the HV input; PhotoMOS switches aligned with J4 pins at the right edge, limiter and bypass jumpers under them. FPGA island moved to the bottom left; the barrier is now L-shaped (vertical leg x = 19 mm through U43 / U44, horizontal leg y = 30 mm above the island, 7.1 mm both, rule area ISOLATION_BARRIER on all copper layers). The J3 pin legend sits in the copper-free horizontal leg.
 - Howland pump laid out after TI SLYY054 Fig. 4: MJD340 Q2 above the INA149 with its emitter leg on pin 7 (V+), MJD350 Q1 below with its emitter leg on pin 4 (V-), collector tabs facing out into the +HV (top) and -HV (bottom) copper; bias string in one column to the right, top to bottom R1 R2 R3 D1 [R7 at PUMP_OUT] D2 R4 R5 R6, 3.3 mm row pitch wherever an HV_POS / HV_NEG pad sits over an HV_OUT pad (1.75 mm pad + 1.5 mm rule); second column JP1, RB1 (vertical), U1, C40, C1, RB2 (vertical), JP2, oriented so the bench-bias nets face their own rail. U2 pins 2 / 3 (GND, DAC_BUF) exit to the left towards the buffer U3; Q2 base and Q1 base reach the column on opposite sides of the emitter legs, so one of the two base nets needs a B.Cu crossing when routing. SLYY054 has no layout figure; its layout guidance is DPAK transistors into PCB copper, no heat sinks, for HV safety.
-- Collector copper, F.Cu + B.Cu mirror, filled with the HV clearances: +HV 228 + 340 mm^2, -HV 226 + 258 mm^2. **F.Cu alone is below the >= 300 mm^2 note on Q1 / Q2**; F + B passes only once stitching vias are routed (DRC flags the B.Cu mirrors as isolated until then). Open, decision for the designer: does the note mean one layer or the total? 300 mm^2 on F.Cu alone costs roughly 5-6 mm of board height.
+- Collector copper, F.Cu + B.Cu mirror, filled with the HV clearances: +HV 228 + 340 mm^2, -HV 226 + 258 mm^2. **F.Cu alone is below the >= 300 mm^2 note on Q1 / Q2**; F + B passes only once stitching vias are routed (DRC flags the B.Cu mirrors as isolated until then). Open, decision for Weymen: does the note mean one layer or the total? 300 mm^2 on F.Cu alone costs roughly 5-6 mm of board height.
 - V_ELEC divider R20A1 / R20B1 / R21 in one line (STIM | VDIV_MID | V_ELEC_DIV | VMID) so the HV_OUT and LV ends never sit side by side; C21 beside R21.
 - Layers: In2.Cu renamed PWR -> GND2 (type power). In1 and In2 are both solid GND (zone GND_PLANE, whole board) with GND_FPGA (zone GND_FPGA_PLANE) on the island only. Board setup copper-to-edge clearance 0.3 -> 0.5 mm (`STIM_Rev1.kicad_pro`, `min_copper_edge_clearance`), so every pour is pulled back 0.5 mm.
-- Test points: loops kept only where a scope hook is needed: GND clips TP10 (pump), TP11 (supplies), TP12 (output / read-back); TP14 ISO_ENABLE (trigger); TP16 DAC_BUF, TP17 PUMP_OUT, TP19 / TP20 bootstrapped PUMP_V+ / PUMP_V-; TP23 ELECTRODE_STIM, TP25 RET_SHUNT; TP27 I_RETURN_ADC, TP28 V_ELEC_ADC. The other 26 (TP2, TP4-TP9, TP13, TP15, TP18, TP21, TP22, TP24, TP26, TP29-TP40) are now `STIM_Rev1:TestPoint_Pad_D1.2mm` (new footprint in the project library: 1.2 mm SMD pad, 2.2 mm courtyard), in_bom / in_pos_files off, Description "test pad 1.2 mm (bare copper)". Changed in the schematic too, so Update PCB keeps them. TP30 / TP39 share nets with TP27 / TP28 (candidates to delete: decision for the designer).
+- Test points: loops kept only where a scope hook is needed: GND clips TP10 (pump), TP11 (supplies), TP12 (output / read-back); TP14 ISO_ENABLE (trigger); TP16 DAC_BUF, TP17 PUMP_OUT, TP19 / TP20 bootstrapped PUMP_V+ / PUMP_V-; TP23 ELECTRODE_STIM, TP25 RET_SHUNT; TP27 I_RETURN_ADC, TP28 V_ELEC_ADC. The other 26 (TP2, TP4-TP9, TP13, TP15, TP18, TP21, TP22, TP24, TP26, TP29-TP40) are now `STIM_Rev1:TestPoint_Pad_D1.2mm` (new footprint in the project library: 1.2 mm SMD pad, 2.2 mm courtyard), in_bom / in_pos_files off, Description "test pad 1.2 mm (bare copper)". Changed in the schematic too, so Update PCB keeps them. TP30 / TP39 share nets with TP27 / TP28 (candidates to delete: decision for Weymen).
 - Silkscreen redrawn: net names beside every test point (references on F.Fab), terminal-block pin names on the block bodies, J3 pin legend in the copper-free barrier leg, HV triangles at the HV input and over the -HV collector copper, ESD mark, title. 18 references found no free silkscreen spot and are on F.Fab only (JP4, JP5, C32, C37, C40, C102, C103, C107, C108, C110, C117, C119, C120, C127, C128, R20A1, RB2, RLIM1).
 - DRC (kicad-cli 10.0.6, macOS, project rules loaded): 0 courtyard overlaps; 5 errors, the same 5 as on the 2026-11-10 board under the same rules: JP6 RET_SHUNT to ELECTRODE_RET 0.84 mm (open item, 2.54 mm header) and U2 pins 1-2 / 3-4 creepage 0.67 mm (the intra-package U2 exception in the .kicad_dru does not stop the creepage check on this build; the INA149 pin pitch is fixed). No new HV clearance, creepage or isolation-barrier errors. Warnings: 2 isolated copper (B.Cu collector mirrors), JetBrains Mono stroke weight, a few silkscreen clearances; 340 unrouted. Schematic parity: only empty Description fields on the sheet 10-13 parts from the 2026-11-10 sync script (F8 fills them). ERC unchanged by the test-pad edit (41 unresolved drawing-sheet variables on the macOS install + the known U40 VSS warning; same on the pre-edit files).
 - Script note: `pcbnew.SaveBoard()` rewrites the `.kicad_pro` beside the output board; a board loaded without its project file writes one back with no net classes. Both scripts now refuse to run without the net classes loaded.
@@ -165,7 +212,7 @@ Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (
 - F.Cu pours Q1_COLLECTOR_-HV and Q2_COLLECTOR_+HV, 315 mm^2 each (note on Q1 / Q2: >= 300 mm^2).
 - `.kicad_dru`: U46 / U47 added to the fine-pitch LDO exception; `(layer outer)` on "HV to LV creepage" (it fired on the In1 plane antipads); new rule "Isolation barrier FPGA to board" 7.0 mm with netclass FPGA_ISO in the project file. 7.0 mm is the land-pattern gap, not an insulation rating.
 - Silkscreen in JetBrains Mono: barrier lines, FPGA / board side, J3 and J5 pin legends, J1 / J2 / J4 pin names, net name beside every test loop, jumper functions, two high-voltage triangles, ESD mark, title, JLCJLCJLCJLC order-number spot. Footprints Symbol_HighVoltage_Triangle_6x6mm_SilkScreen and ESD-Logo_6.6x6mm_SilkScreen copied into the project library.
-- DRC (kicad-cli 10.0.7): 0 courtyard overlaps; open: JP6 pin 1 RET_SHUNT to pin 2 ELECTRODE_RET 0.84 mm against the 1.5 mm HV-to-LV rule (2.54 mm header; decision for the designer), 3 silkscreen clearances of 0.08-0.14 mm, the JetBrains Mono stroke-weight warnings (same class as before), 336 unrouted connections.
+- DRC (kicad-cli 10.0.7): 0 courtyard overlaps; open: JP6 pin 1 RET_SHUNT to pin 2 ELECTRODE_RET 0.84 mm against the 1.5 mm HV-to-LV rule (2.54 mm header; decision for Weymen), 3 silkscreen clearances of 0.08-0.14 mm, the JetBrains Mono stroke-weight warnings (same class as before), 336 unrouted connections.
 - Scripts kept for the record in `tools/pcb_place_2026-11-10/` (do not re-run over a routed board). Picture: `Documentation/rev1_placement_2026-11-10.png`.
 
 ### Added (2.1.0-dev, 2026-11-09, CPEN review of the SPI interface)
@@ -191,7 +238,7 @@ Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (
 
 - [11] DAC: U40 AD5761RBRUZ (16-bit, +/-5 V range on VDD/VSS = +/-12 V, internal 2.5 V reference, DVCC = +3V3). LDAC to DGND; CLEAR / RESET / ALERT pulled up by R80-R82 10k (TP33 ALERT); C106 10 nF on VREFOUT (TP32); C107-C111 decoupling. SDO shares ISO_MISO with the ADC (tri-state while SYNC high). DAC_CMD +/-5 V means RG3 on [6] DNP (G = 1); open decision: range +/-3 V with RG3 fitted instead.
 - [12] ADCs (decision 2026-11-08): two ADS8689IPWR (16-bit SAR, range 0-5.12 V, internal 4.096 V reference, AVDD = +5V, DVDD = +3V3), U41 on I_RETURN_ADC (CS = ISO_CS_ADC, J3 pin 11) and U42 on V_ELEC_ADC (CS = ISO_CS_ADC2, J3 pin 15). I and V sampled in the same instant, no analog switch in the path, same driver twice. Per ADC: 10 nF on AIN, 10 uF on REFIO, 1 uF + 10 uF on REFCAP, 1 uF + 10 uF on AVDD, 1 uF on DVDD (C112-C119, C126-C131), TP on the input and the reference (TP30/TP31, TP39/TP40); shared RST pull-up R85. VMID_REF is a DC constant: measured once on TP29 [9], no longer wired to [12] (NC on the cover). The 2026-11-07 draft (one ADS8689 + CD74HC4052 mux, GPO / GPIO selects, R83/R84) is withdrawn. DVDD could be 5 V [DS], 3.3 V is kept so the SPI stays at Red Pitaya levels for the J5 bypass.
-- [10] Isolators (revised 2026-11-08, the designer's ISO7741 table): two TI ISO7741 (3 fwd + 1 rev each, 5 kVrms, SOIC-16 DW, output enables). U43 ISO7741FDWR (default output LOW): ENABLE, SCLK, MOSI -> board, reverse channel = FAULT_N board -> FPGA (spare, ISO_FAULT_N pulled up by R86 100k, FPGA side on TP38 because J3 has no free pin). U44 ISO7741DWR (default HIGH): CS_DAC, CS_ADC, GPIO -> board, reverse = MISO. Chip selects on the default-high part so nothing is selected or driving MISO when the FPGA side is unpowered; ISO_ENABLE falls low when J3 is unplugged. Side 1 from +3V3_FPGA / GND_FPGA, side 2 from +3V3; C100-C103 100 nF drawn at the VCC pins. TP34 +3V3_FPGA, TP35 GND_FPGA. Replaces the 2026-11-07 draft with three ISO7742 (U45, R87-R90, C104, C105 removed).
+- [10] Isolators (revised 2026-11-08, Weymen's ISO7741 table): two TI ISO7741 (3 fwd + 1 rev each, 5 kVrms, SOIC-16 DW, output enables). U43 ISO7741FDWR (default output LOW): ENABLE, SCLK, MOSI -> board, reverse channel = FAULT_N board -> FPGA (spare, ISO_FAULT_N pulled up by R86 100k, FPGA side on TP38 because J3 has no free pin). U44 ISO7741DWR (default HIGH): CS_DAC, CS_ADC, GPIO -> board, reverse = MISO. Chip selects on the default-high part so nothing is selected or driving MISO when the FPGA side is unpowered; ISO_ENABLE falls low when J3 is unplugged. Side 1 from +3V3_FPGA / GND_FPGA, side 2 from +3V3; C100-C103 100 nF drawn at the VCC pins. TP34 +3V3_FPGA, TP35 GND_FPGA. Replaces the 2026-11-07 draft with three ISO7742 (U45, R87-R90, C104, C105 removed).
 - [10] Bypass provision: J5 2x8 IDC (same part as J3) on the board side with the ISO_* nets on pins 3-15 and GND on the even pins (pin 1 NC); JP7 pulls EN2 of U43 and U44 low (side-2 outputs high-impedance) so the ribbon can move from J3 to J5 without removing parts. JP7 open by default.
 - [13] Power - Converter Rails (new sheet, `power-converter-rails.kicad_sch`): U46 TPS7A4901 +5V (R91 32.4k / R92 10.0k, ADC AVDD) and U47 TPS7A4901 +3V3 (R93 17.8k / R94 10.0k, isolator side 2, ADC / DAC logic, mux), both from +12V_IN (raw J2 input, same GND) so U32's 2 W budget is untouched; C120-C125; TP36 +5V, TP37 +3V3. Same LDO as U30/U31: no new extended part type, LCSC number still open with U30.
 - [5] J3 pin 15 is now SPI_CS_ADC2 (was NC): FPGA -> U44 -> ISO_CS_ADC2 -> U42 CS on [12]. Cover: [5], [10], [12] gained the SPI_CS_ADC2 / ISO_CS_ADC2 pins, [11] gained ISO_MISO, [12] lost VMID_REF, [13] added in the power row with +5V / +3V3 symbols.
@@ -266,3 +313,267 @@ Review `SPICE_SIM/02_rev1_channel/REVIEW_2026-10-27.md` §4 applied 2026-10-28 (
 ### Added
 
 - Initial capture of the full Rev 1 channel (P5) from expected_netlist.csv and BOM.csv (P4): 14 sheets, 156 parts, 0 netlist differences, ERC clean.
+
+## 2026-11-27 d: PCB, channels 2-4 replicated from channel 1
+- `tools/pcb_blocks_2026-11-27/replicate_ch1.py <in> <out> R150`: CH2-4 footprint poses, tracks, vias and zones of the 32 per-channel nets copied from CH1 at 24 mm pitch (2 footprints moved, 176 -> 177 segments, 10 vias, 150 zones per channel).
+- R150 not copied: its CH1 position (159.25, 59.5) repeated at 24 mm lands on R151/R251/R351 (+HV pad on -HV pad). R250/R350/R450 stay parked.
+- DRC with parity: parity 0, shorts 0, courtyard overlaps 0, unconnected 499 (unchanged). Open: Q2_BASE via at (155.25, 64.25 + 24k) is 0 mm from zone ISO_GND_L2_L3 (rule 'HV inner layers' 0.3 mm), in all four channels.
+- Backup: `_backup_2026-11-27/before_replicate_ch1`.
+
+## 2026-11-27 e: PCB arrangement candidates (new files, live board untouched)
+- `STIM_Rev1_arrange_A/B/C.kicad_pcb` (+ .kicad_pro/.kicad_dru copies). Built by `tools/pcb_arrange_2026-11-27/` (stretch.py 3 7 14, plan.py, apply_poses.py).
+- Stretch: channel pitch 24 -> 27 mm, board 124 -> 138 mm tall (bottom edge y 176 -> 190), channels + return cluster 7 mm towards the panel edge. Jack front pin row to board edge 23 -> 16 mm; CT3151 panel inner face is 18.9 mm from that row, so the panel sits 2.9 mm outside the edge.
+- Common to A/B/C: J4 5 mm left; C18/C19/C51/C101 +0.2 mm (barrier pad gap 6.85 -> 7.05 mm); R250/R350/R450 placed as copies of R150; monitor buffers U21-U24 + decaps at each channel's divider tap; HV fusing row above J1 with rail dividers at both ends; C3 at U1.
+- Column order top to bottom: A LDO, DAC, ADC1, ADC2. B DAC, ADC1, ADC2, LDO. C ADC1, DAC, ADC2, LDO. Scores in scores.json.
+- DRC with parity and zone refill, all three: 0 shorts, 0 clearance, 0 courtyard overlaps, parity 0, unconnected 492.
+
+## 2026-11-28: PCB, arrangement B adopted into STIM_Rev1.kicad_pcb
+- Arrangement B with two changes (`tools/pcb_arrange_2026-11-27/plan_b2.py`): U8, U15, U16 centres on one line at x = 121.75; LDOs 2x2 below the isolators (U5 +3V3 and U4 +5V at the barrier, U2 +9V and U3 -9V on the right). Board width unchanged.
+- Includes the stretch of entry 2026-11-27 e (27 mm channel pitch, 138 mm tall, channels + return 7 mm towards the panel).
+- DRC with parity and zone refill: 0 shorts, 0 clearance, 0 courtyard overlaps, parity 0, unconnected 492.
+- Backup: `_backup_2026-11-28/before_arrangement_B`. The files STIM_Rev1_arrange_A/B/C.* are superseded and can be deleted.
+
+## 2026-11-28 b: prototype boards deleted
+- Deleted STIM_Rev1_arrange_A/B/C.* and STIM_Rev1_auto_r2.* (superseded placement candidates). STIM_Rev1.kicad_pcb is the only board in the project root.
+
+## 2026-11-28 c: PCB cleanup and isolation barrier redrawn
+- Removed: all Cmts.User staging notes and boxes, the stale J3/J4 silk tables (AUTO_TABLE_J3/J4, wrong pins after the moves), old barrier silk lines and text, JP1-era labels (CLOSE=BYP, BYPASS), stray F.SilkS labels (GND, 3V3, FPGA E1, VMIN/VMAX), an unused off-board silk box, and the horizontal rule area ISOLATION_BARRIER_1.
+- Isolation barrier: rule area ISOLATION_BARRIER now x 92.1-99.1 mm (7.0 mm), full board height, centred on the isolator bodies. GND_FPGA_L2_L3 ends at 92.1, ISO_GND_L2_L3 starts at 99.1. Dashed silk on both band edges (broken at parts) and "ISOLATION BARRIER 7 mm" in the band, both sides. U1 moved +1.0 mm in x so its +12 V pin sits outside the band; only its unconnected CTRL/NC pins are inside. No connected copper in the band.
+- Silk placed on the board: front ID strip on the FPGA side (board name, company, BENCH PROTOTYPE / NOT FOR USE ON PEOPLE) with the ESD logo; HV triangle and "HIGH VOLTAGE ±110 V DC / DO NOT TOUCH WHEN POWERED" above TP4; back ID block (old layout) above J4; J3 pin names (back, odd/even columns), J4 pin names with the 14-15 shunt note (back), "RED PITAYA E1" and "VBAT 9-12.6 V" (front). Each set is a group (SILK_*, ISO_BARRIER_SILK).
+- All 377 reference designators and the 5 LED labels re-placed by script (clear of pads, silk, edge and each other; channels 2-4 identical to channel 1). H1-H6 references hidden. All silk text switched from JetBrains Mono ExtraBold to the KiCad stroke font (TrueType strokes failed the 0.15 mm minimum).
+- DRC (parity, refilled zones): parity 0, silk overlap 398 -> 0, silk over copper 172 -> 0, text thickness 199 -> 0, unconnected 492 (unrouted). Left: 10 silk_edge_clearance on the panel-mount jacks (intended overhang), 8 via_dangling (the ±9 V drop vias in each channel, waiting for the supply route).
+- Zones are not filled in the file: press B after opening. Backup: `_backup_2026-11-28/before_board_cleanup`.
+
+## 2026-11-28 d: routing S0, LDO cells
+- Weymen's U5 (+3V3) routing copied to U4 (+5V), U2 (+9V), U3 (-9V, input -12V): 153 items (tracks, vias, pours, teardrops), nets mapped pad by pad (`tools/pcb_cleanup_2026-11-28/replicate_cell.py live out U5 1.0 U4 U2 U3`).
+- DRC (parity, refill): 0 shorts/clearance, unconnected 444 -> 405. 12 new dangling vias = the rail drops of each cell, used in S3.
+- Plan: Report/routing_plan_2026-11-28.md. Backup: _backup_2026-11-28/before_S0_ldo_copy.
+
+## 2026-11-28 e: routing S1, ground returns
+- 75 ISO_GND + 16 GND pad vias (0.6/0.3, stub <= 0.3 mm), U15/U16 centre F.Cu ISO_GND pours (GND_CENTRE_U15/U16) with 3x3 vias and 58 inward pin stubs, U8 EP 4 vias + 5 pin ties (`s1_ground.py`).
+- DRC (parity, refill): 0 shorts/clearance; unconnected 405 -> 252; ground left: TP8 (parked off board).
+- Backup: _backup_2026-11-28/before_S1_ground.
+
+## 2026-11-28 f: routing S1b, PUMP_OUT driven guard
+- In1/In2 zones GUARD_CHn_0 (net /CHn/.../PUMP_OUT, priority 1) under each channel's floating pump and limiter (U110/U111, C147/C128, Q101/Q102, bias string, D106-D108 incl. NC pins, R124, M101-RLIM-M102); ISO_GND_L2_L3 fills around it at the HV-LV 1.0 mm rule. Electrode side of the PhotoMOS stays over ISO_GND.
+- Outline: 0.5 mm grid, 0/45/90 deg edges only, no holes; single tie at TP125 (next to R124), mid-trace PUMP_OUT via kept out. `s1b_guard2.py`.
+- Rule for later stages: ground-referenced traces do not cross the guard.
+- DRC (parity, refill): 0 shorts/clearance, unconnected 252 (unchanged). Backup: _backup_2026-11-28/before_S1b_guard.
+
+## 2026-11-28 g: Routing S2, local critical analog (approved)
+- Moved C62 -1.0 mm and C63 -0.5 mm in x (their ground stubs and vias moved with them) so the DAC_VSS pin can get out between the REF and VCC pins. This adds 2 courtyard overlaps (C63 with C62, C63 with C54); copper clearance is OK.
+- DAC81408: REF, REFCMP, VSS, VCC, RESET_N routed on F.Cu.
+- AD7606B A/B: REFCAP, REF, REG1, REG2 routed to their caps.
+- U115 sense lines PUMP_OUT/PUMP_REF routed once on CH2, cleared against every channel's surroundings, and copied to CH1/3/4 (1 via per channel).
+- DRC: 0 clearance errors; unconnected 252 -> 221. Backup: _backup_2026-11-28/before_S2. Tools: tools/pcb_cleanup_2026-11-28/{router,s2_local,nudge}.py
+
+## 2026-11-28 h: S2 trimmed to analog channels only (user)
+- Removed the 61 DAC81408/AD7606B tracks and vias added in S2, and put C62/C63 back where they were (+1.0 / +0.5 mm, with their ground stubs). The user will route the DAC/ADC.
+- Kept the U115 PUMP_OUT/PUMP_REF sense routes in CH1-4. The edit was applied to the user's KiCad-saved file, so his save is kept.
+- DRC: 0 clearance, 0 courtyard; unconnected 244. Backup: _backup_2026-11-28/before_S2_trim.
+
+## 2026-11-28 i: Routing S3, 6-layer conversion and power distribution (approved)
+- Stackup 4 -> 6 layers (JLC 1.6 mm, 7628; dielectric thicknesses are estimates, match them to the JLC stackup at order time):
+  L1 F sig / L2 In1 GND + PUMP_OUT guard / L3 In2 +3V3_FPGA | +3V3 | +9V + 0.6 mm +12V track / L4 In3 VBAT | +5V | -9V + 0.6 mm -12V track / L5 In4 GND + guard / L6 B sig.
+- Ground planes GND_FPGA / ISO_GND moved to In1 + In4 (renamed *_L2_L5). Guard zones moved from In2 to In4. ISO_GND / GND fill on L3/L4 where there is no rail.
+- NORAIL_CHn rule areas on In2/In3 under each guard: no pours, no tracks; vias allowed.
+- ISOLATION_BARRIER and the mounting-hole keep-outs now cover all 6 copper layers.
+- 85 rail drop vias (tools/pcb_cleanup_2026-11-28/s3_drop.py). DAC/ADC pins (U8, U15, U16, R44, R45) were left to the user.
+- +-12V: straight trunk at y 164.4 under CH4's keep-out, vertical spine at x ~208, >= 1.5 mm from every keep-out, short branches (s3_spine2.py). 7 F.Cu escapes: U22-U24 pin 2, U115-U415 supply pins.
+- DRC: 0 errors; unconnected 244 -> 154 (no rail opens apart from the DAC/ADC pins). Backup: _backup_2026-11-28/before_S3_6layer.
+
+## 2026-11-28 j: Routing S4, digital SPI / control (approved)
+- J3 (Red Pitaya E1) pin order changed so the FPGA-side fan is planar. FPGA XDC must follow:
+  pin 3 ENABLE, 4 SPI_MOSI, 5 SPI_SCLK, 6 FAULT_N, 7 SPI_CS_ADC, 8 SPI_LDAC, 9 SPI_CS_DAC, 10 SPI_MISO, 11 SPI_CS_ADC_B, 12 SPI_CLR, 13 ADC_CONVST, 15 ADC_RST, 17 ADC_BUSY.
+- J4 (ISO test header) pin order: 1 ISO_ENABLE, 2 MOSI, 3 SCLK, 4 FAULT_N, 5 CS_ADC, 6 LDAC, 7 CS_DAC, 8 MISO, 9 CLR, 10 CS_ADC_B, 11 CONVST, 12 ADC_RST, 13 BUSY, 14 ISO_EN2, 15 ISO_GND.
+  Schematic: only the connector stub labels changed (interface-spi-isolator.kicad_sch).
+- Isolator channels unchanged on purpose: ENABLE / CLR stay on the fail-low parts (U6 ISO7741F, U19 ISO7740F), chip selects / LDAC on the fail-high parts (U7, U20).
+- FPGA and ISO buses on F.Cu, no vias, >= 0.5 mm between bus tracks. ISO_EN2 B.Cu bus with a via at each pin 10.
+- ISO_ENABLE: B.Cu, around the ADC column, straight trunk under CH4 (y 164.2) and spine at x 211 (right of the +HV bus); short branches per channel. Kept >= 1 mm off the U8/U15/U16 courtyards and 1.5 mm off the guard.
+- TP15 moved to (84.5, 108.75), beside FAULT_N. DAC/ADC pins (U8, U15, U16) left for the user.
+- DRC: 0 errors, parity clean; unconnected 154 -> 118. Backup: _backup_2026-11-28/before_S4_spi (board + sheet).
+
+## 2026-11-28 k: S3 rework after user review (approved)
+- Base: the user's save (16 LDO-area drop vias removed by hand).
+- Inner-layer net zones (planes, rail pours, fills; not the guards): 0.5 mm clearance, solid pad connection, solid outline; L3/L4 fills min width 0.5 mm (no slivers).
+- +-12V rebuilt (tools/pcb_cleanup_2026-11-28/s3fix.py): octilinear zones over the LDO-input via clusters (L3 +12V: U5+U4 and U2; L4 -12V: U3);
+  straight trunk at y 164.4 under CH4; spine moved to the far right under the banana jacks (+12V x 228.8, -12V x 234.4) so the +-9V pours stay whole;
+  all 90-degree corners chamfered to 45; branch ends snapped onto the trunk/spine centreline; trunk/spine trimmed to their last junction.
+  Branches join the spine directly (comb, one per row), never chain channel to channel, so no rail track runs vertically through the +-9V pours.
+- DRC: 0 errors; unconnected 118 (DAC/ADC only). Backup: _backup_2026-11-28/before_S3_rework.
+
+## 2026-11-28 l: S3 rework 3 + S5 local (user-approved "write it")
+- Base: the user's 19:06 save (zones refilled only). The L-shaped 12V pour was previewed and dropped.
+- L3/L4 zones explicit and non-overlapping, outlines 0.5 mm apart (measured 0.5 mm on the refilled plot):
+  removed ISO_GND_FILL_L3_L4 and GND_FPGA_FILL_L3_L4; added ISO_GND_BOT_L3_L4, GND_FPGA_L3_TOP / _BOT (In2), GND_FPGA_L4 (In3);
+  +-9V outlines moved 0.5 mm off +3V3 / +5V. Stale fills stripped from In2/In3 zones (refill with B).
+- +-12V tracks rebuilt (s3T.py): trunk y 163.8, spines x 228.8 (+12V) / 234.4 (-12V), one branch per via row from the via centre;
+  LDO-input octagons kept; every bend/junction a shared vertex, every end on a via or pin centre, angles 0/45/90 (0 loose ends).
+- S5 local (s5_local2.py): V_MONn -> U21-U24 input, V_ELECn_MON feedback under the package (same shape x4), V_ISO5_MON R58-R59, D3-R11;
+  all vertices on pad centres. U21 pin 2: -9V via under the body removed, escape copied from U22.
+  Not routed (end on U8/U15/U16, user): DAC_CMD1-4, I_MON1-4, V_ELECn_MON to ADC, rail monitors.
+- DRC: 0 errors, parity clean; unconnected 118 -> 108. Backup: _backup_2026-11-28/before_S3rework3_S5.
+
+## 2026-11-28 m: Layout review rework (user-approved "write it"); base = the user's 20:38 save
+- Replicated the user's channel 1 to CH2-4 (rep2.py): poses, channel-net copper, in-band ISO_GND / +-9V / +-12V / +HV copper and vias,
+  +-12V inner branches, V_ELECn_MON feedback, teardrops. CH1 has no PUMP_OUT guard / NORAIL any more, so CH2-4 lost theirs too.
+- Two geometry changes to make CH1 replicable (prefix.py): CH1 PUMP_REF top run on B.Cu dips to y 56.65 for x 160.6-165
+  (copy was 0.1 mm from the next channel's I_SENSE); +HV bus on B.Cu moved from x 208.2 to 208.3 (copied cap vias were 0.90 mm away).
+- Track continuity repair (cont.py): ends onto pad / via centres, T junctions as shared vertices, collinear merge. Loose ends 403 -> 162
+  (left: ~100 S4 SPI ends inside pads, ~50 ground stubs into the U15/U16 centre pours).
+- Removed the leftovers of the deleted ISO_ENABLE trunk: 3 dangling vias, 6 segments (prune.py).
+- Rules: "FPGA barrier" 7 mm clearance rule removed (rule area ISOLATION_BARRIER stays). Net class PUMP_FLOAT added (extra class, cyan)
+  for PUMP_OUT, PUMP_REF, I_SENSE, PUMP_V+/-, Q1/Q2_BASE, BIAS_R3_D1, BIAS_D2_R4, LIM_SRC_A/B, LIM_OUT.
+- Mounting holes H1-H6: keep-out re-centred on the hole (H2/H3/H6 were 14 mm off), mask opening = keep-out dia 6.5 mm (bare FR4 ring).
+- ISO_GND test points parked below the board: TP118/130, 218/230, 318/330, 418/430, TP3, TP4, TP6, TP7, TP8. TP31 left in place.
+- DRC: 0 errors, parity clean; unconnected 112 -> 124 (= the 12 newly parked test points). 2 connection-width warnings at U6 pins 3 / 5.
+- Backup: _backup_2026-11-28/before_review_rework (pcb, pro, dru). Tools: tools/pcb_review_2026-11-28/.
+
+
+## 2026-11-28 (n) Re-replicate CH1 (user's 21:08 save) + bottom mounting holes
+- rep2.py (live -> CH2-4, skip TP118/TP130): poses, channel nets, shared-net band (ISO_GND, +-9V, +-12V, +HV, ISO_ENABLE, F/B only). Inner +-12V spine/branches left as routed by user (inner() disabled).
+- cont.py continuity pass.
+- fix_q.py: D209/D309/D409 +12V In2 branches moved to the replicated via (y 101+27k) with one 45 deg jog at the x 228.8 spine; ISO_GND via at (208.5, 75.575+27k) removed (shorted the +HV B.Cu bus at x 208.3), its F.Cu stub re-run 45 deg to the ISO_GND via at (210.25, 75.75+27k), all 4 channels.
+- move_holes.py: H2 (76,186), H6 (154.5,186), H3 (233,186); keepouts moved with the holes.
+- DRC: 0 shorts, 124 unconnected (= before), 0 dangling. Backup: _backup_2026-11-28/before_rep3_holes/
+
+## 2026-11-28 (o) LDO cells rotated 180 deg + +-12V spine at x 231.25
+- rot_cells.py: U5/U4/U2/U3 cells (LDO + Cin/Cout/NR + FB divider, their F/B copper, vias, pours, teardrops) rotated 180 deg about their own centres (109.375,153.5) (109.375,162.5) (127.875,153.5) (127.875,162.5). +-12V inputs now on the left. D3/R11 unchanged. +12V In2 strip shared by U5/U4 split per cell.
+- LDO +-12V feeds left OPEN for the user: In2 (100.05,180.35)-(113.5,166.9)-(113.5,166.0) stub; In2 (147,165.5)-(134.5,153) stub; In3 (143.5,162)-(134.5,162) and (132,170)-(132,166) stubs.
+- spine231.py: CH1 +-12V inner shape copied to CH2-4; one spine per rail at x 231.25 (+12V In2, -12V In3), old 228.8 / 234.4 spines removed, 45 deg into the y 165.5 trunks.
+- DRC: 0 shorts/clearance; unconnected 124 (121 before + the 3 open LDO feeds); 4 dangling = the cut feed stubs.
+- TEMP net colours (+12V magenta, -12V orange; net_color_mode ALL). RESTORE on approval: net_colors null, .kicad_prl board.net_color_mode 1.
+- Backup: _backup_2026-11-28/before_ldo_rot_spine231/
+
+## 2026-11-28 (p) ADC B cell = ADC A cell, fiducials, DAC/ADC channel order reversed
+- rep_adc.py: U15 cell (C64..C72 poses, 151 copper items on +5V, +3V3, ISO_GND, ADCA_*) copied to U16 (C73..C81, ADCB_*), offset (0, +29.94). U16 spare-input parts R48..R51, TP48..TP52 not moved.
+- sch_swap_fid.py (schematic, hierarchical-label names only, no geometry moved):
+  - DAC U8: OUT0..OUT3 = DAC_CMD4..DAC_CMD1 (was CMD1..CMD4). OUT3 = CH1, OUT0 = CH4.
+  - ADC U15: V1..V8 = I_MON4, V_ELEC4, I_MON3, V_ELEC3, I_MON2, V_ELEC2, I_MON1, V_ELEC1 (was CH1..CH4).
+  - ADC U16: V1 = V_ISO5_MON, V2 = V_RAILN_MON, V3 = V_RAILP_MON, V4 = I_RET_SENSE (was I_RET, RAILP, RAILN, ISO5).
+  - FPGA firmware must follow: DAC channel address and ADC frame order per stimulator channel are reversed.
+  - Design notes P1 / P2 updated. Netlist diff vs before = exactly these 16 pins + FID1..3.
+  - Root sheet: FID1..FID3 (STIM_Rev1:Fiducial -> STIM_Rev1:Fiducial_1mm_Mask2mm); symbol + footprint added to lib/.
+- pcb_swap_fid.py: U8/U15/U16 pad nets follow the schematic; FID1 (81,58), FID2 (228,58), FID3 (81,184), top side, three corners.
+- DRC with parity: 0 parity issues, 0 shorts/clearance; unconnected 243 -> 206.
+- TEMP net colours (channel nets red/orange/green/blue = CH1..4, ADC B monitors magenta, ADCB_* yellow; net_color_mode 0). RESTORE on approval: net_colors null, .kicad_prl board.net_color_mode 1.
+- Backup: _backup_2026-11-28/before_adcB_fid_chswap/
+
+## 2026-11-29 (q) SPI stage 1: J4 -> U15 -> U8 on L6
+- spi1.py, 86 segments + 14 vias, 0.2 mm, explicit lanes (no autorouter):
+  - L6 trunks MISO / SCLK / MOSI: west of J4 (x 105.75-106.75), jog east above pin 1, north at x 107.5 / 108.3 / 109.1, rows y 64.1-65.3 over U8. Tap vias at (107.5,96) (108.3,94.5) (109.1,97.5) with F.Cu stubs to U15 pins 24 / 12 / 29.
+  - L6 lanes CS_DAC 109.9, LDAC 110.55, CLR 111.2, FAULT_N 111.85 to U8; CS_ADC 112.5 to U15 pin 13.
+  - LDAC, FAULT_N, CS_ADC enter their lane through a short F.Cu hop + via at J4 (pins 6, 4, 5): keeps the L6 lane order planar without changing the J4 pin order.
+- DRC: no new violations, parity 0, unconnected 50 -> 39. (2 HV-to-LV clearance errors at (150.5,170.97) ISO_GND via vs -HV track were already there.)
+- NOT routed yet (stage 2): CONVST, ADC_RST, BUSY, and SCLK / MOSI / MISO to U16.
+- TEMP net colours on the 8 routed nets, net_color_mode 0. RESTORE on approval: net_colors null, .kicad_prl board.net_color_mode 1.
+- Backup: _backup_2026-11-29/before_spi_stage1/
+
+## 2026-11-29 (r) SPI stage 2 (0.25 mm grid) + curved teardrops
+- spi2.py, all new vertices on the 0.25 mm grid (pad centres excepted), 0.2 mm tracks:
+  - BUSY: L6 west of J4 (x 107.0 / 105.5 / 104.25 / 106.5), via (106.5,95.25), F.Cu stub y 95.25 to U15 pin 14.
+  - CONVST: L6 J4.11 -> U16 via (121.5,124.5); branch at (113.75,128.5) north on x 113.75, over U15 at y 93.25, via (121.5,95.5).
+  - ADC_RST: L6 J4.12 -> U16 via (120.5,125.25), loop east of the CONVST via, north on x 114.5, y 93.75, via (120.75,96.25).
+  - SCLK -> U16: via (116.0,94.5) on the U15 tap stub, L6 x 115.25, via (119.75,122.5), F.Cu between CS_ADC_B and ADC_RST to pin 12.
+  - MOSI -> U16: via (113.0,104.25) on the U15 tap stub, L6 x 113.0, via (113.0,126.75), F.Cu x 111.5 to pin 29.
+  - MISO -> U16: F.Cu hop from J4.8, via (112.25,121.5), L6, via (112.25,127.5), F.Cu to pin 24.
+  - CS_ADC (user's): L6 lane moved x 114.5 -> 116.0 (hop via now (116.0,113.25)) to open two lanes west of it.
+- td_curved.py: 178 vias had no teardrop block (KiCad skips those) -> added; curved_edges yes on all 1672 pad / via blocks.
+  Teardrops regenerated by kicad-cli (drc --refill-zones --save-board): 1478 -> 1710, all curved.
+- DRC: no new violations, parity 0, unconnected 39 -> 31. Not routed: ISO_ENABLE J4.1 -> B.Cu trunk at (138,112).
+- TEMP net colours on 7 nets, net_color_mode 0. RESTORE on approval: net_colors null, .kicad_prl board.net_color_mode 1.
+- Backup: _backup_2026-11-29/before_spi_stage2/
+
+## 2026-11-29 (s) SPI J4 -> ADCs re-routed systematically (replaces stage 2 and the U15 taps)
+- spi3.py: ripped 103 items (all J4 -> U15 / U16 SPI copper, user's taps, CS_ADC, CS_ADC_B, TP48 track, U16 CONVST / RST vias). Kept: isolator stubs, L6 trunks and lanes to U8, U8 fan-out, LDAC / FAULT_N hop vias.
+- Order routed: MOSI, MISO, SCLK (3 loads) -> CONVST, ADC_RST (2 loads) -> CS_ADC, CS_ADC_B, BUSY, TP48.
+- Scheme: each J4 pin reaches its L6 lane by a straight top-layer hop at the pin's own y; L6 lanes 0.75 mm apart, x 113.0-116.75 beside J4 and 115.0-117.25 past U15 (under the left pin row);
+  ADC top pins by a top-layer fan, rows 0.75 mm apart (U15 y 93.5-96.5, U16 y 126.5-129.5); MOSI J4.2 -> U15.29 direct on top; CONVST / ADC_RST J4 -> U16 are the fan rows themselves.
+- All vertices on the 0.25 mm grid (pad centres excepted). Teardrops regenerated by kicad-cli, curved.
+- DRC: identical to before (2 old HV-to-LV errors, 30 unconnected), parity 0. ISO_ENABLE J4.1 still open.
+- TEMP net colours on 8 nets, net_color_mode 0. RESTORE on approval: net_colors null, .kicad_prl board.net_color_mode 1.
+- Backup: _backup_2026-11-29/before_spi_systematic/
+
+## 2026-11-29 (t) Pump copper void copied to CH2-CH4
+- rep_void.py: the CH1 inner-layer keep-out (In1..In4, no pours / tracks, 869 mm2, x 150.5-205.5, y 58-79.5) named PUMP_VOID_CH1 and copied at +27 / +54 / +81 mm as PUMP_VOID_CH2..4.
+- Zones refilled by kicad-cli. DRC identical to before (27 unconnected, 1 isolated copper, 2 old HV-to-LV errors): no rail or pad lost its connection.
+- Between two voids a 6 mm rib of plane remains (y 79.5-85.0 etc.): this is where the -HV and monitor lines are planned on L3 / L4.
+- Backup: _backup_2026-11-29/before_pump_voids/
+
+## 2026-11-29 (u) Silkscreen, designators, barrier lines, 3D bodies
+- silkfix.py (two passes against DRC):
+  - 36 reference designators moved next to their parts (off pads, off other silk, off each other).
+  - J3 / J4 bottom-side pin labels rewritten from the real pad nets (21 were wrong: they still showed the pin order from before the J3 / J4 reorder). J4 label column moved from x 109.0 to 109.9, off the pads.
+  - Isolation barrier dashed lines regenerated: top side broken only where a courtyard crosses (U6, U7, U19, U20, U1); bottom side continuous except under U1's pins.
+  - Banana-jack silk outside the board outline removed (J105..J405, J6: 35 segments).
+- 3D: U15 / U16 -> LQFP-64_10x10mm_P0.5mm.step, U8 -> QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm.step (KiCad stock models copied to lib/3d_models); same model line added to the two library footprints.
+- DRC: silk_overlap 24 -> 0, silk_over_copper 40 -> 0, silk_edge_clearance 10 -> 0. Electrical results unchanged.
+- tp_find.py: candidate spots for the 11 parked ISO_GND test pins (reported only, not placed).
+- hvn.py: -HV L4 comb attempt, NOT applied (no legal via spot at R151 / R251 / R351, see chat).
+- Backup: _backup_2026-11-29/before_silk_3d/
+
+## 2026-11-29 (v) -HV stage 1 of 3 (-HV > analog monitors > +/-9 V)
+- hv2.py (TX 139.5, RY 84.25): -HV on L4 (In3), 0.5 mm, ~189 mm. Via 0.8/0.4 at (166.5,163.25) + F stub to R451.2; trunk y 164 west, x 139.5 north to y 84.75; rows y 84.25 / 111.25 / 138.25 east, 45 deg up to vias (166, 82 / 109 / 136); 1 mm F stubs to R151 / R251 / R351 pad 2.
+- B.Cu jogs (0.5 mm) for 1.5 mm HV-HV clearance at those vias: I_SENSE CH1-3 (y 81.25 > 79.8 from x 162.5), PUMP_REF CH2-4 (y 84.25 to x 167.7, then up to 81.85).
+- Trunk x 141.5 rejected: shorts TP119..TP419 (DAC_CMD, x 141.0).
+- Zones refilled and teardrops regenerated by kicad-cli (--save-board).
+- DRC: unconnected 43 -> 40; clearance 2 (pre-existing HV to LV at (150.5,170.965)); shorts 0.
+- Net colours set for review: -HV magenta, moved I_SENSE / PUMP_REF cyan (net_color_mode 0). To be cleared at the next stage.
+- ana.py: full analog + -HV prototype, NOT applied (superseded for -HV by hv2.py; analog lanes to be re-planned around the trunk).
+- Backup: _backup_2026-11-29/before_hv_minus/
+
+## 2026-11-29 (w) Re-replicate CH1 (user's 22:24 save, after the user's -HV rework)
+- User rework noted: -HV L4 trunk now 1.0 mm at x 141.0 from the (152,174.465) vias, rows y 84.25 / 111.25 / 138.25; R451 fed by the existing F track; TP219 / TP319 / TP419 parked off-board (their old spot x 141 is under the trunk); -12V L4 re-run.
+- pre_pref.py: CH1 PUMP_REF B.Cu takes the -HV-clearing jog (155.85,61.4)>(160.0,57.25)>(167.7,57.25)>(170.1,54.85), 0.3 mm, so replication keeps the 1.5 mm HV-HV gap at the -HV vias in CH2-4.
+- rep3.py (= rep2 + DAC_CMD nets and ISO_ENABLE left alone; skip TP118 TP130 TP119) + cont.py. No footprint moved. PUMP_REF 0.3 mm and I_SENSE jog now identical in all channels.
+- Zones refilled / teardrops regenerated (kicad-cli --save-board). Net colours cleared.
+- DRC: unconnected 43 = before; clearance: the pre-existing HV to LV spot at (150.5,170.965) only; 0 shorts, 0 new dangling.
+- Backup: _backup_2026-11-29/before_rep4/
+
+## 2026-11-29 (x) Analog monitor lines, stage 2 of 3: all on B.Cu (L6)
+- Context: user moved the pump nets (PUMP_REF, PUMP_OUT, PUMP_V+/-, I_SENSE, Q1/Q2_BASE) from B.Cu to In2 in all channels (22:41 save), freeing L6.
+- mon6.py (RV 83.5, RI 84.0): V_ELEC1..4_MON, I_MON1..4, 0.2 mm. U15 pin > F stub > via (134.0, pin y) > B.Cu lanes x 142.0 / 143.5 / 145.25 / 146.25 > rib rows y 83.5 / 84.0 (+27k) > vias (205.5, 81.0+27k) V and (196.0, 81.75+27k) I > F stubs to U2x.4 / Ux15.6. CH1 runs along y 59.75 / 60.25, steps to 59.25 / 59.75 at x 157 (H5 keepout vs PUMP_OUT via), then y 57.0 / 57.5 from x ~174.5.
+- REMOVED for now (user): +HV B.Cu rib runs x 170.8 - 197.45 at y 57.2 / 84.2 / 111.2 / 138.2 and their vias at x 170.8. Bus x 208.3 and its diagonals kept (dangling). The 4 +HV drops are OPEN and must be re-routed.
+- mon.py: L3 variant of the same plan, NOT applied.
+- Zones refilled / teardrops regenerated (kicad-cli --save-board).
+- DRC: unconnected 43 -> 39 (-8 monitor nets, +4 +HV drops); 0 shorts; clearance: pre-existing HV to LV spot at (150.5,170.965) only; 8 track_dangling = +HV stubs.
+- Net colours for review: V_ELECn_MON cyan, I_MONn amber. To be cleared at the next stage.
+- Backup: _backup_2026-11-29/before_analog_L6/
+
+## 2026-11-29 (y) Layer swap (user plan): signals L6 -> L4, HV L4 -> L6, +/-12V distribution taken out
+- rm12.py: +12V In2 tracks (42 segments, ~576 mm) and -12V In3 tracks (40 segments, ~520 mm) REMOVED for now (user: non-critical). Their vias, the LDO-cell F/B copper and the zones stay. Old routes are in the backup below.
+- s3prep.py + mon6.py (MONLAYER=In3.Cu, RV 83.0, RI 83.5): the 8 monitor lines regenerated on In3 (same lanes x 142.0 / 143.5 / 145.25 / 146.25, rib rows 0.5 mm further north to pass the +HV via at (170.8, 84.2+27k)); +HV B.Cu rib runs x 170.8 - 197.45 and their vias restored.
+- swap46.py (-HV, HVNUDGE 140.75): B.Cu -> In3: ISO_ENABLE, I_RET_SENSE, V_RAILP_MON, V_RAILN_MON. In3 -> B.Cu: -HV, trunk moved x 141.0 -> 140.75 (1.0 mm HV-LV rule vs ISO_GND vias at x 142.75). SPI at the isolators stays on B.Cu.
+- Trial results kept for the record: with -12V on B.Cu it crosses +HV 7x (once per channel is topologically forced); with -12V on In3 it crosses the moved signals 24x.
+- xing.py: own same-layer different-net touch check (kicad-cli DRC missed track crossings in one run). Result: 0 on F / In2 / In3 / B.
+- Zones refilled / teardrops regenerated (kicad-cli --save-board).
+- DRC: unconnected 39 -> 52 (+17 removed 12 V links, -4 +HV drops reconnected); clearance: only the pre-existing ISO_GND via (150.5,170.965) vs -HV, now on F.Cu and B.Cu.
+- OPEN: +12V / -12V distribution to re-route; +/-9V; ISO_GND and DAC_CMD test points; ISO_GND via at (150.5,170.965).
+- Net colours for review: -HV magenta, +HV orange, monitor lines cyan, ISO_ENABLE white.
+- Backup: _backup_2026-11-29/before_layer_swap/
+
+## 2026-11-29 (z) +/-9V and +/-12V distribution, stage 3 of 3 (option A, hybrid)
+- Base: user's 23:17 save (monitor lines re-drawn on In3 by the user, I_MON vias at x 135, +HV B.Cu re-drawn, TP119 parked).
+- pwrA.py (+ pchk.py own clearance check incl. through-hole pads, xing.py, then DRC):
+  - +12V (In2): old U1 > LDO inputs > DAC wall x 138.25 > R44 restored from _backup/before_layer_swap; east spines x 202.25 (side-step to 203.25 below y 164) and x 211.0; bottom row y 180.0 to the old y 182.25 piece at U1.
+  - -12V: In3 links at U1 / U3 restored (as before); new via (119.0,159.5); In2 from there: DAC wall x 137.0 to R45, east spine x 194.5 (195.0 below y 164), bottom row y 178.75 to (123.5,173).
+  - +9V: In2 west spine x 145.25 (U109..U409) to the LDO output (131.25,163); In2 east spine x 207.25; B.Cu row y 177.5 from via (207.25,177.5) to (131.25,164).
+  - -9V: In2 west spine x 147.75 to (131.25,172); In2 east spine x 213.5; B.Cu row y 178.5 from via (213.5,178.5) to (131.25,173).
+  - Taps <= 1 mm to the existing drop vias. All four bottom rows step north (x 173 - 184.5) around the HV input connector pads at (175.75 / 181.8, 180.0).
+- ~1460 mm track, 0.5 mm (restored pieces keep 1.0 / 0.5), 3 new vias.
+- DRC: unconnected 53 -> 20 (left: ISO_GND test points / U8 pads 15, DAC_CMD test points 4, one DAC-sheet net); 0 shorts; no new clearance errors; own crossing check 0 on F / In2 / In3 / B.
+- KNOWN: 8 new items_not_allowed: the -12V spine (x 194.5) and +12V spine (x 202.25) cross the four PUMP_VOID keepouts (tracks not allowed, In1-In4). The user's pump nets on In2 already give 160 of the same. Keepout policy to be decided.
+- KNOWN: +/-9V rows on B.Cu (HV layer) at the bottom edge; ~0.24 mm margin over the 1.0 mm rule at the HV source vias.
+- Zones refilled / teardrops regenerated (kicad-cli --save-board). Net colours for review: +12V red, -12V blue, +9V amber, -9V teal.
+- Backup: _backup_2026-11-29/before_power/
+
+## 2026-11-29 (aa) Layout review (mixed signal + HV) and rule set v2: findings as rules, no copper moved
+- Review of the 23:54 save with tools/audit.py, DRC and the IEC 60664-1 / IPC-2221B spacing calculation. Board file unchanged by this entry.
+- Finding: +HV_CH / -HV_CH (the +/-110 V rails after the 0R links R151..R451) were in no HV net class, so no HV band rule applied to them.
+  - hvdir.py: net class directive labels on the pump sheet (analog-current-pump.kicad_sch, at (207.01, 55.88) HV_POS and (207.01, 162.56) HV_NEG; one sheet = four channels). The same assignment is cached in STIM_Rev1.kicad_pro (netclass_assignments), which is what eeschema writes on save. Checked: netlist export gives class HV_POS / HV_NEG for all 8 nets.
+  - Effect in DRC: 12 new clearance errors, all -HV_CH to ISO_GND on F.Cu, same in every channel: R151 pad 1 to the ISO_GND via at (167.8, 78.2) 0.575 mm; to the ISO_GND track at (169.0, 78.2) 0.625 mm; Q102 pad 2 to C149 pad 1 0.95 mm (rule 1.0 mm). +HV_CH passes. Copper NOT moved (user decision: rules first).
+- dru_add.py: STIM_Rev1.kicad_dru gets a "Review 2026-11-29" block: warning rule "HV to LV margin under 20 percent" (physical_clearance 1.2 mm, tracks / vias, outer layers; 26 warnings now); notes on material group (IIIb would need 1.5 / 2.2 mm creepage; not a DRC rule because it fires ~150 times on via barrels) and on what KiCad DRC cannot express (L3 / L4 stacked runs, return vias, stitching).
+- Still reported, unchanged: ISO_GND via (150.5, 170.965) 0.70 mm from -HV on F.Cu and B.Cu; 160 items_not_allowed (pump nets on In2 inside PUMP_VOID_CHn: policy to be discussed).
+- CORRECTION to the review as first reported: "I_MON runs through the pump voids" and "the +/-12 V spines cross the voids" were wrong. audit.py had used the voids' bounding boxes; the user's reshaped 24-point void polygons do not contain those tracks (and DRC agrees). audit.py should use the polygons (to fix).
+- DRC now: errors: 160 items_not_allowed, 16 unconnected (15 ISO_GND test points / U8 pads, 1 DAC-sheet net), 14-15 clearance (12 new + the -HV / ISO_GND via spot). Warnings: 26 margin.
+- Backup: _backup_2026-11-29/before_rules_v2/
