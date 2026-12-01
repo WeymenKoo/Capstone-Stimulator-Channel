@@ -39,3 +39,16 @@ CLAUDE.md
 
 # Dated KiCad backups made before scripted board edits (kept on the design PC only)
 _backup_*/
+
+# Repository rule: the only Markdown files are these three READMEs, the only code is the bench capture scripts,
+# and the KiCad folders hold the project, libraries, templates and outputs only
+*.md
+!/README.md
+!/01_client_board/README.md
+!/02_rev1_channel/README.md
+*.py
+*.js
+*.sh
+!/01_client_board/bench/*.py
+02_rev1_channel/Kicad Projects/*/tools/
+02_rev1_channel/Kicad Projects/*/Documentation/
