@@ -56,66 +56,6 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -22.02 -3.33)
-		(end -19.02 -3.33)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "adb8c3a6-5f92-4358-a018-fd92cd924fdb")
-	)
-	(fp_line
-		(start -22.02 8.41)
-		(end -22.02 -3.33)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "94ac2824-9b9f-4ca3-8c1f-f1f13fe31cc2")
-	)
-	(fp_line
-		(start -19.02 -4.33)
-		(end -9.79 -4.33)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "4d04d7e3-f330-4e37-9ad6-b77ca13fc8f1")
-	)
-	(fp_line
-		(start -19.02 -3.33)
-		(end -19.02 -4.33)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "4f865fa8-6b0e-4c38-b783-20e01e8ac5df")
-	)
-	(fp_line
-		(start -19.02 8.41)
-		(end -22.02 8.41)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "084ce7af-5da4-4b1e-aeea-c83a1e6f520b")
-	)
-	(fp_line
-		(start -19.02 9.41)
-		(end -19.02 8.41)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "d0aefb07-e337-422d-ac5c-71c758b8cc8f")
-	)
-	(fp_line
 		(start -9.79 -4.33)
 		(end -0.561 -2.33)
 		(stroke
@@ -124,16 +64,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "14268671-a081-4b58-a90e-8b39e80ce3b6")
-	)
-	(fp_line
-		(start -9.79 9.41)
-		(end -19.02 9.41)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "6abbc09e-a2a9-4b40-a4d1-4604ba4d0fda")
 	)
 	(fp_line
 		(start -0.561 -2.33)
@@ -421,13 +351,13 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/lib/3d_models/CalTest_CT3151_Red.step"
 		(offset
-				(xyz 2.63 -2.54 0)
-			)
+			(xyz 2.63 -2.54 0)
+		)
 		(scale
-				(xyz 1 1 1)
-			)
+			(xyz 1 1 1)
+		)
 		(rotate
-				(xyz 90 180 -90)
-			)
+			(xyz 90 180 -90)
+		)
 	)
 )

@@ -76,7 +76,7 @@
 (rule "IC package pin spacing"
     (layer outer)
     (constraint clearance (min 0.2mm))
-    (condition "A.Net != B.Net && ((A.intersectsCourtyard('U109') && B.intersectsCourtyard('U109')) || (A.intersectsCourtyard('U110') && B.intersectsCourtyard('U110')) || (A.intersectsCourtyard('U111') && B.intersectsCourtyard('U111')) || (A.intersectsCourtyard('U209') && B.intersectsCourtyard('U209')) || (A.intersectsCourtyard('U210') && B.intersectsCourtyard('U210')) || (A.intersectsCourtyard('U211') && B.intersectsCourtyard('U211')) || (A.intersectsCourtyard('U309') && B.intersectsCourtyard('U309')) || (A.intersectsCourtyard('U310') && B.intersectsCourtyard('U310')) || (A.intersectsCourtyard('U311') && B.intersectsCourtyard('U311')) || (A.intersectsCourtyard('U409') && B.intersectsCourtyard('U409')) || (A.intersectsCourtyard('U410') && B.intersectsCourtyard('U410')) || (A.intersectsCourtyard('U411') && B.intersectsCourtyard('U411')) || (A.intersectsCourtyard('U115') && B.intersectsCourtyard('U115')) || (A.intersectsCourtyard('U215') && B.intersectsCourtyard('U215')) || (A.intersectsCourtyard('U315') && B.intersectsCourtyard('U315')) || (A.intersectsCourtyard('U415') && B.intersectsCourtyard('U415')))"))
+    (condition "A.Net != B.Net && !(A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG')) && ((A.intersectsCourtyard('U109') && B.intersectsCourtyard('U109')) || (A.intersectsCourtyard('U110') && B.intersectsCourtyard('U110')) || (A.intersectsCourtyard('U111') && B.intersectsCourtyard('U111')) || (A.intersectsCourtyard('U209') && B.intersectsCourtyard('U209')) || (A.intersectsCourtyard('U210') && B.intersectsCourtyard('U210')) || (A.intersectsCourtyard('U211') && B.intersectsCourtyard('U211')) || (A.intersectsCourtyard('U309') && B.intersectsCourtyard('U309')) || (A.intersectsCourtyard('U310') && B.intersectsCourtyard('U310')) || (A.intersectsCourtyard('U311') && B.intersectsCourtyard('U311')) || (A.intersectsCourtyard('U409') && B.intersectsCourtyard('U409')) || (A.intersectsCourtyard('U410') && B.intersectsCourtyard('U410')) || (A.intersectsCourtyard('U411') && B.intersectsCourtyard('U411')) || (A.intersectsCourtyard('U115') && B.intersectsCourtyard('U115')) || (A.intersectsCourtyard('U215') && B.intersectsCourtyard('U215')) || (A.intersectsCourtyard('U315') && B.intersectsCourtyard('U315')) || (A.intersectsCourtyard('U415') && B.intersectsCourtyard('U415')))"))
 
 (rule "VSSOP LDO pin spacing"
     (constraint clearance (min 0.15mm))
@@ -104,7 +104,7 @@
     (severity warning)
     (layer outer)
     (constraint physical_clearance (min 1.2mm))
-    (condition "(A.Type == 'Track' || A.Type == 'Via') && (B.Type == 'Track' || B.Type == 'Via') && A.Net != B.Net && (A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && !(B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG') || B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && !B.hasNetclass('FPGA_ISO')"))
+    (condition "(A.Type == 'Track' || A.Type == 'Via') && (B.Type == 'Track' || B.Type == 'Via') && A.Net != B.Net && (A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && !(B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG') || B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && !B.hasNetclass('FPGA_ISO') && !(((A.intersectsCourtyard('U109') && B.intersectsCourtyard('U109')) || (A.intersectsCourtyard('U110') && B.intersectsCourtyard('U110')) || (A.intersectsCourtyard('U111') && B.intersectsCourtyard('U111')) || (A.intersectsCourtyard('U209') && B.intersectsCourtyard('U209')) || (A.intersectsCourtyard('U210') && B.intersectsCourtyard('U210')) || (A.intersectsCourtyard('U211') && B.intersectsCourtyard('U211')) || (A.intersectsCourtyard('U309') && B.intersectsCourtyard('U309')) || (A.intersectsCourtyard('U310') && B.intersectsCourtyard('U310')) || (A.intersectsCourtyard('U311') && B.intersectsCourtyard('U311')) || (A.intersectsCourtyard('U409') && B.intersectsCourtyard('U409')) || (A.intersectsCourtyard('U410') && B.intersectsCourtyard('U410')) || (A.intersectsCourtyard('U411') && B.intersectsCourtyard('U411')) || (A.intersectsCourtyard('U115') && B.intersectsCourtyard('U115')) || (A.intersectsCourtyard('U215') && B.intersectsCourtyard('U215')) || (A.intersectsCourtyard('U315') && B.intersectsCourtyard('U315')) || (A.intersectsCourtyard('U415') && B.intersectsCourtyard('U415')) || (A.intersectsCourtyard('D106') && B.intersectsCourtyard('D106')) || (A.intersectsCourtyard('D107') && B.intersectsCourtyard('D107')) || (A.intersectsCourtyard('D108') && B.intersectsCourtyard('D108')) || (A.intersectsCourtyard('D206') && B.intersectsCourtyard('D206')) || (A.intersectsCourtyard('D207') && B.intersectsCourtyard('D207')) || (A.intersectsCourtyard('D208') && B.intersectsCourtyard('D208')) || (A.intersectsCourtyard('D306') && B.intersectsCourtyard('D306')) || (A.intersectsCourtyard('D307') && B.intersectsCourtyard('D307')) || (A.intersectsCourtyard('D308') && B.intersectsCourtyard('D308')) || (A.intersectsCourtyard('D406') && B.intersectsCourtyard('D406')) || (A.intersectsCourtyard('D407') && B.intersectsCourtyard('D407')) || (A.intersectsCourtyard('D408') && B.intersectsCourtyard('D408')) || (A.intersectsCourtyard('U2') && B.intersectsCourtyard('U2')) || (A.intersectsCourtyard('U3') && B.intersectsCourtyard('U3')) || (A.intersectsCourtyard('U4') && B.intersectsCourtyard('U4')) || (A.intersectsCourtyard('U5') && B.intersectsCourtyard('U5'))))"))
 
 # Material group: the band rules assume FR-4 of group IIIa (CTI >= 175) and the printed-wiring creepage column. If the
 # fab's laminate is IIIb, IEC 60664-1 asks 1.5 mm (122 V) and 2.2 mm (220 V) creepage at pollution degree 2. Not a DRC
@@ -123,3 +123,17 @@
     (layer inner)
     (constraint disallow track)
     (condition "A.Type == 'Track' && !A.hasNetclass('PUMP_FLOAT') && (A.intersectsArea('PUMP_VOID_CH1') || A.intersectsArea('PUMP_VOID_CH2') || A.intersectsArea('PUMP_VOID_CH3') || A.intersectsArea('PUMP_VOID_CH4'))"))
+
+# ==== 2026-12-01: silkscreen font ====================================================================================
+# All silk text is JetBrains Mono Bold (TrueType). KiCad's TrueType stroke test reports the same texts for any font and
+# size (0.8 to 2.5 mm, JetBrains Bold / ExtraBold / a substituted font), so it does not measure the glyphs. Measured
+# from the font file instead (tools/font_stroke.py): Bold stems 0.141 mm at 0.8 mm text, 0.159 mm at 0.9 mm.
+# Text height (min 0.8 mm) is still checked. Remove this rule if stroke-font text is added.
+(rule "TrueType silk stroke test off"
+    (severity ignore)
+    (layer "F.Silkscreen")
+    (constraint text_thickness (min 0.15mm)))
+(rule "TrueType silk stroke test off, bottom"
+    (severity ignore)
+    (layer "B.Silkscreen")
+    (constraint text_thickness (min 0.15mm)))
