@@ -2988,10 +2988,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "90a63a30-09a9-489f-be24-0c432d848d2b")
 		(property "Reference" "J2"
 			(at 100.33 97.79 0)
@@ -3015,7 +3015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "STIM_Rev1:Molex_Micro-Fit_3.0_43650-0203_1x02_P3.00mm_Horizontal"
+		(property "Footprint" "STIM_Rev1:Molex_Micro-Fit_3.0_43650-0202_1x02_P3.00mm_Horizontal"
 			(at 100.33 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3027,7 +3027,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/436500203"
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/436500202"
 			(at 100.33 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3051,7 +3051,7 @@
 				)
 			)
 		)
-		(property "MPN" "43650-0203"
+		(property "MPN" "43650-0202"
 			(at 100.33 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3110,7 +3110,7 @@
 				)
 			)
 		)
-		(property "Alternate" "43650-0200 needs a different footprint (single 3.0 mm centre peg hole)"
+		(property "Alternate" "43650-0200 / 43650-0201 fit the same land pattern (single 3.0 mm centre peg); 43650-0203 (metal clips) needs the old footprint"
 			(at 100.33 102.87 0)
 			(hide yes)
 			(show_name no)

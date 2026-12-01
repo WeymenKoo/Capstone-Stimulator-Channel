@@ -1,0 +1,153 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T02:11:29",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334",
+            "violations": []
+        },
+        {
+            "path": "/[2] Interface - FPGA J3 & SPI Isolator/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/114e91be-7f72-4d1b-af60-80afd734c29a",
+            "violations": []
+        },
+        {
+            "path": "/[3] Interface - DAC (DAC81408)/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/7c14932f-2e34-4ecb-ac99-994f2f04620f",
+            "violations": []
+        },
+        {
+            "path": "/CH1/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/9d0bdb08-6c29-5890-90c8-6fbe493cc345",
+            "violations": []
+        },
+        {
+            "path": "/CH1/Input Clamp & Buffer/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/9d0bdb08-6c29-5890-90c8-6fbe493cc345/c696ab63-6e27-5310-bf58-acd9f38b7949",
+            "violations": []
+        },
+        {
+            "path": "/CH1/Howland Current Pump/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/9d0bdb08-6c29-5890-90c8-6fbe493cc345/15416e61-56a0-5b0d-b090-bfa41cf71886",
+            "violations": []
+        },
+        {
+            "path": "/CH1/Limiter & PhotoMOS/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/9d0bdb08-6c29-5890-90c8-6fbe493cc345/f069f885-88b4-57b7-9482-f6ec165967cf",
+            "violations": []
+        },
+        {
+            "path": "/CH2/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/ecbc1c2c-07dc-54da-af77-4f697fa6928c",
+            "violations": []
+        },
+        {
+            "path": "/CH2/Input Clamp & Buffer/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/ecbc1c2c-07dc-54da-af77-4f697fa6928c/c696ab63-6e27-5310-bf58-acd9f38b7949",
+            "violations": []
+        },
+        {
+            "path": "/CH2/Howland Current Pump/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/ecbc1c2c-07dc-54da-af77-4f697fa6928c/15416e61-56a0-5b0d-b090-bfa41cf71886",
+            "violations": []
+        },
+        {
+            "path": "/CH2/Limiter & PhotoMOS/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/ecbc1c2c-07dc-54da-af77-4f697fa6928c/f069f885-88b4-57b7-9482-f6ec165967cf",
+            "violations": []
+        },
+        {
+            "path": "/CH3/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28",
+            "violations": []
+        },
+        {
+            "path": "/CH3/Input Clamp & Buffer/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28/c696ab63-6e27-5310-bf58-acd9f38b7949",
+            "violations": []
+        },
+        {
+            "path": "/CH3/Howland Current Pump/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28/15416e61-56a0-5b0d-b090-bfa41cf71886",
+            "violations": []
+        },
+        {
+            "path": "/CH3/Limiter & PhotoMOS/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28/f069f885-88b4-57b7-9482-f6ec165967cf",
+            "violations": []
+        },
+        {
+            "path": "/CH4/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/99dc508b-ab7b-52f8-bd3b-576ba43e7cd9",
+            "violations": []
+        },
+        {
+            "path": "/CH4/Input Clamp & Buffer/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/99dc508b-ab7b-52f8-bd3b-576ba43e7cd9/c696ab63-6e27-5310-bf58-acd9f38b7949",
+            "violations": []
+        },
+        {
+            "path": "/CH4/Howland Current Pump/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/99dc508b-ab7b-52f8-bd3b-576ba43e7cd9/15416e61-56a0-5b0d-b090-bfa41cf71886",
+            "violations": []
+        },
+        {
+            "path": "/CH4/Limiter & PhotoMOS/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/99dc508b-ab7b-52f8-bd3b-576ba43e7cd9/f069f885-88b4-57b7-9482-f6ec165967cf",
+            "violations": []
+        },
+        {
+            "path": "/[20] Return & Shunt/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/2354af35-49b9-513f-bf34-cd6a0de66331",
+            "violations": []
+        },
+        {
+            "path": "/[21] Interface - ADC Front End/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/265cbfdc-3fa0-536e-95e5-b0b90077f84e",
+            "violations": []
+        },
+        {
+            "path": "/[22] Interface - ADC (2 x ADS8688)/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/4b7c7ece-13b3-4546-8c13-c3483238e92d",
+            "violations": []
+        },
+        {
+            "path": "/[23] Power - HV Input & Fusing/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/a3a00a2e-c646-512b-a4ef-7587689cfda9",
+            "violations": []
+        },
+        {
+            "path": "/[24] Power - Aux Input & +/-12 V Module/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/72ffb2f1-ae13-5145-9887-f498a8b07bfc",
+            "violations": []
+        },
+        {
+            "path": "/[25] Power - LDO Rails/",
+            "uuid_path": "/801725e5-e50b-4629-8dff-f10f88598334/5d3b7a1e-2f44-4c0e-9a61-13c0f0e3a0d1",
+            "violations": []
+        }
+    ],
+    "source": "STIM_Rev1.kicad_sch"
+}

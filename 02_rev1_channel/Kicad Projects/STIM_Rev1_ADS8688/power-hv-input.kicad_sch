@@ -3193,10 +3193,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "232d87e3-8119-572c-bae6-fad7964e51e8")
 		(property "Reference" "J1"
 			(at 96.52 105.41 0)

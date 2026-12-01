@@ -1110,10 +1110,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d7980c33-d1a6-5360-9be3-166bd36b5a26")
 		(property "Reference" "J6"
 			(at 109.22 100.33 0)
