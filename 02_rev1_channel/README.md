@@ -1,22 +1,40 @@
-# 02_rev1_channel: STIM Rev 1 channel
+# STIM Rev 1 PCB
 
-One digitally controlled ±100 V stimulator channel: AD5761R command DAC, bootstrapped Howland current pump (INA149),
-PhotoMOS output switches, two ADS8689 read-back ADCs and ISO7741 digital isolators to the FPGA. Bench prototype for
-dummy loads only. Status: schematic complete (rev 2.1.0-dev, PRELIMINARY); PCB placed, routing in progress (the KiCad files are a
-snapshot of the work in progress).
+Four-channel, digitally controlled ±100 V stimulator board. Each channel is a bootstrapped Howland current pump
+(INA149, 1 mA/V) with a PhotoMOS output switch and park, on shared ±100 V rails with one always-connected return
+electrode. Command from a DAC81408 8-channel DAC, read-back through on-board ADCs, SPI and enable from the FPGA (Red
+Pitaya) through ISO7740 / ISO7741 digital isolators, ±12 V from an isolated RECOM RS3-1212D. 165 × 138 mm, 6 layers.
+Bench prototype for dummy loads only; not a safety sign-off.
+
+## KiCad projects
+
+Open in KiCad 10. Install the JetBrains Mono font first (silkscreen).
+
+| Folder | Board |
+|---|---|
+| `Kicad Projects/STIM_Rev1/` | Main board, read-back on two AD7606B ADCs |
+| `Kicad Projects/STIM_Rev1_ADS8688/` | Variant with two ADS8688 ADCs (U15 fitted, U16 DNP); CH3 / CH4 and the rail monitors not fitted |
+
+Each project folder holds only the files below (the output folders exist so far for `STIM_Rev1` only):
 
 | Path | Contents |
 |---|---|
-| `Kicad Projects/STIM_Rev1/` | KiCad 10 project: hierarchical schematic (12 sheets), PCB, project symbol / footprint / 3D libraries, design rules (`.kicad_dru`), ERC report, schematic PDF, BoM and sourcing snapshot, floorplan and placement images. |
-| `tests/G1-…` to `tests/G3-…` | Rev 1 gate test records (pump ringing, limiter at rail loss, enable / park): ngspice results [N], LTspice [L] and bench [B] still owed |
-| `PWR_Rev1/README.md` | Backup ±100 V power stage: specification table, architecture options, plan |
-| `PWR_Rev1/calc/` | Filled TI design calculators for the backup ±100 V flyback power stage: solution A LM5155 CCM, B LM3481 CCM, C DCM (SLPC017) |
-| `PWR_Rev1/*.zip` | The blank TI calculators as downloaded (LM3481 quick-start, SLPC017B, SNVC240A) |
+| `STIM_Rev1.kicad_pro`, `.kicad_sch` (+ sheet files), `.kicad_pcb`, `.kicad_dru` | Project, hierarchical schematic, board, design rules |
+| `lib/` | Project symbol, footprint and 3D-model libraries (`sym-lib-table`, `fp-lib-table`) |
+| `Templates/` | Drawing-sheet template (KDT Hierarchical KiBot, licence included) |
+| `fabrication-toolkit-options.json` | Settings for the JLCPCB Fabrication Toolkit plugin |
+| `Schematic/STIM_Rev1.pdf` | Schematic PDF export |
+| `Report/STIM_Rev1-erc.txt` | ERC report |
+| `Manufacturing/Assembly/` | BoM, DNP and hand-solder lists (2026-11-25) |
+| `production/` | Fabrication Toolkit output (Gerber zip, BoM, CPL, IPC netlist) |
 
-Dated images in `Documentation/` are snapshots of the date in their name. The current block diagram is in the
-top-level README.
+## Backup power stage
 
-**Contributions.** Schematic, PCB design, layout, routing and part selection by the channel designer; the DAC
-(AD5761R), ADCs (ADS8689) and digital isolators (ISO7741) were selected by other JY063 team members. Claude
-(Anthropic's AI assistant) was used only for supporting work (data processing and entry, scripting, document
-formatting); all design decisions and checks are the designer's.
+`PWR_Rev1/calc/` holds the filled TI design calculators for a backup ±100 V flyback (solution A LM5155 CCM, B LM3481
+CCM, C DCM per SLPC017); the `.zip` files next to it are the blank calculators as downloaded.
+
+## Contributions
+
+Schematic, PCB design, layout, routing and part selection by the channel designer; the DAC, ADCs and digital
+isolators were selected with the other JY063 team members. Claude (Anthropic's AI assistant) was used for scripted
+board edits the designer specified and reviewed; every design decision is the designer's.
