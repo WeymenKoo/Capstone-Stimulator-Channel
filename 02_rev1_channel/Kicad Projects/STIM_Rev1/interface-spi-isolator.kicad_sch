@@ -9233,7 +9233,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 273.05 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9245,7 +9245,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 273.05 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9257,7 +9257,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 273.05 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9269,7 +9269,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 273.05 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9403,7 +9403,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9415,7 +9415,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9427,7 +9427,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9439,7 +9439,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 237.49 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11932,7 +11932,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 168.91 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11944,7 +11944,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 168.91 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11956,7 +11956,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 168.91 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11968,7 +11968,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 168.91 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12465,7 +12465,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -12477,7 +12477,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -12489,7 +12489,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -12501,7 +12501,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -12880,7 +12880,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 133.35 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12892,7 +12892,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 133.35 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12904,7 +12904,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 133.35 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12916,7 +12916,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 133.35 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13050,7 +13050,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 168.91 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13062,7 +13062,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 168.91 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13074,7 +13074,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 168.91 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13086,7 +13086,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 168.91 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13642,7 +13642,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 237.49 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13654,7 +13654,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 237.49 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 237.49 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 237.49 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -14092,7 +14116,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 273.05 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -14104,7 +14128,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 273.05 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 273.05 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 273.05 138.43 0)
 			(hide yes)
 			(show_name no)

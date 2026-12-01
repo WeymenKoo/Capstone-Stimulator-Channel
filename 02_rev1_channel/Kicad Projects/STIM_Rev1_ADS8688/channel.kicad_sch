@@ -1,0 +1,737 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9d0bdb08-6c29-5890-90c8-6fbe493cc345")
+	(paper "A3")
+	(title_block
+		(title "Channel (one stimulating electrode)")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "PRELIMINARY: not for fabrication")
+		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 9 "${REVIEWER}")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 80.01 69.85)
+		(end 340.36 147.32)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "05157bb3-14a6-4463-90d8-4a6d5b9cd4fb")
+	)
+	(rectangle
+		(start 78.74 158.75)
+		(end 238.76 185.42)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "05c7f4c7-0b4f-4aeb-8e3b-79d11384c05b")
+	)
+	(polyline
+		(pts
+			(xy 190.5 101.6) (xy 188.506 100.8) (xy 188.506 102.4) (xy 190.5 101.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 0 160 1)
+		)
+		(fill
+			(type color)
+			(color 200 0 160 1)
+		)
+		(uuid "35eb1e58-e961-4992-9e96-09545f51e4fa")
+	)
+	(polyline
+		(pts
+			(xy 325.12 83.82) (xy 323.126 83.0199) (xy 323.126 84.6201) (xy 325.12 83.82)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "566c1f45-3b1b-4df3-ac80-541fc1bb6654")
+	)
+	(polyline
+		(pts
+			(xy 325.12 109.22) (xy 323.126 108.42) (xy 323.126 110.02) (xy 325.12 109.22)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "88985f8a-99bc-4973-bf84-a2cdb659918c")
+	)
+	(polyline
+		(pts
+			(xy 127 101.6) (xy 125.006 100.8) (xy 125.006 102.4) (xy 127 101.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 0 160 1)
+		)
+		(fill
+			(type color)
+			(color 200 0 160 1)
+		)
+		(uuid "a12d204c-df30-40a3-92b4-850509f46550")
+	)
+	(polyline
+		(pts
+			(xy 256.54 116.84) (xy 254.546 116.04) (xy 254.546 117.64) (xy 256.54 116.84)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "b79f8952-574e-4121-b587-b31fd89f7a1f")
+	)
+	(polyline
+		(pts
+			(xy 256.54 101.6) (xy 254.546 100.8) (xy 254.546 102.4) (xy 256.54 101.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 30 30 1)
+		)
+		(fill
+			(type color)
+			(color 200 30 30 1)
+		)
+		(uuid "bc2c8ed4-94fd-421e-b069-45f6e23c50d8")
+	)
+	(text "-> electrode jack J5 to the head (PhotoMOS closed while ISO_ENABLE is high)"
+		(exclude_from_sim no)
+		(at 256.54 128.27 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 200 30 30 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "034c6fde-2cca-4ba7-81f8-27db069245d9")
+	)
+	(text "DAC_BUF"
+		(exclude_from_sim no)
+		(at 167.64 100.838 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1 1)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 200 0 160 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5063396b-582e-4e8a-9f59-f81cc9e8ad9c")
+	)
+	(text "FORWARD: DAC_CMD -> clamp + buffer -> Howland pump -> limiter + PhotoMOS -> electrode"
+		(exclude_from_sim no)
+		(at 99.06 78.74 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 200 0 160 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "839ffebd-114d-4f8b-8d0c-be4c123fcf55")
+	)
+	(text "A  Signal chain (one stimulating electrode)"
+		(exclude_from_sim no)
+		(at 81.28 68.58 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8455e551-ae69-4f2d-b648-f755eeddda15")
+	)
+	(text "Channel (one stimulating electrode)"
+		(exclude_from_sim no)
+		(at 210 22.86 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 7 7)
+				(thickness 1.4)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "ce9cd796-422f-5160-8dc9-750f2f031cef")
+	)
+	(text "I_SENSE (HV)"
+		(exclude_from_sim no)
+		(at 231.14 100.838 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1 1)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 200 30 30 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d63d385c-9bf5-4f88-8823-b4f5fb0a0a72")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 80.01 157.48 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "de28a999-66f2-48a8-b6b0-42d65436df7c")
+	)
+	(text "FEEDBACK: I_MON (1 V/mA) and V_MON (V_electrode / 101) -> ADC"
+		(exclude_from_sim no)
+		(at 99.06 139.7 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 0 100 200 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2095e07-7be7-47ce-a673-54692cdf0e9b")
+	)
+	(text_box "DESIGN NOTE D1:\n• The return electrode is shared and never switched (Return sheet).\n• One channel, placed 4 times (CH1-CH4). ISO_ENABLE is one line shared by all four channels.\n• Wire colours:  magenta DAC command,  red stimulation current (HV),  purple isolated digital,  blue measurement feedback"
+		(exclude_from_sim no)
+		(at 86.36 166.37 0)
+		(size 144.78 11.43)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "5da338ae-60cb-4149-8aac-b13c2dd65639")
+	)
+	(wire
+		(pts
+			(xy 241.3 109.22) (xy 241.3 83.82)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "068108f6-cd74-40bb-8c3f-7f8e086b1cd5")
+	)
+	(wire
+		(pts
+			(xy 228.6 109.22) (xy 241.3 109.22)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "1541c9f6-4a1e-42dc-8a45-9348fdcf1181")
+	)
+	(wire
+		(pts
+			(xy 241.3 83.82) (xy 325.12 83.82)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "1e0b9d05-5a10-4ce1-9e0e-92f44d8b154d")
+	)
+	(wire
+		(pts
+			(xy 99.06 101.6) (xy 127 101.6)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 0 160 1)
+		)
+		(uuid "22f66800-96f0-4061-8a15-7801f889a0be")
+	)
+	(wire
+		(pts
+			(xy 165.1 101.6) (xy 190.5 101.6)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 0 160 1)
+		)
+		(uuid "40bd3f6e-806a-420b-a0e2-e4f3f4aced27")
+	)
+	(wire
+		(pts
+			(xy 228.6 101.6) (xy 256.54 101.6)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "7270b046-cfdd-4931-b9af-19c0d5830868")
+	)
+	(wire
+		(pts
+			(xy 297.18 109.22) (xy 325.12 109.22)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "d54614d4-3aa8-4dcd-9b39-8867d160b996")
+	)
+	(wire
+		(pts
+			(xy 243.84 116.84) (xy 256.54 116.84)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "f132a79d-fede-4fed-bd5c-7963ba7c5d16")
+	)
+	(wire
+		(pts
+			(xy 99.06 129.54) (xy 243.84 129.54)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "f2b88904-0bcd-470f-9d3e-cbea2879cdfc")
+	)
+	(wire
+		(pts
+			(xy 243.84 129.54) (xy 243.84 116.84)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "f5400e81-e9cc-4947-ab83-d15d30806ef3")
+	)
+	(hierarchical_label "DAC_CMD"
+		(shape input)
+		(at 99.06 101.6 180)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35560881-ae23-5802-a7c1-aff578698d25")
+	)
+	(hierarchical_label "ISO_ENABLE"
+		(shape input)
+		(at 99.06 129.54 180)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "45e43d8c-eb66-5816-95be-72973194d360")
+	)
+	(hierarchical_label "I_MON"
+		(shape output)
+		(at 325.12 83.82 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e7d7423-5e3d-59d9-b7a1-ddb2d2e3f0f6")
+	)
+	(hierarchical_label "V_MON"
+		(shape output)
+		(at 325.12 109.22 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e22aa838-e399-501f-9763-fa767f5a86cc")
+	)
+	(sheet
+		(at 190.5 91.44)
+		(size 38.1 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "15416e61-56a0-5b0d-b090-bfa41cf71886")
+		(property "Sheetname" "Howland Current Pump"
+			(at 190.5 90.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog-current-pump.kicad_sch"
+			(at 190.5 114.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DAC_BUF" input
+			(at 190.5 101.6 180)
+			(uuid "e20430cb-d7a7-422c-9802-18df274191b0")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_SENSE" output
+			(at 228.6 101.6 0)
+			(uuid "02ac65f5-040a-4110-88d1-6b8414f98b8f")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_MON" output
+			(at 228.6 109.22 0)
+			(uuid "c365a775-192e-5930-8ea1-9ba98cb27c74")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/9d0bdb08-6c29-5890-90c8-6fbe493cc345"
+					(page "6")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/ecbc1c2c-07dc-54da-af77-4f697fa6928c"
+					(page "10")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28"
+					(page "14")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/99dc508b-ab7b-52f8-bd3b-576ba43e7cd9"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 91.44)
+		(size 38.1 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "c696ab63-6e27-5310-bf58-acd9f38b7949")
+		(property "Sheetname" "Input Clamp & Buffer"
+			(at 127 90.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog-clamp-buffer.kicad_sch"
+			(at 127 114.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DAC_CMD" input
+			(at 127 101.6 180)
+			(uuid "a36aae07-49be-4678-95ea-85dc113d86f6")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAC_BUF" output
+			(at 165.1 101.6 0)
+			(uuid "6227557e-1025-4448-8473-9ff9fe5a633d")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/9d0bdb08-6c29-5890-90c8-6fbe493cc345"
+					(page "5")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/ecbc1c2c-07dc-54da-af77-4f697fa6928c"
+					(page "9")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28"
+					(page "13")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/99dc508b-ab7b-52f8-bd3b-576ba43e7cd9"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 256.54 91.44)
+		(size 40.64 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "f069f885-88b4-57b7-9482-f6ec165967cf")
+		(property "Sheetname" "Limiter & PhotoMOS"
+			(at 256.54 90.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "output-limiter-photomos.kicad_sch"
+			(at 256.54 122.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I_SENSE" input
+			(at 256.54 101.6 180)
+			(uuid "17b7393b-d9b7-42dc-9fc8-d432daeed2b1")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ENABLE" input
+			(at 256.54 116.84 180)
+			(uuid "391ed2de-f12d-4708-8326-f0d3be7d8f33")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON" output
+			(at 297.18 109.22 0)
+			(uuid "60d7706a-6ca8-435e-8d4e-9b9698a72f27")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/9d0bdb08-6c29-5890-90c8-6fbe493cc345"
+					(page "7")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/ecbc1c2c-07dc-54da-af77-4f697fa6928c"
+					(page "11")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28"
+					(page "15")
+				)
+				(path "/801725e5-e50b-4629-8dff-f10f88598334/99dc508b-ab7b-52f8-bd3b-576ba43e7cd9"
+					(page "19")
+				)
+			)
+		)
+	)
+)

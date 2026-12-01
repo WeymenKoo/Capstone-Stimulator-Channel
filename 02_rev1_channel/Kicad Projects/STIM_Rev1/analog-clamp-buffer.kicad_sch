@@ -1952,7 +1952,7 @@
 				)
 			)
 		)
-		(property "MPN" "BZX84C7V5LT1G"
+		(property "MPN" "BZX84C7V5"
 			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1964,7 +1964,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1976,7 +1976,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C236201"
+		(property "LCSC" "C22379470"
 			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1988,7 +1988,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Preferred"
 			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2000,7 +2000,7 @@
 				)
 			)
 		)
-		(property "Note" "back-to-back pair with D5: command clamped to +/-7.5-8.7 V; IR <= 1 uA at the 5 V full scale [DS] (C6V2 sat at its knee there)"
+		(property "Note" "back-to-back pair with D5: command clamped to +/-7.5-8.7 V; IR <= 1 uA at the 5 V full scale [DS: onsemi BZX84C7V5LT1G; R+O C22379470 lists Ir 1 uA, recheck its test voltage] (C6V2 sat at its knee there)"
 			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2113,7 +2113,7 @@
 				)
 			)
 		)
-		(property "MPN" "BZX84C7V5LT1G"
+		(property "MPN" "BZX84C7V5"
 			(at 111.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2125,7 +2125,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 111.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2137,7 +2137,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C236201"
+		(property "LCSC" "C22379470"
 			(at 111.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2149,7 +2149,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Preferred"
 			(at 111.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2717,7 +2717,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 167.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2729,7 +2729,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 167.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2741,7 +2741,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 167.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2753,7 +2753,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 167.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2851,7 +2851,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "OPA192"
+		(property "Value" "OPA197"
 			(at 151.16 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2875,7 +2875,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa192.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa197.pdf"
 			(at 157.48 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2887,7 +2887,7 @@
 				)
 			)
 		)
-		(property "Description" "OPA192IDBVR"
+		(property "Description" "OPA197IDBVR"
 			(at 157.48 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2899,7 +2899,7 @@
 				)
 			)
 		)
-		(property "MPN" "OPA192IDBVR"
+		(property "MPN" "OPA197IDBVR"
 			(at 157.48 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2923,7 +2923,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C139648"
+		(property "LCSC" "C221351"
 			(at 157.48 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4125,7 +4125,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 167.64 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4137,7 +4137,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 167.64 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4149,7 +4149,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
 			(at 167.64 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4161,7 +4161,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 167.64 87.63 0)
 			(hide yes)
 			(show_name no)

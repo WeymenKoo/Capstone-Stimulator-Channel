@@ -113,3 +113,13 @@
 
 # Not expressible in KiCad DRC (clearance is same-layer only): L3 / L4 stacked parallel runs, return vias at layer
 # changes, stitching density. Check those with tools/audit.py (coupling and via tables).
+
+# ==== Pump void (2026-11-29) ====================================================================================
+# The rule areas PUMP_VOID_CH1..4 (In1-In4) remove the planes under each floating pump so that the high-impedance
+# nodes (Q1 / Q2 bases, bias taps, PUMP_V+) do not see plane capacitance; the G1 step-response record shows the loop is
+# marginal at ~700 kHz. The areas themselves only forbid copper pours. This rule adds the other half: on the inner
+# layers nothing but the pump's own floating nets (class PUMP_FLOAT) may be routed inside a void.
+(rule "only floating nets inside the pump void"
+    (layer inner)
+    (constraint disallow track)
+    (condition "A.Type == 'Track' && !A.hasNetclass('PUMP_FLOAT') && (A.intersectsArea('PUMP_VOID_CH1') || A.intersectsArea('PUMP_VOID_CH2') || A.intersectsArea('PUMP_VOID_CH3') || A.intersectsArea('PUMP_VOID_CH4'))"))
