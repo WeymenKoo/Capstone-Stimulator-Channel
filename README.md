@@ -87,7 +87,7 @@ held off by its own pull-down. No PhotoMOS bypass jumper.
 Phase 5 (done): isolation barrier for 4 channels: U6 (ENABLE = EN_CH1, MOSI, SCLK, FAULT_N back), U7 (CS_ADC, LDAC,
 CS_DAC, MISO back) and a new U19 ISO7740FDWR (EN_CH2-4, CLR), default states chosen so an unpowered or unplugged FPGA
 leaves every PhotoMOS open and the DAC cleared. J3 gains pins 10 / 14 / 16 / 18 and pin 9 becomes LDAC
-(`02_rev1_channel/ICD_J3.md`, still a proposal for the FPGA team).
+(still a proposal for the FPGA team).
 Phase 6 (done): the DAC and ADC pages hold placeholders (DNP, no footprint, not in the BoM) with frozen net names and
 the requirements written on the sheet: an 8-output bipolar DAC (target DAC81404) driving DAC_CMD1-4, and an 8-input
 bipolar ADC (target ADS8688 class) reading V_MON1-4 (each channel's 20 MOhm / 101 divider) and I_RET_SENSE. The old
@@ -97,16 +97,14 @@ Phase 7 (done): power inputs are keyed Molex Micro-Fit 3.0 headers (J1 HV 43650-
 Schematic re-laid out 2026-11-25 (positions and presentation only, netlist proven identical by net membership):
 framed blocks with signal left to right, power trees and rails with decoupling rungs, notes inside their blocks,
 A4 for sparse sheets and A3 for dense ones, a block-diagram cover. 0 diagonal wires, 0 four-way junctions.
-Full specification, sheet list and design rules: [`02_rev1_channel/Kicad Projects/STIM_Rev1/README.md`](02_rev1_channel/Kicad%20Projects/STIM_Rev1/README.md).
 
 ## Repository map
 
 | Folder | Contents |
 |---|---|
 | [`01_client_board/`](01_client_board/) | LTspice model of the client's single-channel reference board, one simulation per acceptance test with its raw LTspice output, characterisation deck, bench test plan, lab-equipment capture code, and the bench session records with their raw data |
-| [`02_rev1_channel/`](02_rev1_channel/) | STIM Rev 1 KiCad project (schematic, PCB, libraries, BoM, ERC), FPGA interface control document `ICD_J3.md`, backup ±100 V flyback power-stage calculators `PWR_Rev1/` |
+| [`02_rev1_channel/`](02_rev1_channel/) | STIM Rev 1 KiCad project (schematic, PCB, libraries, BoM, ERC), backup ±100 V flyback power-stage calculators `PWR_Rev1/` |
 | [`03_safety_plan/`](03_safety_plan/) | System architecture and fault-protection deck, Rev 2 safety-loop specification draft, FMEA skeleton, block schematic |
-| [`04_demo/`](04_demo/) | Demo scope and deliverables (planning) |
 | [`docs/img/`](docs/img/) | Images used by this README |
 
 ## Conventions
