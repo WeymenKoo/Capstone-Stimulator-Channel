@@ -1,0 +1,125 @@
+(version 1)
+# STIM Rev 1 design rules. One rule per voltage band; KiCad applies the LAST matching rule, so the order below goes from
+# general to specific. Everything not named here uses the net-class clearance (0.2 mm). Fab limits are in Board Setup.
+#
+# Basis: functional insulation, bench prototype. IPC-2221B Table 6-1 (B2 outer conductors, A6 component leads) x1.2 for
+# etch tolerance. Rails +/-110 V max to ISO_GND. Not a safety rating (a patient-connected product needs IEC 60601-1).
+#
+# Net classes (worst case to ISO_GND): HV_POS / HV_NEG rails and their bias nodes (+/-110 V); HV_OUT pump output side
+# (+/-110 V); HV_FLT_P / HV_FLT_N pump floating rails (output +/-14 V, <= 19 V from the output); HV_ELEC electrodes;
+# everything else <= 12 V. FPGA_ISO is the FPGA side of the barrier.
+#
+#   band                                         worst V    rule
+#   any HV net to any LV net                     122        1.0 mm   (A6 0.8 x1.2)
+#   HV to HV, up to 150 V                        <=150      0.75 mm  (B2 0.6 x1.2): same rail side, + floating rail to -,
+#                                                                    electrodes to the pump nets
+#   HV to HV, 150-250 V                          220        1.5 mm   (B2 1.25 x1.2): +HV side to -HV side, a rail to the
+#                                                                    floating / electrode nets, an open JP2 / JP3 link
+#   channel to channel, any HV pair          220        1.5 mm   (as above; /CHn/ net paths, rule "HV channel to channel")
+#   floating rail to output side, LV to LV       <=24       0.2 mm   net class
+#   inner layers, any HV pair                    220        0.3 mm   (B1 0.2 x1.2)
+#   FPGA barrier                                             rule area ISOLATION_BARRIER, no clearance rule
+#   inside the D106/D107/D108 (x4) courtyards                               0.6 mm   their own pin pitch
+#   inside the INA149 (U110-U410) and OPA192 (U109/U111 x4) courtyards       0.2 mm   HV bands waived in-package
+#   inside the VSSOP-8 LDO (U2-U5) courtyards                0.15 mm  package pitch (pads, teardrops, escapes)
+# Designator-dependent: the U109-U411 / D106-D408 / U2-U5 / U1 entries. Check them after any re-annotation.
+
+(rule "track width"
+    (constraint track_width (min 0.2mm) (opt 0.3mm) (max 1.0mm))
+    (condition "A.Type == 'Track'"))
+
+(rule "HV to LV"
+    (layer outer)
+    (constraint clearance (min 1.0mm))
+    (condition "(A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && !(B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG') || B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && !B.hasNetclass('FPGA_ISO')"))
+
+(rule "HV to HV up to 150 V"
+    (layer outer)
+    (constraint clearance (min 0.75mm))
+    (condition "A.Net != B.Net && ((((A.hasNetclass('HV_POS')) && (B.hasNetclass('HV_POS'))) || ((A.hasNetclass('HV_POS')) && (B.hasNetclass('HV_POS')))) || (((A.hasNetclass('HV_NEG')) && (B.hasNetclass('HV_NEG'))) || ((A.hasNetclass('HV_NEG')) && (B.hasNetclass('HV_NEG')))) || (((A.hasNetclass('HV_FLT_P')) && (B.hasNetclass('HV_FLT_N'))) || ((A.hasNetclass('HV_FLT_N')) && (B.hasNetclass('HV_FLT_P')))) || (((A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC'))) || ((A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_ELEC')))))"))
+
+(rule "HV to HV 150-250 V"
+    (layer outer)
+    (constraint clearance (min 1.5mm))
+    (condition "(((A.hasNetclass('HV_POS')) && (B.hasNetclass('HV_NEG'))) || ((A.hasNetclass('HV_NEG')) && (B.hasNetclass('HV_POS')))) || (((A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG')) && (B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC'))) || ((A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG')))) || (A.NetName == '/CH*/+HV_CH' && B.NetName == '/CH*/BENCH_BIAS_P') || (A.NetName == '/CH*/-HV_CH' && B.NetName == '/CH*/BENCH_BIAS_N')"))
+
+# Two channels' floating islands and outputs can sit up to ~220 V apart (CH1 at +110 V, CH2 at -110 V): the 150-250 V
+# band, 1.5 mm, even where both nets are HV_OUT / HV_FLT / HV_ELEC (which alone would get 0.75 mm).
+(rule "HV channel to channel"
+    (layer outer)
+    (constraint clearance (min 1.5mm))
+    (condition "A.Net != B.Net && (A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && ((A.NetName == '/CH1/*' && B.NetName != '/CH1/*') || (A.NetName == '/CH2/*' && B.NetName != '/CH2/*') || (A.NetName == '/CH3/*' && B.NetName != '/CH3/*') || (A.NetName == '/CH4/*' && B.NetName != '/CH4/*'))"))
+
+(rule "HV inner layers"
+    (layer inner)
+    (constraint clearance (min 0.3mm))
+    (condition "(A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && A.Net != B.Net"))
+
+# FPGA side: no clearance rule. The rule area ISOLATION_BARRIER (7 mm, all copper layers) keeps tracks, vias and fills
+# out of the gap; pads of the parts that straddle it (U1, U6, U7, U19, U20) are fixed by their footprints.
+
+# U1 RECOM module straddles the barrier; its two unconnected pads 3 / 5 sit 3.28 mm apart (module rated 1 kVDC).
+(rule "U1 module pads"
+    (constraint clearance (min 3.2mm))
+    (constraint creepage (min 3.2mm))
+    (condition "(A.NetName == 'unconnected-(U1-CTRL-Pad3)' && B.NetName == 'unconnected-(U1-NC-Pad5)') || (A.NetName == 'unconnected-(U1-NC-Pad5)' && B.NetName == 'unconnected-(U1-CTRL-Pad3)') || (A.NetName == 'unconnected-(U1-CTRL-Pad3)' && B.NetName == '+12V') || (A.NetName == '+12V' && B.NetName == 'unconnected-(U1-CTRL-Pad3)') || (A.NetName == 'unconnected-(U1-NC-Pad5)' && B.NetName == 'VBAT') || (A.NetName == 'VBAT' && B.NetName == 'unconnected-(U1-NC-Pad5)')"))
+
+# Fine-pitch parts whose own pins sit closer than the band rules.
+# Inside the D106/D107/D108 (x4) courtyards everything, pads and the tracks leaving them, may be 0.6 mm apart (outer layers).
+(rule "HV package pin spacing"
+    (layer outer)
+    (constraint clearance (min 0.6mm))
+    (condition "A.Net != B.Net && ((A.intersectsCourtyard('D106') && B.intersectsCourtyard('D106')) || (A.intersectsCourtyard('D107') && B.intersectsCourtyard('D107')) || (A.intersectsCourtyard('D108') && B.intersectsCourtyard('D108')) || (A.intersectsCourtyard('D206') && B.intersectsCourtyard('D206')) || (A.intersectsCourtyard('D207') && B.intersectsCourtyard('D207')) || (A.intersectsCourtyard('D208') && B.intersectsCourtyard('D208')) || (A.intersectsCourtyard('D306') && B.intersectsCourtyard('D306')) || (A.intersectsCourtyard('D307') && B.intersectsCourtyard('D307')) || (A.intersectsCourtyard('D308') && B.intersectsCourtyard('D308')) || (A.intersectsCourtyard('D406') && B.intersectsCourtyard('D406')) || (A.intersectsCourtyard('D407') && B.intersectsCourtyard('D407')) || (A.intersectsCourtyard('D408') && B.intersectsCourtyard('D408')))"))
+
+# INA149 (U110-U410, U115-U415) and OPA192 (U109-U409, U111-U411): the HV bands are waived inside the package courtyard, because the
+# pins are that close inside the package anyway. Only the 0.2 mm net-class clearance applies there (outer layers).
+(rule "IC package pin spacing"
+    (layer outer)
+    (constraint clearance (min 0.2mm))
+    (condition "A.Net != B.Net && ((A.intersectsCourtyard('U109') && B.intersectsCourtyard('U109')) || (A.intersectsCourtyard('U110') && B.intersectsCourtyard('U110')) || (A.intersectsCourtyard('U111') && B.intersectsCourtyard('U111')) || (A.intersectsCourtyard('U209') && B.intersectsCourtyard('U209')) || (A.intersectsCourtyard('U210') && B.intersectsCourtyard('U210')) || (A.intersectsCourtyard('U211') && B.intersectsCourtyard('U211')) || (A.intersectsCourtyard('U309') && B.intersectsCourtyard('U309')) || (A.intersectsCourtyard('U310') && B.intersectsCourtyard('U310')) || (A.intersectsCourtyard('U311') && B.intersectsCourtyard('U311')) || (A.intersectsCourtyard('U409') && B.intersectsCourtyard('U409')) || (A.intersectsCourtyard('U410') && B.intersectsCourtyard('U410')) || (A.intersectsCourtyard('U411') && B.intersectsCourtyard('U411')) || (A.intersectsCourtyard('U115') && B.intersectsCourtyard('U115')) || (A.intersectsCourtyard('U215') && B.intersectsCourtyard('U215')) || (A.intersectsCourtyard('U315') && B.intersectsCourtyard('U315')) || (A.intersectsCourtyard('U415') && B.intersectsCourtyard('U415')))"))
+
+(rule "VSSOP LDO pin spacing"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Net != B.Net && ((A.intersectsCourtyard('U2') && B.intersectsCourtyard('U2')) || (A.intersectsCourtyard('U3') && B.intersectsCourtyard('U3')) || (A.intersectsCourtyard('U4') && B.intersectsCourtyard('U4')) || (A.intersectsCourtyard('U5') && B.intersectsCourtyard('U5')))"))
+
+# Net class PUMP_FLOAT (extra class, cyan on the board): every net that is referenced to PUMP_OUT, not to ISO_GND. These are
+# the nets the driven guard / keep-out belongs under:  PUMP_OUT PUMP_REF I_SENSE PUMP_V+ PUMP_V- Q1_BASE Q2_BASE
+# BIAS_R3_D1 BIAS_D2_R4 LIM_SRC_A LIM_SRC_B LIM_OUT  (all four channels). Not in it: +-HV_CH, the bias dividers to the
+# rails, ELECTRODE_SW / ELECTRODE_STIM / VDIV_MID (electrode side stays over ISO_GND), DAC_BUF, I_MON.
+# Template for when the guard rule areas are redrawn and named PUMP_GUARD_CHn: nothing ground-referenced inside them.
+# rule "only floating nets inside the pump guard": severity warning; constraint disallow track via;
+# condition: A.insideArea('PUMP_GUARD_CH*') && !A.hasNetclass('PUMP_FLOAT')
+
+# ==== Review 2026-11-29: what the layout review found, as rules =====================================================
+# Class membership, not copper moves. +HV_CH / -HV_CH (the +/-110 V rails after the 0R links R151..R451) were in no HV
+# class, so no band rule applied to them. They now carry HV_POS / HV_NEG through net class directive labels on the pump
+# sheet (analog-current-pump.kicad_sch, one sheet = four channels). Rule of thumb for new HV nets or parts: give the net
+# a band class with a directive label in the schematic, never by widening a name pattern.
+#
+# The rules below are warnings: they list places to look at, they do not fail the board.
+#
+# Margin: HV to LV track / via pairs on the outer layers that pass the 1.0 mm band by less than 20 %.
+# (physical_clearance is evaluated on its own, so it does not replace the 1.0 mm clearance error above.)
+(rule "HV to LV margin under 20 percent"
+    (severity warning)
+    (layer outer)
+    (constraint physical_clearance (min 1.2mm))
+    (condition "(A.Type == 'Track' || A.Type == 'Via') && (B.Type == 'Track' || B.Type == 'Via') && A.Net != B.Net && (A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && !(B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG') || B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && !B.hasNetclass('FPGA_ISO')"))
+
+# Material group: the band rules assume FR-4 of group IIIa (CTI >= 175) and the printed-wiring creepage column. If the
+# fab's laminate is IIIb, IEC 60664-1 asks 1.5 mm (122 V) and 2.2 mm (220 V) creepage at pollution degree 2. Not a DRC
+# rule here: a creepage constraint at those values also fires on every via barrel next to an inner plane (about 150
+# hits, tried 2026-11-29), which hides the real ones. Settle it with the laminate datasheet instead.
+
+# Not expressible in KiCad DRC (clearance is same-layer only): L3 / L4 stacked parallel runs, return vias at layer
+# changes, stitching density. Check those with tools/audit.py (coupling and via tables).
+
+# ==== Pump void (2026-11-29) ====================================================================================
+# The rule areas PUMP_VOID_CH1..4 (In1-In4) remove the planes under each floating pump so that the high-impedance
+# nodes (Q1 / Q2 bases, bias taps, PUMP_V+) do not see plane capacitance; the G1 step-response record shows the loop is
+# marginal at ~700 kHz. The areas themselves only forbid copper pours. This rule adds the other half: on the inner
+# layers nothing but the pump's own floating nets (class PUMP_FLOAT) may be routed inside a void.
+(rule "only floating nets inside the pump void"
+    (layer inner)
+    (constraint disallow track)
+    (condition "A.Type == 'Track' && !A.hasNetclass('PUMP_FLOAT') && (A.intersectsArea('PUMP_VOID_CH1') || A.intersectsArea('PUMP_VOID_CH2') || A.intersectsArea('PUMP_VOID_CH3') || A.intersectsArea('PUMP_VOID_CH4'))"))

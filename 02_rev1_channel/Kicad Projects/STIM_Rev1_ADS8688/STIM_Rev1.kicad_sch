@@ -1,0 +1,6908 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "801725e5-e50b-4629-8dff-f10f88598334")
+	(paper "A3")
+	(title_block
+		(title "Doc - Cover")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "PRELIMINARY: not for fabrication")
+		(comment 2 "Edited in KiCad: do not regenerate")
+		(comment 3 "Netlist: expected_netlist_rev1min.csv")
+		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 9 "${REVIEWER}")
+	)
+	(lib_symbols
+		(symbol "STIM_Rev1:+12V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+12V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+12V_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+12V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:+3V3_FPGA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3_FPGA"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "FPGA-side 3.3 V rail from J3 (isolator side 1), not a board rail"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_FPGA_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_FPGA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\": ADC AVDD rail from U4 [4]"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:+9V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+9V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+9V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+9V_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+9V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:+HV"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+HV"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+HV_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+HV_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "+HV"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:-12V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "-12V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"-12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "-12V_0_0"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "-12V_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:-9V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "-9V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"-9V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "-9V_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "-9V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:-HV"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "-HV"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"-12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "-HV_0_0"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "-HV"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "-HV_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:Fiducial"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FID"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fiducial"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "STIM_Rev1:Fiducial_1mm_Mask2mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Global fiducial: 1 mm copper dot, 2 mm mask opening"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fiducial marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Fiducial*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fiducial_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -1.905) (xy 0.762 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -2.54) (xy 0.254 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "STIM_Rev1:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "M3 mounting hole, 3.4 mm NPTH, 6.5 mm copper keep-out"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "JetBrains Mono")
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(polyline
+		(pts
+			(xy 185.42 124.46) (xy 183.4261 123.6599) (xy 183.4261 125.2601) (xy 185.42 124.46)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "05e93e03-bf27-479b-a148-9cd6ab364010")
+	)
+	(polyline
+		(pts
+			(xy 38.1 152.4) (xy 36.1061 151.5999) (xy 36.1061 153.2001) (xy 38.1 152.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "11751a7d-7dfa-4e0b-8f51-e5e2968e3176")
+	)
+	(polyline
+		(pts
+			(xy 360.68 152.4) (xy 362.6739 153.2001) (xy 362.6739 151.5999) (xy 360.68 152.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "1746e3ce-35b3-4efa-82b1-88477e68aa36")
+	)
+	(polyline
+		(pts
+			(xy 83.82 127) (xy 85.8139 127.8001) (xy 85.8139 126.1999) (xy 83.82 127)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 230 120 0 1)
+		)
+		(fill
+			(type color)
+			(color 230 120 0 1)
+		)
+		(uuid "1db41152-1031-4b03-9985-68c0a5a812bc")
+	)
+	(polyline
+		(pts
+			(xy 114.3 116.84) (xy 112.3061 116.0399) (xy 112.3061 117.6401) (xy 114.3 116.84)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "1dfd94ac-2624-453d-959d-6d3f99b5382f")
+	)
+	(polyline
+		(pts
+			(xy 322.58 152.4) (xy 320.5861 151.5999) (xy 320.5861 153.2001) (xy 322.58 152.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "205d398c-8acc-4649-847e-00406be854cc")
+	)
+	(polyline
+		(pts
+			(xy 332.74 218.44) (xy 333.5401 220.4339) (xy 331.9399 220.4339) (xy 332.74 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "26e7c25f-7b3f-48aa-bf01-ad8c02245660")
+	)
+	(polyline
+		(pts
+			(xy 261.62 205.74) (xy 259.6261 204.9399) (xy 259.6261 206.5401) (xy 261.62 205.74)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "29d6c25e-254d-4a3f-b4a8-0e2f970c26b9")
+	)
+	(polyline
+		(pts
+			(xy 322.58 172.72) (xy 320.5861 171.9199) (xy 320.5861 173.5201) (xy 322.58 172.72)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "35499146-e730-46a2-930b-1811264d58bf")
+	)
+	(polyline
+		(pts
+			(xy 261.62 139.7) (xy 259.6261 138.8999) (xy 259.6261 140.5001) (xy 261.62 139.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "4c9e1153-40c4-49df-bb46-45e57ed07ccc")
+	)
+	(polyline
+		(pts
+			(xy 124.46 218.44) (xy 125.2601 220.4339) (xy 123.6599 220.4339) (xy 124.46 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "5045202f-9262-4a34-b6b8-9de833978d38")
+	)
+	(polyline
+		(pts
+			(xy 127 218.44) (xy 127.8001 220.4339) (xy 126.1999 220.4339) (xy 127 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "6a0abf70-7867-40bd-af44-e1821118a667")
+	)
+	(polyline
+		(pts
+			(xy 322.58 205.74) (xy 320.5861 204.9399) (xy 320.5861 206.5401) (xy 322.58 205.74)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "6abf6231-33b2-47e5-83b8-dee765617ba5")
+	)
+	(polyline
+		(pts
+			(xy 322.58 212.09) (xy 320.5861 211.2899) (xy 320.5861 212.8901) (xy 322.58 212.09)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "6ed3903c-ebad-4910-9c09-d91db2028984")
+	)
+	(polyline
+		(pts
+			(xy 185.42 205.74) (xy 183.4261 204.9399) (xy 183.4261 206.5401) (xy 185.42 205.74)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 0 160 1)
+		)
+		(fill
+			(type color)
+			(color 200 0 160 1)
+		)
+		(uuid "6f5cb1f9-4318-44ef-b591-9ba2a4ecc573")
+	)
+	(polyline
+		(pts
+			(xy 185.42 157.48) (xy 183.4261 156.6799) (xy 183.4261 158.2801) (xy 185.42 157.48)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "72dc35bd-39b1-4ddd-b26a-a2387a5e630d")
+	)
+	(polyline
+		(pts
+			(xy 322.58 154.94) (xy 320.5861 154.1399) (xy 320.5861 155.7401) (xy 322.58 154.94)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "77fbf000-a3c3-4047-956e-1cd972ff5594")
+	)
+	(polyline
+		(pts
+			(xy 322.58 106.68) (xy 320.5861 105.8799) (xy 320.5861 107.4801) (xy 322.58 106.68)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "80512330-a593-4583-8695-5aa22d353451")
+	)
+	(polyline
+		(pts
+			(xy 342.9 218.44) (xy 343.7001 220.4339) (xy 342.0999 220.4339) (xy 342.9 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "8102d33d-4fcc-473e-946e-3421270fd9a4")
+	)
+	(polyline
+		(pts
+			(xy 322.58 93.98) (xy 320.5861 93.1799) (xy 320.5861 94.7801) (xy 322.58 93.98)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "855e0b23-11c1-4abf-8c3d-0d2db812d4cb")
+	)
+	(polyline
+		(pts
+			(xy 185.42 106.68) (xy 183.4261 105.8799) (xy 183.4261 107.4801) (xy 185.42 106.68)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 0 160 1)
+		)
+		(fill
+			(type color)
+			(color 200 0 160 1)
+		)
+		(uuid "9a4661a5-cc30-41aa-938a-cc6ef0bb9d8e")
+	)
+	(polyline
+		(pts
+			(xy 340.36 218.44) (xy 341.1601 220.4339) (xy 339.5599 220.4339) (xy 340.36 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "a19b3f5b-3c1b-43d1-9ba0-a3c35035f75b")
+	)
+	(polyline
+		(pts
+			(xy 185.42 91.44) (xy 183.4261 90.6399) (xy 183.4261 92.2401) (xy 185.42 91.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "a546b5f9-2bc8-43a9-abaa-1cace1a9a8a1")
+	)
+	(polyline
+		(pts
+			(xy 322.58 214.63) (xy 320.5861 213.8299) (xy 320.5861 215.4301) (xy 322.58 214.63)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "a841c288-2830-47a1-83f3-e509e3bacfd2")
+	)
+	(polyline
+		(pts
+			(xy 114.3 111.76) (xy 112.3061 110.9599) (xy 112.3061 112.5601) (xy 114.3 111.76)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "a89a1ad8-dbf8-4eb9-b51d-b09421315951")
+	)
+	(polyline
+		(pts
+			(xy 322.58 149.86) (xy 320.5861 149.0599) (xy 320.5861 150.6601) (xy 322.58 149.86)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "ab3e5394-dcca-4a11-adcd-6ab93bc2537e")
+	)
+	(polyline
+		(pts
+			(xy 347.98 218.44) (xy 348.7801 220.4339) (xy 347.1799 220.4339) (xy 347.98 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "adfc6aef-5126-449e-986d-a8979a0c272e")
+	)
+	(polyline
+		(pts
+			(xy 335.28 218.44) (xy 336.0801 220.4339) (xy 334.4799 220.4339) (xy 335.28 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "b115bd18-7b61-4869-bc17-66e6a0a5e178")
+	)
+	(polyline
+		(pts
+			(xy 185.42 139.7) (xy 183.4261 138.8999) (xy 183.4261 140.5001) (xy 185.42 139.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 0 160 1)
+		)
+		(fill
+			(type color)
+			(color 200 0 160 1)
+		)
+		(uuid "c79aea86-159c-4879-809a-77861078dfb1")
+	)
+	(polyline
+		(pts
+			(xy 322.58 139.7) (xy 320.5861 138.8999) (xy 320.5861 140.5001) (xy 322.58 139.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "ca2a5917-9213-40ab-a55f-fe027d610e26")
+	)
+	(polyline
+		(pts
+			(xy 114.3 121.92) (xy 112.3061 121.1199) (xy 112.3061 122.7201) (xy 114.3 121.92)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "d92d0f82-01d3-461c-89be-d808b139680d")
+	)
+	(polyline
+		(pts
+			(xy 71.12 218.44) (xy 71.9201 220.4339) (xy 70.3199 220.4339) (xy 71.12 218.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "dfc6570f-0967-4c2f-8c91-e72fad3d2509")
+	)
+	(polyline
+		(pts
+			(xy 261.62 106.68) (xy 259.6261 105.8799) (xy 259.6261 107.4801) (xy 261.62 106.68)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "e086e7fb-9bd4-4f77-8bb8-a3d56219f22d")
+	)
+	(polyline
+		(pts
+			(xy 185.42 172.72) (xy 183.4261 171.9199) (xy 183.4261 173.5201) (xy 185.42 172.72)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 200 0 160 1)
+		)
+		(fill
+			(type color)
+			(color 200 0 160 1)
+		)
+		(uuid "e3edf12e-85c1-4b6f-b1f2-fc763657881f")
+	)
+	(polyline
+		(pts
+			(xy 185.42 190.5) (xy 183.4261 189.6999) (xy 183.4261 191.3001) (xy 185.42 190.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(fill
+			(type color)
+			(color 110 40 170 1)
+		)
+		(uuid "e52809dc-c057-4724-bba5-dd4c24555df1")
+	)
+	(polyline
+		(pts
+			(xy 261.62 172.72) (xy 259.6261 171.9199) (xy 259.6261 173.5201) (xy 261.62 172.72)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "ea1b992a-1961-42dc-a396-cc6757239ebb")
+	)
+	(polyline
+		(pts
+			(xy 322.58 91.44) (xy 320.5861 90.6399) (xy 320.5861 92.2401) (xy 322.58 91.44)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 100 200 1)
+		)
+		(fill
+			(type color)
+			(color 0 100 200 1)
+		)
+		(uuid "f376241f-b51c-4f01-848e-a504e7b0429b")
+	)
+	(text "-> I_RET_SENSE to [22]"
+		(exclude_from_sim no)
+		(at 370.84 137.16 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "04860edb-f0ed-57ec-895f-08f70ac46494")
+	)
+	(text "pages 16-19"
+		(exclude_from_sim no)
+		(at 193.04 184.15 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e486b8a-d147-5e24-8999-9008c3e5752f")
+	)
+	(text "+/-100 V bootstrapped Howland current pumps, shared return electrode. Pages are numbered in signal order: command in, stimulation out, feedback back."
+		(exclude_from_sim no)
+		(at 209.9945 31.75 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.2)
+				(italic yes)
+				(color 0 0 0 1)
+			)
+			(justify bottom)
+		)
+		(uuid "15981453-7910-53bc-bba2-d338166cc778")
+	)
+	(text "-> head, one volume"
+		(exclude_from_sim no)
+		(at 370.84 129.54 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "167e2794-6080-5311-924f-470fdcaf3ce4")
+	)
+	(text "magenta  DAC command (set-point)"
+		(exclude_from_sim no)
+		(at 91.44 270.256 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 200 0 160 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1706bf7c-17f8-5bcb-a962-0ec5115c5327")
+	)
+	(text "blue     measurement feedback"
+		(exclude_from_sim no)
+		(at 91.44 277.114 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 0 100 200 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "175c3d01-4b86-52e3-ad8a-007f2365b20a")
+	)
+	(text "-> electrode E2 (J205) to the head"
+		(exclude_from_sim no)
+		(at 185.42 146.05 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ce6cfeb-e71a-5ad7-8dd6-33a193c92d4f")
+	)
+	(text "purple   isolated digital: SPI, enables, ADC control"
+		(exclude_from_sim no)
+		(at 91.44 272.542 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 110 40 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2110fe25-4df6-5981-a038-f005854f1189")
+	)
+	(text "pages 8-11"
+		(exclude_from_sim no)
+		(at 193.04 118.11 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "218c95b1-5508-5a63-8e5e-f1b9204a5ea1")
+	)
+	(text "pages 4-7"
+		(exclude_from_sim no)
+		(at 193.04 85.09 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c065b7d-54fe-5bf4-9e11-b07af49bbfbd")
+	)
+	(text "Wire colours:"
+		(exclude_from_sim no)
+		(at 91.44 267.97 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c7aeec1-ac78-58ac-9c10-e272f83ff2fa")
+	)
+	(text "orange   fault (DAC alarm)"
+		(exclude_from_sim no)
+		(at 91.44 274.828 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 230 120 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2fb3fd5a-7db7-5c71-b0a7-2049601254fe")
+	)
+	(text "Arrowheads point in the direction of the signal"
+		(exclude_from_sim no)
+		(at 91.44 281.686 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "31af15b1-6c2c-5409-9b17-1074fb763776")
+	)
+	(text "-> electrode E4 (J405) to the head"
+		(exclude_from_sim no)
+		(at 185.42 212.09 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "33c87c82-9122-548f-bef6-6d3fd3f9251f")
+	)
+	(text "-> [20] shunt RSHR1"
+		(exclude_from_sim no)
+		(at 370.84 134.62 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b8ce34e-19e6-58bd-be31-99dce8573afc")
+	)
+	(text "ISO_ENABLE: one enable line for all four channels (PhotoMOS on)"
+		(exclude_from_sim no)
+		(at 111.76 90.17 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1 1)
+				(thickness 0.125)
+				(italic yes)
+				(color 110 40 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "42db3c6c-fb4d-574d-a36b-7f62d4521b37")
+	)
+	(text "-> electrode E3 (J305) to the head"
+		(exclude_from_sim no)
+		(at 185.42 179.07 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "433a26d2-45c0-55bf-9229-1c553423252d")
+	)
+	(text "pages 12-15"
+		(exclude_from_sim no)
+		(at 193.04 151.13 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "726685d6-744d-59fa-bf14-359870c74e4d")
+	)
+	(text "SPI bus + ADC control"
+		(exclude_from_sim no)
+		(at 363.22 226.06 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1 1)
+				(thickness 0.125)
+				(italic yes)
+				(color 110 40 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "765b02a2-5115-5029-a8e4-9cf0981ea157")
+	)
+	(text "POWER, pages 23-25: the rails reach every block through power symbols"
+		(exclude_from_sim no)
+		(at 254 57.15 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c040102-86fd-50fb-a4ae-8a63dcde2287")
+	)
+	(text "7.0 mm, inside [2]"
+		(exclude_from_sim no)
+		(at 49.53 247.65 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 230 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "80283b30-9b46-569a-a7cb-6d871a93a0c6")
+	)
+	(text "STIM Rev 1: 4-channel EVS stimulator (this build: CH1-CH2 fitted), signal flow"
+		(exclude_from_sim no)
+		(at 209.9945 22.86 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 6 6)
+				(thickness 1.2)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "864d12ff-17ba-52e7-8e9a-9631e2c0b8ea")
+	)
+	(text "red      power rails"
+		(exclude_from_sim no)
+		(at 91.44 279.4 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 200 30 30 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "984dc37e-6dce-5f75-a3b3-d2d08e27e962")
+	)
+	(text "FPGA side"
+		(exclude_from_sim no)
+		(at 22.86 80.01 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9bb4c101-31a9-5ca3-9f43-81df34529c50")
+	)
+	(text "ISOLATION BARRIER"
+		(exclude_from_sim no)
+		(at 49.53 245.11 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 230 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa29759e-9d8d-5747-83d7-8349a30ac5e3")
+	)
+	(text "FEEDBACK: CH1-CH4 -> [21] front end -> [22] ADC (2 x ADS8688) -> [2] isolators -> FPGA"
+		(exclude_from_sim no)
+		(at 254 80.01 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 0 100 200 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0b2a687-5588-5c8f-b595-cb1396094571")
+	)
+	(text "one fault line for all 4 channels"
+		(exclude_from_sim no)
+		(at 85.09 131.318 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1 1)
+				(thickness 0.125)
+				(italic yes)
+				(color 230 120 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b597c7f1-136c-4177-bf02-a1c6da2e1802")
+	)
+	(text "isolated side"
+		(exclude_from_sim no)
+		(at 53.34 80.01 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 162 22 34 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8275b45-35e3-5459-969a-1fa6e98f774c")
+	)
+	(text "FORWARD: FPGA -> [2] isolators -> [3] DAC -> CH1-CH4 -> electrodes"
+		(exclude_from_sim no)
+		(at 91.44 80.01 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.6 1.6)
+				(thickness 0.32)
+				(bold yes)
+				(italic yes)
+				(color 200 0 160 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2678b40-5a6f-5aa1-8683-c585c557b2fa")
+	)
+	(text "OUTPUT"
+		(exclude_from_sim no)
+		(at 370.84 124.46 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e314d623-48ab-5da8-87e4-38bdb2670090")
+	)
+	(text "-> electrode E1 (J105) to the head"
+		(exclude_from_sim no)
+		(at 185.42 113.03 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e877d171-4c01-5a5f-be76-ca9c7885d934")
+	)
+	(text "Red Pitaya E1"
+		(exclude_from_sim no)
+		(at 20.32 149.86 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 110 40 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e97e686c-4293-521e-959e-d5a560b81c2c")
+	)
+	(text "(26-way ribbon to J3)"
+		(exclude_from_sim no)
+		(at 20.32 156.464 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1 1)
+				(thickness 0.125)
+				(italic yes)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f17f3bcf-666a-50c5-a42c-7600b4fc3445")
+	)
+	(text "E1-E4 (J105-J405)"
+		(exclude_from_sim no)
+		(at 370.84 127 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f24fb82c-59cc-58a4-ba3c-0ad10bf636f0")
+	)
+	(text "-> return electrode J6"
+		(exclude_from_sim no)
+		(at 370.84 132.08 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(italic yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f382b2ab-e17f-56a7-ac7e-af332f2de941")
+	)
+	(text_box "MISC NOTE:\nBench, test and procurement notes (orange)."
+		(exclude_from_sim no)
+		(at 172.72 248.92 0)
+		(size 38.1 13.335)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "a0e515e9-93a9-4931-bfd2-a48bebee80e8")
+	)
+	(text_box "LAYOUT NOTE:\nPlacement and routing rules from the PCB design reference (blue)."
+		(exclude_from_sim no)
+		(at 132.08 248.92 0)
+		(size 38.1 10.795)
+		(margins 1 1 1 1)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "a0e5bb44-08f5-4031-a11f-52f5c1278e7e")
+	)
+	(text_box "DESIGN NOTE:\nHow and why a circuit is sized (grey)."
+		(exclude_from_sim no)
+		(at 91.44 248.92 0)
+		(size 38.1 8.89)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "a0e5d2a0-4829-4b93-a7fb-bba571d37b57")
+	)
+	(junction
+		(at 167.64 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ea26570-b6ec-448c-8c0c-93bb2b11c445")
+	)
+	(junction
+		(at 124.46 220.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "262926dd-8988-4d73-a4ec-c002d39b6237")
+	)
+	(junction
+		(at 129.54 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d0c2512-e861-49d0-a895-973180d75e71")
+	)
+	(junction
+		(at 127 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a0e1df9-3e51-4ff7-b83b-ff38da2b3224")
+	)
+	(junction
+		(at 167.64 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e93f2d23-51be-416b-ba3c-42749706f353")
+	)
+	(junction
+		(at 167.64 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f34e1b55-a8a7-40d9-9300-aaa84342a333")
+	)
+	(wire
+		(pts
+			(xy 167.64 124.46) (xy 185.42 124.46)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "016b3d11-c45f-4e38-be97-57b9c3629123")
+	)
+	(wire
+		(pts
+			(xy 167.64 190.5) (xy 185.42 190.5)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "0bd4051a-6174-4b12-a6c0-e4c0180e48d1")
+	)
+	(wire
+		(pts
+			(xy 149.86 55.88) (xy 160.02 55.88)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "172b1df1-43e1-4253-8124-ac40c8c78a2c")
+	)
+	(wire
+		(pts
+			(xy 149.86 50.8) (xy 160.02 50.8)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "17cff76f-4055-4533-b808-bc60ff8c181e")
+	)
+	(wire
+		(pts
+			(xy 78.74 55.88) (xy 88.9 55.88)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "20bf7310-403b-41bc-b4cf-71dac4a8c1e4")
+	)
+	(wire
+		(pts
+			(xy 223.52 157.48) (xy 248.92 157.48)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "212e2839-b7e4-4988-b701-c7dc8eaaeb5b")
+	)
+	(wire
+		(pts
+			(xy 248.92 93.98) (xy 322.58 93.98)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "271fd811-4b05-466b-bac6-570492332d52")
+	)
+	(wire
+		(pts
+			(xy 76.2 218.44) (xy 76.2 220.98)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "2d4fc6a2-b11c-4eef-b012-a1b0609a10f5")
+	)
+	(wire
+		(pts
+			(xy 83.82 116.84) (xy 114.3 116.84)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "2fe89fb0-e857-423e-bde1-400ba7c5c239")
+	)
+	(wire
+		(pts
+			(xy 167.64 157.48) (xy 167.64 190.5)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "311b33c2-46c5-4e31-bac8-7e9407177e77")
+	)
+	(wire
+		(pts
+			(xy 342.9 231.14) (xy 342.9 218.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "330023b3-ab00-495d-9bf3-eb478f087a58")
+	)
+	(wire
+		(pts
+			(xy 292.1 106.68) (xy 322.58 106.68)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "333fd0a2-045a-4466-9760-314ccbc8ab0e")
+	)
+	(wire
+		(pts
+			(xy 226.06 55.88) (xy 236.22 55.88)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "3aca9d3a-0074-4264-9b82-0a27ade47b9d")
+	)
+	(wire
+		(pts
+			(xy 243.84 214.63) (xy 322.58 214.63)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "3b7d63f7-544d-4b4d-8574-01fa399af179")
+	)
+	(wire
+		(pts
+			(xy 167.64 91.44) (xy 167.64 124.46)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "3e3abaa4-05d9-4817-9e3c-e1c517e09b8a")
+	)
+	(wire
+		(pts
+			(xy 124.46 220.98) (xy 332.74 220.98)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "40413cdd-781b-4942-bc1e-ba12d29b433c")
+	)
+	(wire
+		(pts
+			(xy 248.92 157.48) (xy 248.92 212.09)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "42b18472-454e-49d7-b355-457514b71487")
+	)
+	(wire
+		(pts
+			(xy 292.1 172.72) (xy 322.58 172.72)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "45fd1e1c-800f-45a1-bbdf-431094cf5c04")
+	)
+	(polyline
+		(pts
+			(xy 50.8 73.66) (xy 50.8 82.55)
+		)
+		(stroke
+			(width 0.5)
+			(type dash)
+			(color 230 0 0 1)
+		)
+		(uuid "4ae252bd-9ddd-41df-9b08-13ab88dedbca")
+	)
+	(wire
+		(pts
+			(xy 73.66 223.52) (xy 127 223.52)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "52a49bb9-2185-4161-8e29-2b56f1eaadf6")
+	)
+	(wire
+		(pts
+			(xy 292.1 149.86) (xy 322.58 149.86)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "541d2daf-894c-47c2-8b4b-a48d10290626")
+	)
+	(wire
+		(pts
+			(xy 147.32 205.74) (xy 185.42 205.74)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 0 160 1)
+		)
+		(uuid "564e7966-b28b-46c1-b675-e0b5ba5a1987")
+	)
+	(wire
+		(pts
+			(xy 68.58 228.6) (xy 340.36 228.6)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "5778f61c-b3f4-4fb7-8b65-a5bf2aa08b61")
+	)
+	(wire
+		(pts
+			(xy 223.52 106.68) (xy 261.62 106.68)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "593d47c2-87c8-40a6-88b6-333e97db0bd9")
+	)
+	(wire
+		(pts
+			(xy 226.06 66.04) (xy 236.22 66.04)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "5cc8d49b-7c3b-4802-847b-3317b6b8ddef")
+	)
+	(wire
+		(pts
+			(xy 223.52 139.7) (xy 261.62 139.7)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "632d2311-39af-44c8-8a22-33c331905868")
+	)
+	(polyline
+		(pts
+			(xy 20.32 152.4) (xy 35.56 152.4)
+		)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 110 40 170 1)
+		)
+		(uuid "63e6c688-7a59-4834-ad85-404105918341")
+	)
+	(wire
+		(pts
+			(xy 83.82 111.76) (xy 114.3 111.76)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "65880624-bdd7-4759-957f-ab1c55f37512")
+	)
+	(wire
+		(pts
+			(xy 243.84 190.5) (xy 243.84 214.63)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "6611087a-11f4-44b1-a1f5-3ef02483ca80")
+	)
+	(wire
+		(pts
+			(xy 129.54 226.06) (xy 337.82 226.06)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "6ed1667f-0ac4-4c0a-b29d-06093ba10166")
+	)
+	(wire
+		(pts
+			(xy 223.52 124.46) (xy 248.92 124.46)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "7698ee8a-ba71-49a3-a27c-8ba82c596d2e")
+	)
+	(wire
+		(pts
+			(xy 337.82 226.06) (xy 337.82 218.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "76aa43b0-1300-4745-93c2-9299f89df92e")
+	)
+	(wire
+		(pts
+			(xy 127 223.52) (xy 335.28 223.52)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "7841da59-03fa-43ae-b936-19233be83981")
+	)
+	(wire
+		(pts
+			(xy 76.2 220.98) (xy 124.46 220.98)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "7b6c120b-a1df-46b4-baee-5fc194ad2144")
+	)
+	(wire
+		(pts
+			(xy 68.58 218.44) (xy 68.58 228.6)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "7f4be34b-79b7-4bb0-b8db-a0196d992554")
+	)
+	(wire
+		(pts
+			(xy 340.36 228.6) (xy 340.36 218.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "83558020-49f6-429a-90a0-ae31d147be33")
+	)
+	(wire
+		(pts
+			(xy 223.52 190.5) (xy 243.84 190.5)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "8578bd02-b1b0-44ae-8b9f-d63d3f996208")
+	)
+	(wire
+		(pts
+			(xy 147.32 139.7) (xy 185.42 139.7)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 0 160 1)
+		)
+		(uuid "8e398033-82b2-4bfa-8fc8-ebceb27f1abe")
+	)
+	(wire
+		(pts
+			(xy 292.1 152.4) (xy 322.58 152.4)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "92c49acb-9898-4edc-9ccc-241f2d2e76ac")
+	)
+	(wire
+		(pts
+			(xy 78.74 50.8) (xy 88.9 50.8)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "946ae674-60b7-4578-9d7b-e7ce38a4e110")
+	)
+	(wire
+		(pts
+			(xy 375.92 152.4) (xy 360.68 152.4)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "a2a6e3f0-890c-4282-ab78-aed59553c28d")
+	)
+	(wire
+		(pts
+			(xy 248.92 212.09) (xy 322.58 212.09)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "a62a0f2f-5d8b-465e-bbbe-67ac8d534e6a")
+	)
+	(wire
+		(pts
+			(xy 332.74 220.98) (xy 332.74 218.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "a65d4127-0d53-4e8a-a9da-bdc30f203861")
+	)
+	(wire
+		(pts
+			(xy 127 218.44) (xy 127 223.52)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "a6cf88e9-e06c-479a-8f32-bbdc7be2ba79")
+	)
+	(wire
+		(pts
+			(xy 292.1 205.74) (xy 322.58 205.74)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "a786222f-c4cd-4b85-91ed-36b1f708c243")
+	)
+	(wire
+		(pts
+			(xy 83.82 121.92) (xy 114.3 121.92)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "a97dbcf2-10e5-4c1a-9d36-ac85cf54ccbf")
+	)
+	(wire
+		(pts
+			(xy 124.46 218.44) (xy 124.46 220.98)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "aa522019-4f97-4e5c-88ac-d1abecebe6c9")
+	)
+	(wire
+		(pts
+			(xy 226.06 60.96) (xy 236.22 60.96)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "ae7f95f9-2cfa-43d9-a65f-ad88f8bb5de0")
+	)
+	(polyline
+		(pts
+			(xy 50.8 86.36) (xy 50.8 241.3)
+		)
+		(stroke
+			(width 0.5)
+			(type dash)
+			(color 230 0 0 1)
+		)
+		(uuid "bc1cb52c-2a29-488e-816a-df9caba45480")
+	)
+	(wire
+		(pts
+			(xy 129.54 218.44) (xy 129.54 226.06)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "bead40d2-27dc-4147-8bcb-39c7a608c9a6")
+	)
+	(wire
+		(pts
+			(xy 223.52 172.72) (xy 261.62 172.72)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "c3010152-ea49-4b05-9164-a2a823003849")
+	)
+	(wire
+		(pts
+			(xy 71.12 226.06) (xy 129.54 226.06)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "c6685456-fb35-4fd8-9b73-4c28e30d4393")
+	)
+	(wire
+		(pts
+			(xy 223.52 91.44) (xy 322.58 91.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "c7379c25-1789-425c-ba1f-71e68217d2ea")
+	)
+	(wire
+		(pts
+			(xy 66.04 218.44) (xy 66.04 231.14)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "c9c9800d-d967-4363-9dd2-7733ac530263")
+	)
+	(wire
+		(pts
+			(xy 71.12 218.44) (xy 71.12 226.06)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "ca8b1a72-0361-48a1-ad78-73eaf546b534")
+	)
+	(wire
+		(pts
+			(xy 167.64 157.48) (xy 185.42 157.48)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "cdfbead5-0320-40c0-ab35-b7d808469f97")
+	)
+	(wire
+		(pts
+			(xy 66.04 231.14) (xy 342.9 231.14)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "d1b19633-2366-4af9-8485-20d092047c11")
+	)
+	(wire
+		(pts
+			(xy 347.98 236.22) (xy 347.98 218.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "d2b029c5-5b3b-4fa4-88f3-9a582ae2944e")
+	)
+	(wire
+		(pts
+			(xy 167.64 91.44) (xy 185.42 91.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "d4798ec5-23f2-4dc0-bbb4-a530d7578dae")
+	)
+	(wire
+		(pts
+			(xy 292.1 139.7) (xy 322.58 139.7)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "d4aa025c-b943-4c26-b557-d6e07944fed9")
+	)
+	(wire
+		(pts
+			(xy 60.96 218.44) (xy 60.96 236.22)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "d53e308b-15f1-44a2-bebd-54e930783f2a")
+	)
+	(wire
+		(pts
+			(xy 167.64 124.46) (xy 167.64 157.48)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "d7fba023-3c33-4687-9090-54a2e109d6d0")
+	)
+	(wire
+		(pts
+			(xy 73.66 218.44) (xy 73.66 223.52)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "e05ff298-0b7a-4cee-ac18-376865f0440b")
+	)
+	(wire
+		(pts
+			(xy 83.82 127) (xy 114.3 127)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 230 120 0 1)
+		)
+		(uuid "e5aa2f59-2172-4ce6-8b01-2b2930c4261f")
+	)
+	(wire
+		(pts
+			(xy 147.32 106.68) (xy 185.42 106.68)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 0 160 1)
+		)
+		(uuid "eaa8a369-1d28-4984-a403-a492debf0162")
+	)
+	(wire
+		(pts
+			(xy 226.06 50.8) (xy 236.22 50.8)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 30 30 1)
+		)
+		(uuid "ed0b4c04-52e7-42d2-9cc1-7dd545cbca8d")
+	)
+	(wire
+		(pts
+			(xy 292.1 154.94) (xy 322.58 154.94)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "f50ae9ab-d593-48a7-8773-2f3a8386021a")
+	)
+	(wire
+		(pts
+			(xy 147.32 172.72) (xy 185.42 172.72)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 200 0 160 1)
+		)
+		(uuid "f6878ff5-69ba-4f8b-b550-084b7e7032cf")
+	)
+	(wire
+		(pts
+			(xy 60.96 236.22) (xy 347.98 236.22)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "f84ed850-2f37-4892-9369-5760e8f98f31")
+	)
+	(wire
+		(pts
+			(xy 223.52 205.74) (xy 261.62 205.74)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "f886bf3b-a510-45ab-99d9-912fb4fae8ad")
+	)
+	(wire
+		(pts
+			(xy 83.82 91.44) (xy 167.64 91.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "f9bccaf1-b7be-4a16-8a99-587df068a99f")
+	)
+	(wire
+		(pts
+			(xy 335.28 223.52) (xy 335.28 218.44)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "fb8ca8ee-1966-4a24-9cb4-ca38e7375e2d")
+	)
+	(wire
+		(pts
+			(xy 248.92 124.46) (xy 248.92 93.98)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 0 100 200 1)
+		)
+		(uuid "fbb496d3-dcb6-4b59-90a7-137a76ed24d5")
+	)
+	(label "ISO_LDAC"
+		(at 86.36 116.84 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "055cde89-7fce-448d-a370-75713ff7d0a3")
+	)
+	(label "V_ISO5_MON"
+		(at 294.64 154.94 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f031a4e-bd6f-4b8c-868b-ec0df944ffa3")
+	)
+	(label "ISO_CS_ADC"
+		(at 88.9 228.6 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11dee7d4-3420-41b4-9df5-c7ee48c0bf12")
+	)
+	(label "I_MON3"
+		(at 226.06 157.48 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "284d17d0-9663-4c53-aa57-0dc68b50012a")
+	)
+	(label "I_MON2"
+		(at 226.06 124.46 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29ff2267-1bfc-4f13-973b-5d2727a2fe51")
+	)
+	(label "V_RAILP_MON"
+		(at 294.64 149.86 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "382fcdbe-559d-4382-bc87-3124d533d089")
+	)
+	(label "ISO_SCLK"
+		(at 88.9 220.98 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b89d8e5-ce48-4689-834f-1dab2d82837b")
+	)
+	(label "V_MON3"
+		(at 226.06 172.72 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "64b33dca-a920-451d-8494-6a33f4bdda36")
+	)
+	(label "ISO_ENABLE"
+		(at 86.36 91.44 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b54a73e-ed8d-438f-b1d9-0bad50d8cd8c")
+	)
+	(label "V_ELEC3_MON"
+		(at 294.64 172.72 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "70349cdc-7d9b-4be6-ac4f-deca6e160bd7")
+	)
+	(label "I_MON1"
+		(at 226.06 91.44 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a953913-e422-4783-803c-a8da5b24253c")
+	)
+	(label "ISO_CLR"
+		(at 86.36 121.92 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d380813-f925-4b67-9dca-c576c102dead")
+	)
+	(label "V_MON2"
+		(at 226.06 139.7 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "849e47a2-137d-4d28-ac63-3ca204aae4cc")
+	)
+	(label "ISO_ADC_RST"
+		(at 88.9 236.22 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b4594e6-d8db-446a-bb3e-acef9f76f80a")
+	)
+	(label "V_RAILN_MON"
+		(at 294.64 152.4 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c2bb00a-bd0e-42eb-84f2-84bd93802422")
+	)
+	(label "V_MON1"
+		(at 226.06 106.68 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c78caae-8311-494c-bdab-06c8dbbc21c7")
+	)
+	(label "I_MON4"
+		(at 226.06 190.5 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aac7fc64-c9a4-46dd-a0c1-9e6152b9fac9")
+	)
+	(label "V_MON4"
+		(at 226.06 205.74 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba395eb4-f677-41e5-8af2-34c609f60f79")
+	)
+	(label "DAC_CMD2"
+		(at 149.86 139.7 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c16b0464-bf43-4a27-b80c-710f4bd3230e")
+	)
+	(label "ISO_FAULT_N"
+		(at 93.98 127 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3902f76-e63b-46ab-8f92-1a16238d8461")
+	)
+	(label "I_RET_SENSE"
+		(at 363.22 152.4 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc2c3723-0fd9-4224-b162-f83f30d2fba0")
+	)
+	(label "DAC_CMD4"
+		(at 149.86 205.74 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd6106f7-7a21-4ead-960b-7463392696af")
+	)
+	(label "ISO_CS_DAC"
+		(at 86.36 111.76 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce06468f-127a-4c87-8822-6636648cb6a6")
+	)
+	(label "ISO_MISO"
+		(at 88.9 226.06 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0170cff-f2fb-4731-97f7-1a1693aa1a9e")
+	)
+	(label "ISO_MOSI"
+		(at 88.9 223.52 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d65ac5b7-4b71-4d1f-8df9-a237b63c6267")
+	)
+	(label "V_ELEC1_MON"
+		(at 294.64 106.68 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd10e137-e745-4455-9451-6c409ad89c2b")
+	)
+	(label "V_ELEC4_MON"
+		(at 294.64 205.74 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb334865-fa61-4f48-a987-84596b0a0e4a")
+	)
+	(label "DAC_CMD1"
+		(at 149.86 106.68 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec0aa0d4-60ee-475d-b8ac-3a85ab1c3b09")
+	)
+	(label "V_ELEC2_MON"
+		(at 294.64 139.7 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3b95780-8b2c-479d-a06e-1b427b73a313")
+	)
+	(label "DAC_CMD3"
+		(at 149.86 172.72 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6ea7c54-0d2f-46ea-b2a0-2f457136764f")
+	)
+	(label "ISO_CS_ADC_B"
+		(at 88.9 231.14 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb542009-f8a4-45a8-aa47-0f43b6a11d60")
+	)
+	(symbol
+		(lib_id "STIM_Rev1:+9V")
+		(at 236.22 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1e3da60b-5b0a-4de5-831e-f9c480e30bcd")
+		(property "Reference" "#PWR08"
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+9V"
+			(at 240.03 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 236.22 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "461638d0-553a-4bea-9510-3f02f57a8d48")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:-HV")
+		(at 88.9 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32289e2f-06c3-492e-a61b-310a7917a142")
+		(property "Reference" "#PWR02"
+			(at 88.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-HV"
+			(at 92.71 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "faab5701-67c9-48d5-b192-12a6c0a44aac")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:MountingHole")
+		(at 40.64 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3c301491-2723-572d-8ca2-47a7430250aa")
+		(property "Reference" "H2"
+			(at 40.64 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 3.4mm NPTH"
+			(at 40.64 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
+			(at 40.64 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
+			(at 40.64 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "four corners"
+			(at 40.64 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:+5V")
+		(at 236.22 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3eee2d8a-0f5f-4a2f-8b0a-80bca61a8327")
+		(property "Reference" "#PWR05"
+			(at 236.22 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 240.03 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\": ADC AVDD rail from U4 [4]"
+			(at 236.22 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9d4dc6c-520e-46dd-82ba-305cd87f9949")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:MountingHole")
+		(at 55.88 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3f7bf340-8ca9-546d-8832-af21383d6c70")
+		(property "Reference" "H3"
+			(at 55.88 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 3.4mm NPTH"
+			(at 55.88 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
+			(at 55.88 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
+			(at 55.88 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "four corners"
+			(at 55.88 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:-12V")
+		(at 160.02 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "480dc4c7-7189-40ba-8996-f0455f4eb7fa")
+		(property "Reference" "#PWR04"
+			(at 160.02 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-12V"
+			(at 163.83 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 160.02 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81a0b098-d648-4f97-b784-bcb3ec984736")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:Fiducial")
+		(at 55.88 276.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4ae61205-2e94-550b-a9bb-5e6a3ec90e3d")
+		(property "Reference" "FID3"
+			(at 55.88 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial 1mm"
+			(at 55.88 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:Fiducial_1mm_Mask2mm"
+			(at 55.88 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "global fiducial, 1 mm copper dot, 2 mm mask opening, top side"
+			(at 55.88 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "three corners, top side"
+			(at 55.88 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:+3V3")
+		(at 236.22 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c7c7b4f-08b0-486a-886b-c3afa442e8f2")
+		(property "Reference" "#PWR07"
+			(at 236.22 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 240.03 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
+			(at 236.22 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e550b7c-ca02-47b7-a207-b9036e56d044")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:Fiducial")
+		(at 40.64 276.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "52c744ec-8f6b-5248-8173-67858f41db95")
+		(property "Reference" "FID2"
+			(at 40.64 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial 1mm"
+			(at 40.64 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:Fiducial_1mm_Mask2mm"
+			(at 40.64 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "global fiducial, 1 mm copper dot, 2 mm mask opening, top side"
+			(at 40.64 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "three corners, top side"
+			(at 40.64 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "FID2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:MountingHole")
+		(at 25.4 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5cfa8a29-d89a-5253-84eb-01c05bdda7f3")
+		(property "Reference" "H1"
+			(at 25.4 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 3.4mm NPTH"
+			(at 25.4 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
+			(at 25.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
+			(at 25.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "four corners"
+			(at 25.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:+HV")
+		(at 88.9 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "757df120-25d2-4596-af2e-105f0680f766")
+		(property "Reference" "#PWR01"
+			(at 88.9 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+HV"
+			(at 92.71 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da7f0a06-329a-476a-936e-d6046349b7e4")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:+12V")
+		(at 160.02 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97558427-c682-4315-93fb-b5ebf730fc43")
+		(property "Reference" "#PWR03"
+			(at 160.02 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 163.83 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 160.02 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75efa80c-09a9-4bb7-8feb-30e945a4ab8e")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:-9V")
+		(at 236.22 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbc74db2-d425-41ca-afe6-75a1f1034fa5")
+		(property "Reference" "#PWR06"
+			(at 236.22 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-9V"
+			(at 240.03 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 236.22 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b1bb131-d5c0-4999-b476-56e06c28adc9")
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:MountingHole")
+		(at 71.12 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bd816869-bda3-5bfd-9664-68720802cd06")
+		(property "Reference" "H4"
+			(at 71.12 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 3.4mm NPTH"
+			(at 71.12 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
+			(at 71.12 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
+			(at 71.12 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "four corners"
+			(at 71.12 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "STIM_Rev1:Fiducial")
+		(at 25.4 276.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e51f6fb6-26a6-581b-9ed6-870af419e00b")
+		(property "Reference" "FID1"
+			(at 25.4 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial 1mm"
+			(at 25.4 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:Fiducial_1mm_Mask2mm"
+			(at 25.4 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "global fiducial, 1 mm copper dot, 2 mm mask opening, top side"
+			(at 25.4 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "three corners, top side"
+			(at 25.4 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 86.36)
+		(size 45.72 132.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "114e91be-7f72-4d1b-af60-80afd734c29a")
+		(property "Sheetname" "[2] Interface - FPGA J3 & SPI Isolator"
+			(at 38.1 85.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interface-spi-isolator.kicad_sch"
+			(at 38.1 219.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ISO_SCLK" output
+			(at 76.2 218.44 270)
+			(uuid "5e1a98ac-9255-4dde-b6d7-c4339e7da6cd")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_MOSI" output
+			(at 73.66 218.44 270)
+			(uuid "2afd00e9-f44d-4b5e-abee-19bb39cb896b")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_CS_DAC" output
+			(at 83.82 111.76 0)
+			(uuid "cb034cbb-4ce5-447a-a321-c00953cd73b0")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISO_CS_ADC" output
+			(at 68.58 218.44 270)
+			(uuid "116e4550-6767-4b74-bb17-2e37dd09b3e8")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_MISO" input
+			(at 71.12 218.44 270)
+			(uuid "14ef06e2-a3a6-433f-abe1-d7004e3952d5")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ENABLE" output
+			(at 83.82 91.44 0)
+			(uuid "4f01b4cd-6565-4f1a-9bab-c56f0bf2c215")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISO_LDAC" output
+			(at 83.82 116.84 0)
+			(uuid "4b335b1b-45b7-47ec-8e5b-2a12dec3414d")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISO_CLR" output
+			(at 83.82 121.92 0)
+			(uuid "0fc97bb4-2154-5e56-b6b0-b98ed2d27f55")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISO_CS_ADC_B" output
+			(at 66.04 218.44 270)
+			(uuid "6590d759-6fbb-5efc-98f6-4456a8941e2f")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ADC_RST" output
+			(at 60.96 218.44 270)
+			(uuid "1e7bd46b-7365-59e4-bd22-507b27244f8d")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_FAULT_N" input
+			(at 83.82 127 0)
+			(uuid "f55ef943-85eb-5ec6-b078-09076cb9bd9c")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 375.92 147.32)
+		(size 20.32 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "2354af35-49b9-513f-bf34-cd6a0de66331")
+		(property "Sheetname" "[20] Return & Shunt"
+			(at 375.92 146.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "return.kicad_sch"
+			(at 375.92 158.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I_RET_SENSE" output
+			(at 375.92 152.4 180)
+			(uuid "28b9c62d-f467-5b02-94ba-3e78669ce4d0")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 261.62 101.6)
+		(size 30.48 107.95)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "265cbfdc-3fa0-536e-95e5-b0b90077f84e")
+		(property "Sheetname" "[21] Interface - ADC Front End"
+			(at 261.62 100.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interface-adc-frontend.kicad_sch"
+			(at 261.62 210.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V_MON1" input
+			(at 261.62 106.68 180)
+			(uuid "cc2fde66-5f5e-51aa-a666-a1765a34f0a7")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON2" input
+			(at 261.62 139.7 180)
+			(uuid "6eb3de9c-0f0d-5eb0-8459-d92599d1dfe8")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON3" input
+			(at 261.62 172.72 180)
+			(uuid "ea74964c-e01d-54e0-9e59-0f80ca357372")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON4" input
+			(at 261.62 205.74 180)
+			(uuid "36f9d873-190f-5ca2-a3e4-21959a29afd9")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_ELEC1_MON" output
+			(at 292.1 106.68 0)
+			(uuid "88efd3a7-a247-5ba1-9ace-4313c5ee5375")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_ELEC2_MON" output
+			(at 292.1 139.7 0)
+			(uuid "b1d78ae3-b607-5879-bb26-4b2afd26b3c6")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_ELEC3_MON" output
+			(at 292.1 172.72 0)
+			(uuid "80c9ebf4-f149-51de-8381-947460911b85")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_ELEC4_MON" output
+			(at 292.1 205.74 0)
+			(uuid "a4a667cd-d8ae-5a9d-b21d-7358b3d9b028")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_RAILP_MON" output
+			(at 292.1 149.86 0)
+			(uuid "d57c02fc-46c8-5460-822f-4dd6c5736bc3")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_RAILN_MON" output
+			(at 292.1 152.4 0)
+			(uuid "ef2cef74-aa09-5db4-abdb-47c4af841f80")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_ISO5_MON" output
+			(at 292.1 154.94 0)
+			(uuid "d66aa698-fe1e-5c8f-9d4e-9527a6e50566")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 322.58 86.36)
+		(size 38.1 132.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "4b7c7ece-13b3-4546-8c13-c3483238e92d")
+		(property "Sheetname" "[22] Interface - ADC (2 x ADS8688)"
+			(at 322.58 85.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interface-adc-readback.kicad_sch"
+			(at 322.58 219.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ISO_SCLK" input
+			(at 332.74 218.44 270)
+			(uuid "3bc85147-0680-4f9b-8c21-75ce7b4d2206")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_MOSI" input
+			(at 335.28 218.44 270)
+			(uuid "5090e9f3-08a5-47e8-b391-4cfee14214bc")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_CS_ADC" input
+			(at 340.36 218.44 270)
+			(uuid "008ce72d-d080-42bd-b3ff-176b359ed8ea")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_MISO" output
+			(at 337.82 218.44 270)
+			(uuid "ef25e8fd-ee13-4dec-886c-9b61dd43ac21")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_CS_ADC_B" input
+			(at 342.9 218.44 270)
+			(uuid "3daed633-8254-59e3-9860-5d71f4f3c5f5")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ADC_RST" input
+			(at 347.98 218.44 270)
+			(uuid "7d7a95a3-e47b-591e-962d-4ea8ff1c4b14")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_MON1" input
+			(at 322.58 91.44 180)
+			(uuid "f3cbee62-3c71-5d31-81ee-de9d61beacfc")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_ELEC1_MON" input
+			(at 322.58 106.68 180)
+			(uuid "bb530bb4-9816-52ab-9851-219e385daf85")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_MON2" input
+			(at 322.58 93.98 180)
+			(uuid "21e94732-3736-55c5-873e-71ae9f545acb")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_ELEC2_MON" input
+			(at 322.58 139.7 180)
+			(uuid "661232ee-7428-56a5-9959-68ffa40fc8a3")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_MON3" input
+			(at 322.58 212.09 180)
+			(uuid "581a5dc8-8ea2-5bea-9e4d-79b4e8853ea3")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_ELEC3_MON" input
+			(at 322.58 172.72 180)
+			(uuid "496883e9-c361-59a0-a466-d8b365f8135e")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_MON4" input
+			(at 322.58 214.63 180)
+			(uuid "c1294871-0b84-5b94-8f7c-58d031117a2a")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_ELEC4_MON" input
+			(at 322.58 205.74 180)
+			(uuid "c7bf1dff-c48d-50bb-ab22-436ac4454c8e")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_RET_SENSE" input
+			(at 360.68 152.4 0)
+			(uuid "657fd332-0ece-5731-854a-2f05ec007716")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_RAILP_MON" input
+			(at 322.58 149.86 180)
+			(uuid "b4f222b3-2c35-5bc9-b5e0-c3a881789438")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_RAILN_MON" input
+			(at 322.58 152.4 180)
+			(uuid "f20b57b9-4a38-51b5-b1f5-527c2fca8ce4")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_ISO5_MON" input
+			(at 322.58 154.94 180)
+			(uuid "99ba35f9-590d-5a3a-9066-e83a84ca9275")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 45.72)
+		(size 40.64 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "5d3b7a1e-2f44-4c0e-9a61-13c0f0e3a0d1")
+		(property "Sheetname" "[25] Power - LDO Rails"
+			(at 185.42 44.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-converter-rails.kicad_sch"
+			(at 185.42 71.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" passive
+			(at 226.06 50.8 0)
+			(uuid "22e74e11-5497-4049-9eef-1d4ce5f5efcc")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3V3" passive
+			(at 226.06 55.88 0)
+			(uuid "9a736331-d7c9-4125-a468-58e0c9754914")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "+9V" passive
+			(at 226.06 60.96 0)
+			(uuid "c994c769-025a-4748-93c3-790860b4f1a3")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "-9V" passive
+			(at 226.06 66.04 0)
+			(uuid "dfc487e9-7092-4e2d-8672-bb2146401397")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 152.4)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "61a93ef7-2241-5e8c-bfe7-6ac30ddfbd28")
+		(property "Sheetname" "CH3"
+			(at 185.42 151.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 185.42 177.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DAC_CMD" input
+			(at 185.42 172.72 180)
+			(uuid "c10f0653-dc89-59e7-bf80-ba71df015957")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ENABLE" input
+			(at 185.42 157.48 180)
+			(uuid "199668fb-c3c7-55ab-b7d3-c09837f5040c")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON" output
+			(at 223.52 172.72 0)
+			(uuid "4f9a1066-0f5d-565a-8220-88ef6199412d")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_MON" output
+			(at 223.52 157.48 0)
+			(uuid "d3f37d36-3d4c-585f-86bb-a0cefaf33f81")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 45.72)
+		(size 40.64 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "72ffb2f1-ae13-5145-9887-f498a8b07bfc")
+		(property "Sheetname" "[24] Power - Aux Input & +/-12 V Module"
+			(at 109.22 44.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-aux-input.kicad_sch"
+			(at 109.22 61.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+12V" passive
+			(at 149.86 50.8 0)
+			(uuid "94feed1f-faab-4e57-b302-b4c83eefbb43")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "-12V" passive
+			(at 149.86 55.88 0)
+			(uuid "1f815947-bd5c-474d-8520-3194903131be")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "24")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 104.14)
+		(size 33.02 114.3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "7c14932f-2e34-4ecb-ac99-994f2f04620f")
+		(property "Sheetname" "[3] Interface - DAC (DAC81408)"
+			(at 114.3 103.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interface-dac-command.kicad_sch"
+			(at 114.3 219.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ISO_SCLK" input
+			(at 124.46 218.44 270)
+			(uuid "52592bbc-1f7f-4b79-b9a9-f98907b258ed")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_MOSI" input
+			(at 127 218.44 270)
+			(uuid "3b4f1f90-6d75-4501-b52b-e06df3ebe3b3")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_CS_DAC" input
+			(at 114.3 111.76 180)
+			(uuid "a906f348-462b-493b-844c-b5a0d5ca9cf8")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAC_CMD1" output
+			(at 147.32 106.68 0)
+			(uuid "3727f3f2-3ce8-416d-877b-88bcfd84e42d")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISO_MISO" output
+			(at 129.54 218.44 270)
+			(uuid "dcb296a0-6ed4-4b8e-878f-ed09e6c71b97")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAC_CMD2" output
+			(at 147.32 139.7 0)
+			(uuid "e6e358de-2a36-510d-9fff-c46b48510f28")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAC_CMD3" output
+			(at 147.32 172.72 0)
+			(uuid "355c925f-05ff-51ea-8986-e6e0f124cc31")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "DAC_CMD4" output
+			(at 147.32 205.74 0)
+			(uuid "15cb3b13-dc69-5506-a288-2313574131b8")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISO_LDAC" input
+			(at 114.3 116.84 180)
+			(uuid "eec2bc52-fa34-5181-a8b3-4ebeb19526c9")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_CLR" input
+			(at 114.3 121.92 180)
+			(uuid "dea45fe6-2198-5606-a421-b5afe6ee5557")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_FAULT_N" output
+			(at 114.3 127 180)
+			(uuid "f5c84be7-3586-55af-826f-ce17ef2b6e95")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 185.42)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "99dc508b-ab7b-52f8-bd3b-576ba43e7cd9")
+		(property "Sheetname" "CH4"
+			(at 185.42 184.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 185.42 210.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DAC_CMD" input
+			(at 185.42 205.74 180)
+			(uuid "0f4d59de-525e-5836-aeaf-39312f91f76a")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ENABLE" input
+			(at 185.42 190.5 180)
+			(uuid "4e4d020b-8381-5411-967e-6a10c79c1ed0")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON" output
+			(at 223.52 205.74 0)
+			(uuid "57c2fbc8-dc94-5d23-a5e7-5831ffac873d")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_MON" output
+			(at 223.52 190.5 0)
+			(uuid "6fc19824-4a8e-5af1-8063-ead3ca004660")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 86.36)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "9d0bdb08-6c29-5890-90c8-6fbe493cc345")
+		(property "Sheetname" "CH1"
+			(at 185.42 85.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 185.42 111.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DAC_CMD" input
+			(at 185.42 106.68 180)
+			(uuid "085b9320-4c26-5e03-8d56-c655d8bbc72c")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ENABLE" input
+			(at 185.42 91.44 180)
+			(uuid "6e8b7b96-6deb-5455-a660-730adef2628d")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON" output
+			(at 223.52 106.68 0)
+			(uuid "2022e839-0602-5bd1-a153-2fa65661f7ba")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_MON" output
+			(at 223.52 91.44 0)
+			(uuid "b9d1cdb4-19a9-5705-b22f-378ced520f1e")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 45.72)
+		(size 40.64 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "a3a00a2e-c646-512b-a4ef-7587689cfda9")
+		(property "Sheetname" "[23] Power - HV Input & Fusing"
+			(at 38.1 44.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-hv-input.kicad_sch"
+			(at 38.1 61.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+HV" passive
+			(at 78.74 50.8 0)
+			(uuid "94187f7c-2fa4-4cbb-b7f4-f83366819a77")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "-HV" passive
+			(at 78.74 55.88 0)
+			(uuid "3bfca95e-dec7-4c73-8991-5449b26fe18c")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 119.38)
+		(size 38.1 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "ecbc1c2c-07dc-54da-af77-4f697fa6928c")
+		(property "Sheetname" "CH2"
+			(at 185.42 118.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.905 1.905)
+					(thickness 0.381)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 185.42 144.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DAC_CMD" input
+			(at 185.42 139.7 180)
+			(uuid "615964bf-f8be-54cc-b85f-ea3df9c07455")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISO_ENABLE" input
+			(at 185.42 124.46 180)
+			(uuid "181a97ec-cdcc-51c9-a644-67ce054bcd96")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "V_MON" output
+			(at 223.52 139.7 0)
+			(uuid "65e1d97d-eea4-59c4-bb92-71ce794d0fa8")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_MON" output
+			(at 223.52 124.46 0)
+			(uuid "ccfdbd52-7e33-52af-bcb6-7c7333993914")
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(thickness 0.3048)
+					(bold yes)
+					(color 0 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

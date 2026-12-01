@@ -4358,7 +4358,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4370,7 +4370,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 220.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 220.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4502,7 +4526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u X7R 25V 0603"
+		(property "Value" "1u X5R 50V 0603"
 			(at 231.775 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4550,7 +4574,7 @@
 				)
 			)
 		)
-		(property "MPN" "TBD"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 228.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4562,7 +4586,31 @@
 				)
 			)
 		)
-		(property "LCSC" "TBD"
+		(property "LCSC" "C15849"
+			(at 228.6 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 228.6 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
 			(at 228.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4942,7 +4990,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u X7R 25V 0603"
+		(property "Value" "1u X5R 50V 0603"
 			(at 255.905 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4990,7 +5038,7 @@
 				)
 			)
 		)
-		(property "MPN" "TBD"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 252.73 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -5002,7 +5050,31 @@
 				)
 			)
 		)
-		(property "LCSC" "TBD"
+		(property "LCSC" "C15849"
+			(at 252.73 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 252.73 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
 			(at 252.73 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -6109,7 +6181,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 96.52 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6121,7 +6193,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 96.52 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 96.52 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 96.52 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7124,7 +7220,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 220.98 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7136,7 +7232,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 220.98 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 220.98 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 220.98 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7186,7 +7306,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u X7R 25V 0603"
+		(property "Value" "1u X5R 50V 0603"
 			(at 255.905 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7234,7 +7354,7 @@
 				)
 			)
 		)
-		(property "MPN" "TBD"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 252.73 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7246,7 +7366,31 @@
 				)
 			)
 		)
-		(property "LCSC" "TBD"
+		(property "LCSC" "C15849"
+			(at 252.73 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 252.73 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
 			(at 252.73 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7427,7 +7571,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 74.93 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7439,7 +7583,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 74.93 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 74.93 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 74.93 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7571,7 +7739,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u X7R 25V 0603"
+		(property "Value" "1u X5R 50V 0603"
 			(at 231.775 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7619,7 +7787,7 @@
 				)
 			)
 		)
-		(property "MPN" "TBD"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 228.6 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -7631,7 +7799,31 @@
 				)
 			)
 		)
-		(property "LCSC" "TBD"
+		(property "LCSC" "C15849"
+			(at 228.6 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 228.6 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
 			(at 228.6 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -8140,7 +8332,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 118.11 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8152,7 +8344,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 118.11 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 118.11 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 118.11 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8250,7 +8466,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 96.52 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8262,7 +8478,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 96.52 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 96.52 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 96.52 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8524,7 +8764,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 118.11 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8536,7 +8776,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 118.11 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 118.11 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 118.11 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9889,7 +10153,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9901,7 +10165,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 74.93 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 74.93 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)

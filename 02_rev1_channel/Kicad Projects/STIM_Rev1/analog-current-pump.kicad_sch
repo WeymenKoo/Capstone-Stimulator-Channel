@@ -4449,54 +4449,6 @@
 		)
 		(uuid "ff60d01f-975d-5c4a-90c6-861dcf5007c4")
 	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 207.01 55.88 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99159287-db32-44c4-ad2b-8b06d7df3a05")
-		(property "Netclass" "HV_POS"
-			(at 207.91 52.4 0)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 207.01 162.56 180)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "eeac411f-e093-4a84-b489-c272f5262eb3")
-		(property "Netclass" "HV_NEG"
-			(at 207.91 166.0 0)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-	)
 	(label "PUMP_V+"
 		(at 210.82 93.98 180)
 		(effects
@@ -4786,6 +4738,58 @@
 		)
 		(uuid "f7eb22e3-d326-5934-8153-4697d6af31e0")
 	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 207.01 55.88 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99159287-db32-44c4-ad2b-8b06d7df3a05")
+		(property "Netclass" "HV_POS"
+			(at 207.91 52.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 207.01 162.56 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eeac411f-e093-4a84-b489-c272f5262eb3")
+		(property "Netclass" "HV_NEG"
+			(at 207.91 166 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
 		(at 195.58 55.88 90)
@@ -4891,7 +4895,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 195.58 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5152,7 +5156,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 195.58 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5286,7 +5290,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 379.73 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5298,7 +5302,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 379.73 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 379.73 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 379.73 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6138,7 +6166,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAS16 A6"
+		(property "MPN" "BAS16"
 			(at 226.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6150,7 +6178,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JSCJ"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 226.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6162,7 +6190,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C8489"
+		(property "LCSC" "C7502724"
 			(at 226.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6174,7 +6202,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Preferred"
 			(at 226.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8348,7 +8376,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAS16 A6"
+		(property "MPN" "BAS16"
 			(at 226.06 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8360,7 +8388,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JSCJ"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 226.06 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8372,7 +8400,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C8489"
+		(property "LCSC" "C7502724"
 			(at 226.06 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8384,7 +8412,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Preferred"
 			(at 226.06 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8542,7 +8570,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "OPA192"
+		(property "Value" "OPA197"
 			(at 129.54 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8566,7 +8594,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa192.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa197.pdf"
 			(at 127 127 0)
 			(hide yes)
 			(show_name no)
@@ -8578,7 +8606,7 @@
 				)
 			)
 		)
-		(property "Description" "OPA192IDBVR"
+		(property "Description" "OPA197IDBVR"
 			(at 127 127 0)
 			(hide yes)
 			(show_name no)
@@ -8590,7 +8618,7 @@
 				)
 			)
 		)
-		(property "MPN" "OPA192IDBVR"
+		(property "MPN" "OPA197IDBVR"
 			(at 127 127 0)
 			(hide yes)
 			(show_name no)
@@ -8614,7 +8642,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C139648"
+		(property "LCSC" "C221351"
 			(at 127 127 0)
 			(hide yes)
 			(show_name no)
@@ -10979,7 +11007,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 379.73 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -10991,7 +11019,31 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C14663"
+			(at 379.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC" "Basic"
+			(at 379.73 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 379.73 151.13 0)
 			(hide yes)
 			(show_name no)

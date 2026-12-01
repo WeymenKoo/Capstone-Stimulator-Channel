@@ -3695,7 +3695,7 @@
 				)
 			)
 		)
-		(property "JLC" "Basic"
+		(property "JLC" "Extended"
 			(at 219.71 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -4830,7 +4830,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "66.5k 1% 0603"
+		(property "Value" "68k 1% 0603"
 			(at 221.996 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4878,7 +4878,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0766K5L"
+		(property "MPN" "0603WAF6802T5E"
 			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4890,7 +4890,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4902,7 +4902,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137691"
+		(property "LCSC" "C23231"
 			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4914,7 +4914,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4988,7 +4988,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "66.5k 1% 0603"
+		(property "Value" "68k 1% 0603"
 			(at 221.996 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5036,7 +5036,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0766K5L"
+		(property "MPN" "0603WAF6802T5E"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5048,7 +5048,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5060,7 +5060,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137691"
+		(property "LCSC" "C23231"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5072,7 +5072,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 219.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5684,7 +5684,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNNC"
+		(property "MPN" "0603B103K500NT"
 			(at 162.56 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5696,7 +5696,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "FH"
 			(at 162.56 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5708,7 +5708,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1589"
+		(property "LCSC" "C57112"
 			(at 162.56 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5720,7 +5720,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 162.56 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5842,7 +5842,7 @@
 				)
 			)
 		)
-		(property "Note" "D-01: 1.188 V x (1 + 66.5k/10k) = 9.09 V; PowerPAD to ISO_GND; pin 7 DNC"
+		(property "Note" "D-01: 1.188 V x (1 + 68k/10k) = 9.27 V (cost-down 2026-11-29: 66.5k Extended -> 68k Basic); PowerPAD to ISO_GND; pin 7 DNC"
 			(at 189.23 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6009,7 +6009,7 @@
 				)
 			)
 		)
-		(property "Note" "1.188 V x (1 + 17.8k/10.0k) = 3.30 V [H]; feeds U6/U7 side 2, U15 DVDD, U8 DVCC, U16 (~25 mA) [DS, ASSUME]; from VBAT: (12.6 - 3.3) x 25 mA = 0.23 W at full charge, PowerPAD to ISO_GND"
+		(property "Note" "1.188 V x (1 + 18k/10.0k) = 3.33 V (cost-down 2026-11-29: 17.8k -> 18k Basic) [H]; feeds U6/U7 side 2, U15 DVDD, U8 DVCC, U16 (~25 mA) [DS, ASSUME]; from VBAT: (12.6 - 3.3) x 25 mA = 0.23 W at full charge, PowerPAD to ISO_GND"
 			(at 189.23 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -6176,7 +6176,7 @@
 				)
 			)
 		)
-		(property "Note" "D-01: -1.179 V x (1 + 66.5k/10k) = -9.02 V"
+		(property "Note" "D-01: -1.179 V x (1 + 68k/10k) = -9.20 V (cost-down 2026-11-29: 66.5k Extended -> 68k Basic)"
 			(at 189.23 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6343,7 +6343,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNNC"
+		(property "MPN" "0603B103K500NT"
 			(at 162.56 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6355,7 +6355,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "FH"
 			(at 162.56 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6367,7 +6367,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1589"
+		(property "LCSC" "C57112"
 			(at 162.56 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6379,7 +6379,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 162.56 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6623,7 +6623,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "17.8k 1% 0603"
+		(property "Value" "18k 1% 0603"
 			(at 221.996 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6671,7 +6671,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1782T5E"
+		(property "MPN" "0603WAF1802T5E"
 			(at 219.71 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -6695,7 +6695,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22821"
+		(property "LCSC" "C25810"
 			(at 219.71 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -6922,7 +6922,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNNC"
+		(property "MPN" "0603B103K500NT"
 			(at 162.56 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -6934,7 +6934,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "FH"
 			(at 162.56 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -6946,7 +6946,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1589"
+		(property "LCSC" "C57112"
 			(at 162.56 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -6958,7 +6958,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 162.56 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -7343,7 +7343,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNNC"
+		(property "MPN" "0603B103K500NT"
 			(at 162.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7355,7 +7355,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "FH"
 			(at 162.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7367,7 +7367,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1589"
+		(property "LCSC" "C57112"
 			(at 162.56 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7379,7 +7379,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 162.56 74.93 0)
 			(hide yes)
 			(show_name no)
