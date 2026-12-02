@@ -1,0 +1,42 @@
+** Drc report for STIM_Rev1.kicad_pcb **
+** Created on 2026-12-02T04:07:09 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 6 DRC violations **
+[clearance]: Clearance violation (rule 'HV to LV' clearance 1.0000 mm; actual 0.8275 mm)
+    Rule: HV to LV; error
+    @(194.5525 mm, 74.2500 mm): Track [/CH1/Limiter & PhotoMOS/PARK_OUT] on F.Cu, length 12.2475 mm
+    @(208.0275 mm, 68.9375 mm): Track [/CH1/Limiter & PhotoMOS/PMOS_LED_K] on F.Cu, length 6.0350 mm
+[clearance]: Clearance violation (rule 'HV to LV' clearance 1.0000 mm; actual 0.9789 mm)
+    Rule: HV to LV; error
+    @(194.5525 mm, 74.2500 mm): Track [/CH1/Limiter & PhotoMOS/PARK_OUT] on F.Cu, length 12.2475 mm
+    @(208.0275 mm, 74.9725 mm): Track [/CH1/Limiter & PhotoMOS/PMOS_LED_K] on F.Cu, length 2.0718 mm
+[clearance]: Clearance violation (rule 'HV to LV margin under 20 percent' clearance 1.2000 mm; actual 0.9506 mm)
+    Rule: HV to LV margin under 20 percent; warning
+    @(208.0275 mm, 74.9725 mm): Track [/CH1/Limiter & PhotoMOS/PMOS_LED_K] on F.Cu, length 2.0718 mm
+    @(206.8000 mm, 74.2500 mm): Track [/CH1/Limiter & PhotoMOS/PARK_OUT] on F.Cu, length 0.0283 mm
+[clearance]: Clearance violation (rule 'HV to LV margin under 20 percent' clearance 1.2000 mm; actual 0.9789 mm)
+    Rule: HV to LV margin under 20 percent; warning
+    @(194.5525 mm, 74.2500 mm): Track [/CH1/Limiter & PhotoMOS/PARK_OUT] on F.Cu, length 12.2475 mm
+    @(208.0275 mm, 74.9725 mm): Track [/CH1/Limiter & PhotoMOS/PMOS_LED_K] on F.Cu, length 2.0718 mm
+[clearance]: Clearance violation (rule 'HV to LV margin under 20 percent' clearance 1.2000 mm; actual 0.8075 mm)
+    Rule: HV to LV margin under 20 percent; warning
+    @(208.0275 mm, 68.9375 mm): Track [/CH1/Limiter & PhotoMOS/PMOS_LED_K] on F.Cu, length 6.0350 mm
+    @(206.8000 mm, 74.2500 mm): Track [/CH1/Limiter & PhotoMOS/PARK_OUT] on F.Cu, length 0.0283 mm
+[clearance]: Clearance violation (rule 'HV to LV margin under 20 percent' clearance 1.2000 mm; actual 0.8275 mm)
+    Rule: HV to LV margin under 20 percent; warning
+    @(194.5525 mm, 74.2500 mm): Track [/CH1/Limiter & PhotoMOS/PARK_OUT] on F.Cu, length 12.2475 mm
+    @(208.0275 mm, 68.9375 mm): Track [/CH1/Limiter & PhotoMOS/PMOS_LED_K] on F.Cu, length 6.0350 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

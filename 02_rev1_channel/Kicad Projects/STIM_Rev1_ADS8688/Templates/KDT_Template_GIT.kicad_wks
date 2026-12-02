@@ -145,6 +145,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 12.0)
 	)
 	(line
 		(name "")
@@ -188,6 +189,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 22.5)
 	)
 	(line
 		(name "")
@@ -230,6 +232,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 13.0)
 	)
 	(tbtext "Reviewer:"
 		(name "")
@@ -248,6 +251,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 24.0)
 	)
 	(line
 		(name "")
@@ -286,6 +290,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 24.0)
 	)
 	(line
 		(name "")
@@ -311,6 +316,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 39.0)
 	)
 	(line
 		(name "")
@@ -358,6 +364,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 21.0)
 	)
 	(line
 		(name "")
@@ -387,6 +394,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 66.0)
 	)
 	(tbtext "${PROJECT_NAME}"
 		(name "")
@@ -397,6 +405,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 38.0)
 	)
 	(tbtext "${BOARD_NAME}"
 		(name "")
@@ -407,6 +416,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 65.5)
 	)
 	(line
 		(name "")
@@ -455,6 +465,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 31.5)
 	)
 	(tbtext "Sheet Path:"
 		(name "")
@@ -474,6 +485,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 31.5)
 	)
 	(line
 		(name "")
@@ -503,6 +515,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 31.5)
 	)
 	(tbtext "${COMMENT2}"
 		(name "")
@@ -513,6 +526,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 31.5)
 	)
 	(tbtext "${COMMENT3}"
 		(name "")
@@ -523,6 +537,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 31.5)
 	)
 	(tbtext "${COMMENT4}"
 		(name "")
@@ -533,6 +548,7 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 31.5)
 	)
 	(line
 		(name "")
@@ -571,5 +587,20 @@
 			(color 0 0 127 1)
 		)
 		(comment "Sheet id")
+		(maxlen 14.5)
+	)
+	(tbtext "${TITLE}"
+		(name "sheet_heading")
+		(pos 200 12.86 ltcorner)
+		(font
+			(face "JetBrains Mono")
+			(size 7 7)
+			(linewidth 1.4)
+			bold italic
+			(color 162 22 34 1)
+		)
+		(justify center)
+		(maxlen 390)
+		(comment "Sheet heading: the sheet's Title field (File > Page Settings > Title). Centred on A3.")
 	)
 )
