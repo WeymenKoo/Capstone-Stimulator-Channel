@@ -20,7 +20,7 @@
 #   inner layers, any HV pair                    220        0.3 mm   (B1 0.2 x1.2)
 #   FPGA barrier                                             rule area ISOLATION_BARRIER, no clearance rule
 #   inside the D106/D107/D108 (x4) courtyards                               0.6 mm   their own pin pitch
-#   inside the INA149 (U110-U410) and OPA192 (U109/U111 x4) courtyards       0.2 mm   HV bands waived in-package
+#   inside the INA149 (U110-U410) and OPA197 (U109/U111 x4) courtyards       0.2 mm   HV bands waived in-package
 #   inside the VSSOP-8 LDO (U2-U5) courtyards                0.15 mm  package pitch (pads, teardrops, escapes)
 # Designator-dependent: the U109-U411 / D106-D408 / U2-U5 / U1 entries. Check them after any re-annotation.
 
@@ -50,6 +50,14 @@
     (constraint clearance (min 1.5mm))
     (condition "A.Net != B.Net && (A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && ((A.NetName == '/CH1/*' && B.NetName != '/CH1/*') || (A.NetName == '/CH2/*' && B.NetName != '/CH2/*') || (A.NetName == '/CH3/*' && B.NetName != '/CH3/*') || (A.NetName == '/CH4/*' && B.NetName != '/CH4/*'))"))
 
+# 2026-12-02 review: Net-(Un14-OUT1) (park switch Un14 to Rn27) is an unnamed net, so it has no /CHn/ path and the
+# channel-to-channel rule above treats it as another channel. Against its own channel it is the 150 V band.
+# Cleaner fix: put a PARK_OUT net label on that wire in output-limiter-photomos.kicad_sch, then delete this rule.
+(rule "Park net, same channel"
+    (layer outer)
+    (constraint clearance (min 0.75mm))
+    (condition "(A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG') || B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && ((A.NetName == 'Net-(U114-OUT1)' && B.NetName == '/CH1/*') || (B.NetName == 'Net-(U114-OUT1)' && A.NetName == '/CH1/*') || (A.NetName == 'Net-(U214-OUT1)' && B.NetName == '/CH2/*') || (B.NetName == 'Net-(U214-OUT1)' && A.NetName == '/CH2/*') || (A.NetName == 'Net-(U314-OUT1)' && B.NetName == '/CH3/*') || (B.NetName == 'Net-(U314-OUT1)' && A.NetName == '/CH3/*') || (A.NetName == 'Net-(U414-OUT1)' && B.NetName == '/CH4/*') || (B.NetName == 'Net-(U414-OUT1)' && A.NetName == '/CH4/*'))"))
+
 (rule "HV inner layers"
     (layer inner)
     (constraint clearance (min 0.3mm))
@@ -71,7 +79,7 @@
     (constraint clearance (min 0.6mm))
     (condition "A.Net != B.Net && ((A.intersectsCourtyard('D106') && B.intersectsCourtyard('D106')) || (A.intersectsCourtyard('D107') && B.intersectsCourtyard('D107')) || (A.intersectsCourtyard('D108') && B.intersectsCourtyard('D108')) || (A.intersectsCourtyard('D206') && B.intersectsCourtyard('D206')) || (A.intersectsCourtyard('D207') && B.intersectsCourtyard('D207')) || (A.intersectsCourtyard('D208') && B.intersectsCourtyard('D208')) || (A.intersectsCourtyard('D306') && B.intersectsCourtyard('D306')) || (A.intersectsCourtyard('D307') && B.intersectsCourtyard('D307')) || (A.intersectsCourtyard('D308') && B.intersectsCourtyard('D308')) || (A.intersectsCourtyard('D406') && B.intersectsCourtyard('D406')) || (A.intersectsCourtyard('D407') && B.intersectsCourtyard('D407')) || (A.intersectsCourtyard('D408') && B.intersectsCourtyard('D408')))"))
 
-# INA149 (U110-U410, U115-U415) and OPA192 (U109-U409, U111-U411): the HV bands are waived inside the package courtyard, because the
+# INA149 (U110-U410, U115-U415) and OPA197 (U109-U409, U111-U411): the HV bands are waived inside the package courtyard, because the
 # pins are that close inside the package anyway. Only the 0.2 mm net-class clearance applies there (outer layers).
 (rule "IC package pin spacing"
     (layer outer)

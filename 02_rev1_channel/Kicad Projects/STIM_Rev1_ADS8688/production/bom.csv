@@ -18,6 +18,7 @@ D3,0805,1,PWR red 0805,C84256
 "F1, F2",2410,2,500mA 125V 2410,C142836
 J1,Molex_Micro-Fit_3.0_43650-0300_1x03_P3.00mm_Horizontal,1,HV_IN Micro-Fit 3P,"THT, hand-solder"
 "J105, J205",CalTest_CT3151_Red,2,E 4 mm banana (red),"THT, hand-solder"
+J2,Molex_Micro-Fit_3.0_43650-0202_1x02_P3.00mm_Horizontal,1,VBAT_IN Micro-Fit 2P,"THT, hand-solder"
 J6,CalTest_CT3151,1,RET 4 mm banana (black),CT3151SP-0
 "Q101, Q201",TO-252-2,2,MJD340,C443830
 "Q102, Q202",TO-252-2,2,MJD350,C460225

@@ -9,10 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 2 "Edited in KiCad: do not regenerate")
-		(comment 3 "Netlist: expected_netlist_rev1min.csv")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -1885,19 +1883,6 @@
 		)
 	)
 	(rectangle
-		(start 254 69.85)
-		(end 339.09 179.07)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "43748f12-b882-4107-b097-01036ead7f8f")
-	)
-	(rectangle
 		(start 82.55 71.12)
 		(end 245.11 179.07)
 		(stroke
@@ -1925,22 +1910,6 @@
 		)
 		(uuid "3400ebfd-1164-5b46-81a0-3f736cf6ac11")
 	)
-	(text "Notes"
-		(exclude_from_sim no)
-		(at 255.27 68.58 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9141dd2-b8c2-4a04-849c-d211ff68ecbf")
-	)
 	(text "A  HV input: fuses, shunts, reverse diodes, bulk caps"
 		(exclude_from_sim no)
 		(at 83.82 69.85 0)
@@ -1956,174 +1925,6 @@
 			(justify left bottom)
 		)
 		(uuid "e7978693-004d-4b5c-9d83-753d1e6b70ee")
-	)
-	(text_box "DESIGN NOTE D3:\n• J1 Micro-Fit 3.0 43650-0303 (client part), keyed: 1 +HV, 2 COM, 3 -HV\n• 600 V [VERIFY DS]; check the -0303 pegs against the 43650-0300 footprint; hand-solder"
-		(exclude_from_sim no)
-		(at 261.62 106.68 0)
-		(size 69.85 13.97)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "75ad42d0-0438-4673-ac75-2b0256163e5f")
-	)
-	(text_box "DESIGN NOTE D1:\n• F1/F2 0451.500MRL 500 mA 125 V cover a rail-to-COM fault\n• A +HV to -HV short (220 V) exceeds the fuse rating: fine at the +/-30 V bench, open item at +/-100 V\n• R1/R2 bleed C1/C2 (tau 0.2 s)"
-		(exclude_from_sim no)
-		(at 261.62 77.47 0)
-		(size 69.85 16.51)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5069f-9125-4296-a270-d7a755970f73")
-	)
-	(text_box "DESIGN NOTE D2:\n• RSP1/RSN1 10 Ohm 1 W 2512: rail current, 10 mV per mA"
-		(exclude_from_sim no)
-		(at 261.62 95.25 0)
-		(size 69.85 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e57633-3e54-42b1-890f-2789f77d4de5")
-	)
-	(text_box "LAYOUT NOTE L1:\n• 1.5 mm from +/-HV to everything else and +HV to -HV; 0.6 mm within one rail\n• HV tracks >= 0.3 mm"
-		(exclude_from_sim no)
-		(at 261.62 134.62 0)
-		(size 69.85 13.97)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e58c83-89f3-4700-b75d-3f9215d8f815")
-	)
-	(text_box "LAYOUT NOTE L3:\n• C1/C2 at the rail entry; COM pad via straight to L2"
-		(exclude_from_sim no)
-		(at 261.62 161.29 0)
-		(size 69.85 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e59056-4624-418e-a789-d0acf2644e7a")
-	)
-	(text_box "LAYOUT NOTE L2:\n• Kelvin traces from the RSP/RSN pads to the test loops"
-		(exclude_from_sim no)
-		(at 261.62 149.86 0)
-		(size 69.85 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5e0c9-0c75-46fd-b03f-d319e3112584")
-	)
-	(text_box "MISC NOTE M1:\n• Bench: two 30 V supplies in series, midpoint to COM, JP2/JP3 closed"
-		(exclude_from_sim no)
-		(at 261.62 123.19 0)
-		(size 69.85 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 255 165 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5ebf3-746e-4502-9dea-c7771f05dbc2")
 	)
 	(junction
 		(at 190.5 110.49)

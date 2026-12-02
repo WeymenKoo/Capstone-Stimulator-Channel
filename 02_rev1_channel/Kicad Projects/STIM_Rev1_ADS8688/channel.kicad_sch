@@ -9,40 +9,14 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols)
-	(rectangle
-		(start 80.01 69.85)
-		(end 340.36 147.32)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "05157bb3-14a6-4463-90d8-4a6d5b9cd4fb")
-	)
-	(rectangle
-		(start 78.74 158.75)
-		(end 238.76 185.42)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "05c7f4c7-0b4f-4aeb-8e3b-79d11384c05b")
-	)
 	(polyline
 		(pts
-			(xy 190.5 101.6) (xy 188.506 100.8) (xy 188.506 102.4) (xy 190.5 101.6)
+			(xy 194.31 127) (xy 192.316 126.2) (xy 192.316 127.8) (xy 194.31 127)
 		)
 		(stroke
 			(width 0.1)
@@ -57,7 +31,7 @@
 	)
 	(polyline
 		(pts
-			(xy 325.12 83.82) (xy 323.126 83.0199) (xy 323.126 84.6201) (xy 325.12 83.82)
+			(xy 328.93 109.22) (xy 326.936 108.4199) (xy 326.936 110.0201) (xy 328.93 109.22)
 		)
 		(stroke
 			(width 0.1)
@@ -72,7 +46,7 @@
 	)
 	(polyline
 		(pts
-			(xy 325.12 109.22) (xy 323.126 108.42) (xy 323.126 110.02) (xy 325.12 109.22)
+			(xy 328.93 134.62) (xy 326.936 133.82) (xy 326.936 135.42) (xy 328.93 134.62)
 		)
 		(stroke
 			(width 0.1)
@@ -87,7 +61,7 @@
 	)
 	(polyline
 		(pts
-			(xy 127 101.6) (xy 125.006 100.8) (xy 125.006 102.4) (xy 127 101.6)
+			(xy 130.81 127) (xy 128.816 126.2) (xy 128.816 127.8) (xy 130.81 127)
 		)
 		(stroke
 			(width 0.1)
@@ -102,7 +76,7 @@
 	)
 	(polyline
 		(pts
-			(xy 256.54 116.84) (xy 254.546 116.04) (xy 254.546 117.64) (xy 256.54 116.84)
+			(xy 260.35 142.24) (xy 258.356 141.44) (xy 258.356 143.04) (xy 260.35 142.24)
 		)
 		(stroke
 			(width 0.1)
@@ -117,7 +91,7 @@
 	)
 	(polyline
 		(pts
-			(xy 256.54 101.6) (xy 254.546 100.8) (xy 254.546 102.4) (xy 256.54 101.6)
+			(xy 260.35 127) (xy 258.356 126.2) (xy 258.356 127.8) (xy 260.35 127)
 		)
 		(stroke
 			(width 0.1)
@@ -130,25 +104,9 @@
 		)
 		(uuid "bc2c8ed4-94fd-421e-b069-45f6e23c50d8")
 	)
-	(text "-> electrode jack J5 to the head (PhotoMOS closed while ISO_ENABLE is high)"
-		(exclude_from_sim no)
-		(at 256.54 128.27 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.32)
-				(bold yes)
-				(italic yes)
-				(color 200 30 30 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "034c6fde-2cca-4ba7-81f8-27db069245d9")
-	)
 	(text "DAC_BUF"
 		(exclude_from_sim no)
-		(at 167.64 100.838 0)
+		(at 171.45 126.238 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -161,38 +119,6 @@
 			(justify left bottom)
 		)
 		(uuid "5063396b-582e-4e8a-9f59-f81cc9e8ad9c")
-	)
-	(text "FORWARD: DAC_CMD -> clamp + buffer -> Howland pump -> limiter + PhotoMOS -> electrode"
-		(exclude_from_sim no)
-		(at 99.06 78.74 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.6 1.6)
-				(thickness 0.32)
-				(bold yes)
-				(italic yes)
-				(color 200 0 160 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "839ffebd-114d-4f8b-8d0c-be4c123fcf55")
-	)
-	(text "A  Signal chain (one stimulating electrode)"
-		(exclude_from_sim no)
-		(at 81.28 68.58 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "8455e551-ae69-4f2d-b648-f755eeddda15")
 	)
 	(text "Channel (one stimulating electrode)"
 		(exclude_from_sim no)
@@ -211,7 +137,7 @@
 	)
 	(text "I_SENSE (HV)"
 		(exclude_from_sim no)
-		(at 231.14 100.838 0)
+		(at 234.95 126.238 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -225,65 +151,9 @@
 		)
 		(uuid "d63d385c-9bf5-4f88-8823-b4f5fb0a0a72")
 	)
-	(text "Notes"
-		(exclude_from_sim no)
-		(at 80.01 157.48 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "de28a999-66f2-48a8-b6b0-42d65436df7c")
-	)
-	(text "FEEDBACK: I_MON (1 V/mA) and V_MON (V_electrode / 101) -> ADC"
-		(exclude_from_sim no)
-		(at 99.06 139.7 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.6 1.6)
-				(thickness 0.32)
-				(bold yes)
-				(italic yes)
-				(color 0 100 200 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f2095e07-7be7-47ce-a673-54692cdf0e9b")
-	)
-	(text_box "DESIGN NOTE D1:\n• The return electrode is shared and never switched (Return sheet).\n• One channel, placed 4 times (CH1-CH4). ISO_ENABLE is one line shared by all four channels.\n• Wire colours:  magenta DAC command,  red stimulation current (HV),  purple isolated digital,  blue measurement feedback"
-		(exclude_from_sim no)
-		(at 86.36 166.37 0)
-		(size 144.78 11.43)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "5da338ae-60cb-4149-8aac-b13c2dd65639")
-	)
 	(wire
 		(pts
-			(xy 241.3 109.22) (xy 241.3 83.82)
+			(xy 245.11 134.62) (xy 245.11 109.22)
 		)
 		(stroke
 			(width 0.3)
@@ -294,7 +164,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 109.22) (xy 241.3 109.22)
+			(xy 232.41 134.62) (xy 245.11 134.62)
 		)
 		(stroke
 			(width 0.3)
@@ -305,7 +175,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 83.82) (xy 325.12 83.82)
+			(xy 245.11 109.22) (xy 328.93 109.22)
 		)
 		(stroke
 			(width 0.3)
@@ -316,7 +186,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 101.6) (xy 127 101.6)
+			(xy 102.87 127) (xy 130.81 127)
 		)
 		(stroke
 			(width 0.3)
@@ -327,7 +197,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 101.6) (xy 190.5 101.6)
+			(xy 168.91 127) (xy 194.31 127)
 		)
 		(stroke
 			(width 0.3)
@@ -338,7 +208,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 101.6) (xy 256.54 101.6)
+			(xy 232.41 127) (xy 260.35 127)
 		)
 		(stroke
 			(width 0.3)
@@ -349,7 +219,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 109.22) (xy 325.12 109.22)
+			(xy 300.99 134.62) (xy 328.93 134.62)
 		)
 		(stroke
 			(width 0.3)
@@ -360,7 +230,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 116.84) (xy 256.54 116.84)
+			(xy 247.65 142.24) (xy 260.35 142.24)
 		)
 		(stroke
 			(width 0.3)
@@ -371,7 +241,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 129.54) (xy 243.84 129.54)
+			(xy 102.87 154.94) (xy 247.65 154.94)
 		)
 		(stroke
 			(width 0.3)
@@ -382,7 +252,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 129.54) (xy 243.84 116.84)
+			(xy 247.65 154.94) (xy 247.65 142.24)
 		)
 		(stroke
 			(width 0.3)
@@ -393,7 +263,7 @@
 	)
 	(hierarchical_label "DAC_CMD"
 		(shape input)
-		(at 99.06 101.6 180)
+		(at 102.87 127 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -405,7 +275,7 @@
 	)
 	(hierarchical_label "ISO_ENABLE"
 		(shape input)
-		(at 99.06 129.54 180)
+		(at 102.87 154.94 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -417,7 +287,7 @@
 	)
 	(hierarchical_label "I_MON"
 		(shape output)
-		(at 325.12 83.82 0)
+		(at 328.93 109.22 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -429,7 +299,7 @@
 	)
 	(hierarchical_label "V_MON"
 		(shape output)
-		(at 325.12 109.22 0)
+		(at 328.93 134.62 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -440,7 +310,7 @@
 		(uuid "e22aa838-e399-501f-9763-fa767f5a86cc")
 	)
 	(sheet
-		(at 190.5 91.44)
+		(at 194.31 116.84)
 		(size 38.1 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -457,7 +327,7 @@
 		)
 		(uuid "15416e61-56a0-5b0d-b090-bfa41cf71886")
 		(property "Sheetname" "Howland Current Pump"
-			(at 190.5 90.36 0)
+			(at 194.31 115.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -472,7 +342,7 @@
 			)
 		)
 		(property "Sheetfile" "analog-current-pump.kicad_sch"
-			(at 190.5 114.9 0)
+			(at 194.31 140.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -484,7 +354,7 @@
 			)
 		)
 		(pin "DAC_BUF" input
-			(at 190.5 101.6 180)
+			(at 194.31 127 180)
 			(uuid "e20430cb-d7a7-422c-9802-18df274191b0")
 			(effects
 				(font
@@ -498,7 +368,7 @@
 			)
 		)
 		(pin "I_SENSE" output
-			(at 228.6 101.6 0)
+			(at 232.41 127 0)
 			(uuid "02ac65f5-040a-4110-88d1-6b8414f98b8f")
 			(effects
 				(font
@@ -512,7 +382,7 @@
 			)
 		)
 		(pin "I_MON" output
-			(at 228.6 109.22 0)
+			(at 232.41 134.62 0)
 			(uuid "c365a775-192e-5930-8ea1-9ba98cb27c74")
 			(effects
 				(font
@@ -543,7 +413,7 @@
 		)
 	)
 	(sheet
-		(at 127 91.44)
+		(at 130.81 116.84)
 		(size 38.1 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -560,7 +430,7 @@
 		)
 		(uuid "c696ab63-6e27-5310-bf58-acd9f38b7949")
 		(property "Sheetname" "Input Clamp & Buffer"
-			(at 127 90.36 0)
+			(at 130.81 115.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -575,7 +445,7 @@
 			)
 		)
 		(property "Sheetfile" "analog-clamp-buffer.kicad_sch"
-			(at 127 114.9 0)
+			(at 130.81 140.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -587,7 +457,7 @@
 			)
 		)
 		(pin "DAC_CMD" input
-			(at 127 101.6 180)
+			(at 130.81 127 180)
 			(uuid "a36aae07-49be-4678-95ea-85dc113d86f6")
 			(effects
 				(font
@@ -601,7 +471,7 @@
 			)
 		)
 		(pin "DAC_BUF" output
-			(at 165.1 101.6 0)
+			(at 168.91 127 0)
 			(uuid "6227557e-1025-4448-8473-9ff9fe5a633d")
 			(effects
 				(font
@@ -632,7 +502,7 @@
 		)
 	)
 	(sheet
-		(at 256.54 91.44)
+		(at 260.35 116.84)
 		(size 40.64 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -649,7 +519,7 @@
 		)
 		(uuid "f069f885-88b4-57b7-9482-f6ec165967cf")
 		(property "Sheetname" "Limiter & PhotoMOS"
-			(at 256.54 90.36 0)
+			(at 260.35 115.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -664,7 +534,7 @@
 			)
 		)
 		(property "Sheetfile" "output-limiter-photomos.kicad_sch"
-			(at 256.54 122.52 0)
+			(at 260.35 147.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -676,7 +546,7 @@
 			)
 		)
 		(pin "I_SENSE" input
-			(at 256.54 101.6 180)
+			(at 260.35 127 180)
 			(uuid "17b7393b-d9b7-42dc-9fc8-d432daeed2b1")
 			(effects
 				(font
@@ -690,7 +560,7 @@
 			)
 		)
 		(pin "ISO_ENABLE" input
-			(at 256.54 116.84 180)
+			(at 260.35 142.24 180)
 			(uuid "391ed2de-f12d-4708-8326-f0d3be7d8f33")
 			(effects
 				(font
@@ -704,7 +574,7 @@
 			)
 		)
 		(pin "V_MON" output
-			(at 297.18 109.22 0)
+			(at 300.99 134.62 0)
 			(uuid "60d7706a-6ca8-435e-8d4e-9b9698a72f27")
 			(effects
 				(font

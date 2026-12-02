@@ -9,10 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 2 "Edited in KiCad: do not regenerate")
-		(comment 3 "Netlist: expected_netlist_rev1min.csv")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -1653,19 +1651,6 @@
 		(uuid "3c03bae3-4dbe-44de-bf4b-4814d7efc3df")
 	)
 	(rectangle
-		(start 34.29 163.83)
-		(end 207.01 207.01)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "730097a0-a34b-4234-be1b-3e6acc8f1f01")
-	)
-	(rectangle
 		(start 212.09 163.83)
 		(end 384.81 191.77)
 		(stroke
@@ -1709,22 +1694,6 @@
 		)
 		(uuid "6b034c0d-600a-4058-9f67-62713541882b")
 	)
-	(text "D  Notes"
-		(exclude_from_sim no)
-		(at 35.56 162.56 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "8f12d189-a6b1-4ada-b4bc-0bc63ce982b2")
-	)
 	(text "C  U16 spare inputs AIN2-AIN5: 0R to ground not fitted, test pad"
 		(exclude_from_sim no)
 		(at 213.36 162.56 0)
@@ -1756,29 +1725,6 @@
 			(justify left bottom)
 		)
 		(uuid "f53a7dde-960d-4a55-b97b-73f29ce56b1e")
-	)
-	(text_box "DESIGN NOTE P2 (2 x ADS8688, TI SBAS582C; replaces 2 x AD7606B):\n• This build fits U15 only. U16 (block B), its caps and its isolator U20 are not fitted\n• U15 AIN0-7 = I_MON4, V_ELEC4, V_ELEC1, I_MON1, V_ELEC2, I_MON2, V_ELEC3, I_MON3: order set\n  by the PCB via array (no ratsnest crossings). CH3/CH4 inputs ready for when those are fitted\n• U16 AIN0 = I_RET_SENSE, AIN1 = V_ISO5, AIN6 = V_RAILN, AIN7 = V_RAILP; AIN2-5 spare (block C)\n  With U16 not fitted the return current and rail readback are not measured on this build\n• AVDD = +5V, DVDD = +3V3. Internal 4.096 V reference (REFSEL low). DAISY to ground\n• No CONVST/BUSY: each CS frame converts one channel (AUTO_RST scan in firmware)\n• RST/PD is active LOW (AD7606B RESET was active high); U19 OUTC (fail-safe low) drives both\n• SDO is Hi-Z while CS is high: one MISO for U8, U15, U16. SDI latched, SDO launched on SCLK fall\n• Ranges per channel in software: default +/-10.24 V; +/-5.12 V and +/-2.56 V\n• Input 1 Mohm (AD7606B: 5 Mohm); sources are op-amp outputs and the 100 ohm shunt [H]\n• AIN abs max +/-20 V powered, +/-11 V unpowered [DS]"
-		(exclude_from_sim no)
-		(at 40.64 170.18 0)
-		(size 160.02 30.48)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 194 194 194 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "c3568c75-91f0-4bf4-b03d-02f918148c6c")
 	)
 	(junction
 		(at 116.84 60.96)
@@ -4710,7 +4656,7 @@
 				)
 			)
 		)
-		(property "LCSC" "TBD"
+		(property "LCSC" "C527390"
 			(at 114.3 104.14 0)
 			(hide yes)
 			(show_name no)

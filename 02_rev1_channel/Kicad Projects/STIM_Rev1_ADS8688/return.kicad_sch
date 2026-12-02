@@ -9,8 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -549,32 +549,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 214.63 87.63)
-		(end 346.71 135.89)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "08484e16-6007-40b0-b7df-9cb9d15d3629")
-	)
-	(rectangle
-		(start 74.93 88.9)
-		(end 205.74 135.89)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4ea1797c-e988-4e32-b7d0-6d72abf3342c")
-	)
 	(text "Return Electrode & Shunt"
 		(exclude_from_sim no)
 		(at 210 22.86 0)
@@ -590,25 +564,9 @@
 		)
 		(uuid "52f03a1b-452e-5498-a666-96223ece5d75")
 	)
-	(text "Notes"
-		(exclude_from_sim no)
-		(at 215.9 86.36 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "89567c16-7861-42ec-8010-183aab4a751a")
-	)
 	(text "A  Return electrode, shunt and COM star point"
 		(exclude_from_sim no)
-		(at 76.2 87.63 0)
+		(at 137.16 120.65 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -622,74 +580,27 @@
 		)
 		(uuid "c5ffa7d1-3cfa-457a-be20-558db4e57255")
 	)
-	(text_box "DESIGN NOTE R1:\n• J6 -> RSHR1 100 Ohm 0.1 % -> COM; never switched (no PhotoMOS, fuse or jumper)\n• Carries the mismatch of the four commands: uA when they sum to zero\n• TP28 to TP31: 1 mV = 10 uA"
-		(exclude_from_sim no)
-		(at 222.25 95.25 0)
-		(size 116.84 13.97)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 194 194 194 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "a484749a-491b-57da-a0e6-745abbc71d71")
-	)
-	(text_box "LAYOUT NOTE R2:\n• RSHR1's COM pad is the COM star point (to J1 pin 2); TP31 on that pad"
-		(exclude_from_sim no)
-		(at 222.25 111.76 0)
-		(size 116.84 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "c46d97e0-803c-57e0-8e34-d9bad8684658")
-	)
 	(junction
-		(at 161.29 102.87)
+		(at 222.25 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6afc8d5a-3256-5fb0-86c4-94ef91812ac5")
 	)
 	(junction
-		(at 139.7 102.87)
+		(at 200.66 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba047a54-3785-5d17-8606-0ed9a567e58b")
 	)
 	(junction
-		(at 161.29 118.11)
+		(at 222.25 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec97dd9c-c6d4-52b8-b531-3a7751ff6aab")
 	)
 	(wire
 		(pts
-			(xy 119.38 102.87) (xy 139.7 102.87)
+			(xy 180.34 135.89) (xy 200.66 135.89)
 		)
 		(stroke
 			(width 0)
@@ -699,7 +610,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 118.11) (xy 173.99 118.11)
+			(xy 222.25 151.13) (xy 234.95 151.13)
 		)
 		(stroke
 			(width 0)
@@ -709,7 +620,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 102.87) (xy 186.69 102.87)
+			(xy 222.25 135.89) (xy 247.65 135.89)
 		)
 		(stroke
 			(width 0)
@@ -719,7 +630,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 102.87) (xy 161.29 102.87)
+			(xy 200.66 135.89) (xy 222.25 135.89)
 		)
 		(stroke
 			(width 0)
@@ -729,7 +640,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 102.87) (xy 161.29 105.41)
+			(xy 222.25 135.89) (xy 222.25 138.43)
 		)
 		(stroke
 			(width 0)
@@ -739,7 +650,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 118.11) (xy 161.29 123.19)
+			(xy 222.25 151.13) (xy 222.25 156.21)
 		)
 		(stroke
 			(width 0)
@@ -749,7 +660,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 113.03) (xy 161.29 118.11)
+			(xy 222.25 146.05) (xy 222.25 151.13)
 		)
 		(stroke
 			(width 0)
@@ -759,7 +670,7 @@
 	)
 	(hierarchical_label "I_RET_SENSE"
 		(shape output)
-		(at 186.69 102.87 0)
+		(at 247.65 135.89 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -771,7 +682,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 161.29 109.22 0)
+		(at 222.25 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -781,7 +692,7 @@
 		(dnp no)
 		(uuid "2527bc4c-962e-5024-89a8-48582d3c1421")
 		(property "Reference" "RSHR1"
-			(at 163.576 107.95 0)
+			(at 224.536 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -793,7 +704,7 @@
 			)
 		)
 		(property "Value" "100 0.1% 25ppm 0805"
-			(at 163.576 110.49 0)
+			(at 224.536 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -805,7 +716,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0805_2012Metric"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -817,7 +728,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -829,7 +740,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -841,7 +752,7 @@
 			)
 		)
 		(property "MPN" "RT0805BRD07100RL"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -853,7 +764,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -865,7 +776,7 @@
 			)
 		)
 		(property "LCSC" "C110773"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -877,7 +788,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -889,7 +800,7 @@
 			)
 		)
 		(property "Note" "return shunt: 1 mV = 10 uA; 10 mA -> 1 V, 10 mW; 15 mA fault -> 22 mW"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -901,7 +812,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -913,7 +824,7 @@
 			)
 		)
 		(property "Sim.Params" "r=100"
-			(at 161.29 109.22 0)
+			(at 222.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -941,7 +852,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 161.29 123.19 0)
+		(at 222.25 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -951,7 +862,7 @@
 		(dnp no)
 		(uuid "5965b7a0-9f95-5b89-a3a9-e979f3c5b2fc")
 		(property "Reference" "#PWR0301"
-			(at 161.29 123.19 0)
+			(at 222.25 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -963,7 +874,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 161.29 128.016 0)
+			(at 222.25 161.036 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -974,7 +885,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 123.19 0)
+			(at 222.25 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -986,7 +897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 123.19 0)
+			(at 222.25 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -998,7 +909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 161.29 123.19 0)
+			(at 222.25 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1023,7 +934,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 139.7 102.87 0)
+		(at 200.66 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1033,7 +944,7 @@
 		(dnp yes)
 		(uuid "d14a8d86-fa59-5ba5-983a-bc90a5d41058")
 		(property "Reference" "TP28"
-			(at 140.97 97.155 0)
+			(at 201.93 130.175 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1045,7 +956,7 @@
 			)
 		)
 		(property "Value" "I_RET_SENSE"
-			(at 140.97 99.695 0)
+			(at 201.93 132.715 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1057,7 +968,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 139.7 102.87 0)
+			(at 200.66 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1069,7 +980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 102.87 0)
+			(at 200.66 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1081,7 +992,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm: return shunt, electrode side"
-			(at 139.7 102.87 0)
+			(at 200.66 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1106,7 +1017,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Conn_01x01_Socket")
-		(at 114.3 102.87 180)
+		(at 175.26 135.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1116,7 +1027,7 @@
 		(dnp no)
 		(uuid "d7980c33-d1a6-5360-9be3-166bd36b5a26")
 		(property "Reference" "J6"
-			(at 109.22 100.33 0)
+			(at 170.18 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1128,7 +1039,7 @@
 			)
 		)
 		(property "Value" "RET 4 mm banana (black)"
-			(at 100.33 107.315 0)
+			(at 161.29 140.335 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1140,7 +1051,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:CalTest_CT3151"
-			(at 114.3 102.87 0)
+			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1152,7 +1063,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.caltestelectronics.com/images/attachments/P315100rH_drawing.pdf"
-			(at 114.3 102.87 0)
+			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1164,7 +1075,7 @@
 			)
 		)
 		(property "Description" "return electrode: sheathed 4 mm safety jack, right angle, hand-solder"
-			(at 114.3 102.87 0)
+			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1176,7 +1087,7 @@
 			)
 		)
 		(property "MPN" "CT3151SP-0"
-			(at 114.3 102.87 0)
+			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1188,7 +1099,7 @@
 			)
 		)
 		(property "Manufacturer" "Cal Test Electronics"
-			(at 114.3 102.87 0)
+			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1200,7 +1111,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 114.3 102.87 0)
+			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1212,7 +1123,7 @@
 			)
 		)
 		(property "Note" "hand-solder; black = RET; electrodes E1-E4 another colour (phase 4)"
-			(at 114.3 102.87 0)
+			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1237,7 +1148,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 173.99 118.11 0)
+		(at 234.95 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1247,7 +1158,7 @@
 		(dnp yes)
 		(uuid "efbaf72e-c066-5c54-8481-2c9b2405f356")
 		(property "Reference" "TP31"
-			(at 175.26 112.395 0)
+			(at 236.22 145.415 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1259,7 +1170,7 @@
 			)
 		)
 		(property "Value" "COM (shunt)"
-			(at 175.26 114.935 0)
+			(at 236.22 147.955 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1271,7 +1182,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 173.99 118.11 0)
+			(at 234.95 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1283,7 +1194,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 118.11 0)
+			(at 234.95 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1295,7 +1206,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm: return shunt, COM side (Kelvin to the RSHR1 pad)"
-			(at 173.99 118.11 0)
+			(at 234.95 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

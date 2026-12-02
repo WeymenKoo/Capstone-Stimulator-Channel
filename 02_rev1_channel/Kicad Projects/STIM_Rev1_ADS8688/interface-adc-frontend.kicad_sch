@@ -9,10 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 2 "Edited in KiCad: do not regenerate")
-		(comment 3 "Netlist: expected_netlist_rev1min.csv")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -1360,29 +1358,6 @@
 			(justify left)
 		)
 		(uuid "61afe1ef-a80e-5b87-864f-b5599ae54b01")
-	)
-	(text_box "DESIGN NOTE P3 (front end, same for both ADC variants):\n• Electrode voltage: the existing channel divider (20 Mohm + 200k, 1:101) gives +/-1.09 V at +/-110 V; read it on the +/-2.5 V ADC range. The buffer keeps the ratio\n  independent of the ADC input resistance (5 Mohm AD7606B, 1 Mohm ADS8688), so both variants read the same\n• The plan asked for 1:15 (+/-150 V to +/-10 V): that needs R128 = 1.43 Mohm in each channel, a value change only, no layout change\n• Rail monitors use the same 1:101 ratio, unbuffered: the ADS8688 1 Mohm input loads the 200k leg by 17 %, a fixed gain to calibrate. 5 V monitor is 1:2\n• Not fitted on this build: block B and the CH3/CH4 buffers U23/U24 (C86-C89). Wiring kept to ADC A/B for a later build\n• Per-channel current sense (INA149 across R24) is drawn inside each channel, on the pump sheet, so the floating pump nets keep their names and HV rules"
-		(exclude_from_sim no)
-		(at 40.64 198.12 0)
-		(size 205.74 25.4)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 194 194 194 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "09e69bc3-b216-52f2-8ee8-751e749cc1b0")
 	)
 	(junction
 		(at 101.6 78.74)
