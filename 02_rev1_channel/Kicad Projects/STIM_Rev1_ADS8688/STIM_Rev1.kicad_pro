@@ -551,7 +551,7 @@
         "name": "AUX12",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 6,
-        "schematic_color": "rgb(255, 0, 171)",
+        "schematic_color": "rgb(200, 30, 30)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -569,7 +569,7 @@
         "name": "BUF9",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 7,
-        "schematic_color": "rgb(150, 60, 200)",
+        "schematic_color": "rgb(200, 30, 30)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -586,8 +586,8 @@
         "microvia_drill": 0.1,
         "name": "FPGA_ISO",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 9,
-        "schematic_color": "rgb(0, 132, 132)",
+        "priority": 10,
+        "schematic_color": "rgb(110, 40, 170)",
         "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -659,7 +659,7 @@
         "name": "HV_NEG",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
-        "schematic_color": "rgb(0, 60, 210)",
+        "schematic_color": "rgb(200, 30, 30)",
         "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.8,
@@ -695,7 +695,7 @@
         "name": "HV_POS",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgb(212, 0, 32)",
+        "schematic_color": "rgb(200, 30, 30)",
         "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.8,
@@ -712,7 +712,7 @@
         "microvia_drill": 0.1,
         "name": "ISO_GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 10,
+        "priority": 11,
         "schematic_color": "rgb(0, 0, 0)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -731,7 +731,7 @@
         "name": "LOGIC5",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 8,
-        "schematic_color": "rgb(162, 155, 0)",
+        "schematic_color": "rgb(200, 30, 30)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -748,8 +748,8 @@
         "microvia_drill": 0.1,
         "name": "PUMP_FLOAT",
         "pcb_color": "rgb(0, 200, 255)",
-        "priority": 12,
-        "schematic_color": "rgb(0, 160, 220)",
+        "priority": 13,
+        "schematic_color": "rgb(230, 120, 0)",
         "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -766,13 +766,37 @@
         "microvia_drill": 0.1,
         "name": "SPI_ISO",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 11,
-        "schematic_color": "rgb(0, 0, 132)",
+        "priority": 12,
+        "schematic_color": "rgb(110, 40, 170)",
         "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 16
+      },
+      {
+        "name": "SCH_FAULT",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 9,
+        "schematic_color": "rgb(0, 132, 132)",
+        "line_style": 0,
+        "tuning_profile": ""
+      },
+      {
+        "name": "SCH_CMD",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 14,
+        "schematic_color": "rgb(200, 0, 160)",
+        "line_style": 0,
+        "tuning_profile": ""
+      },
+      {
+        "name": "SCH_MEAS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 15,
+        "schematic_color": "rgb(0, 100, 200)",
+        "line_style": 0,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -1277,6 +1301,62 @@
       {
         "netclass": "HV_OUT",
         "pattern": "*/PARK_OUT"
+      },
+      {
+        "netclass": "SCH_CMD",
+        "pattern": "/DAC_CMD*"
+      },
+      {
+        "netclass": "SCH_CMD",
+        "pattern": "*/DAC_CLAMP"
+      },
+      {
+        "netclass": "SCH_CMD",
+        "pattern": "*/DAC_BUF"
+      },
+      {
+        "netclass": "SCH_MEAS",
+        "pattern": "/I_MON*"
+      },
+      {
+        "netclass": "SCH_MEAS",
+        "pattern": "/V_ELEC*_MON"
+      },
+      {
+        "netclass": "SCH_MEAS",
+        "pattern": "/V_ISO5_MON"
+      },
+      {
+        "netclass": "SCH_MEAS",
+        "pattern": "/V_RAIL*_MON"
+      },
+      {
+        "netclass": "SCH_MEAS",
+        "pattern": "/I_RET_SENSE"
+      },
+      {
+        "netclass": "SCH_MEAS",
+        "pattern": "*/V_MON"
+      },
+      {
+        "netclass": "SPI_ISO",
+        "pattern": "*/ISO_BUSY"
+      },
+      {
+        "netclass": "SPI_ISO",
+        "pattern": "*/ISO_CONVST"
+      },
+      {
+        "netclass": "SCH_FAULT",
+        "pattern": "*/FAULT_N"
+      },
+      {
+        "netclass": "SCH_FAULT",
+        "pattern": "/ISO_FAULT_N"
+      },
+      {
+        "netclass": "SCH_FAULT",
+        "pattern": "*/ISO_FAULT_N"
       }
     ]
   },
@@ -1506,24 +1586,16 @@
       "[20] Return & Shunt"
     ],
     [
-      "265cbfdc-3fa0-536e-95e5-b0b90077f84e",
-      "[21] Interface - ADC Front End"
-    ],
-    [
       "4b7c7ece-13b3-4546-8c13-c3483238e92d",
-      "[22] Interface - ADC (2 x ADS8688)"
-    ],
-    [
-      "a3a00a2e-c646-512b-a4ef-7587689cfda9",
-      "[23] Power - HV Input & Fusing"
-    ],
-    [
-      "72ffb2f1-ae13-5145-9887-f498a8b07bfc",
-      "[24] Power - Aux Input & +/-12 V Module"
+      "[21] Interface - ADC (2 x ADS8688)"
     ],
     [
       "5d3b7a1e-2f44-4c0e-9a61-13c0f0e3a0d1",
-      "[25] Power - LDO Rails"
+      "[22] Power - LV Distribution"
+    ],
+    [
+      "a3a00a2e-c646-512b-a4ef-7587689cfda9",
+      "[23] Power - HV Distribution"
     ]
   ],
   "text_variables": {
