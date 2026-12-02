@@ -2927,12 +2927,6 @@
 		(uuid "70928bd0-5808-58be-885f-0492dd4d8258")
 	)
 	(junction
-		(at 304.8 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "81e35ef1-a8c5-4e79-85c5-084d71e0aebd")
-	)
-	(junction
 		(at 200.66 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3690,16 +3684,6 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 139.7) (xy 295.91 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "917e866a-bc2d-4408-967e-5aed5c5bc506")
-	)
-	(wire
-		(pts
 			(xy 346.71 170.18) (xy 355.6 170.18)
 		)
 		(stroke
@@ -3830,13 +3814,13 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 139.7) (xy 304.8 135.89)
+			(xy 295.91 139.7) (xy 300.99 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aeb11b28-3874-4ec1-94d6-59c5a451e7c9")
+		(uuid "c6da2c55-7d8e-4998-b986-4566fedbddb4")
 	)
 	(wire
 		(pts
@@ -3947,16 +3931,6 @@
 			(type default)
 		)
 		(uuid "c30cc201-e801-47fe-a8b7-93933a304ab1")
-	)
-	(wire
-		(pts
-			(xy 304.8 132.08) (xy 304.8 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caaeb2ba-fec4-4aef-afc4-baff3762e032")
 	)
 	(wire
 		(pts
@@ -4220,7 +4194,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 172.72) (xy 326.39 172.72)
+			(xy 316.23 172.72) (xy 326.39 172.72)
 		)
 		(stroke
 			(width 0)
@@ -4347,6 +4321,16 @@
 			(justify right bottom)
 		)
 		(uuid "48010f1e-55c4-568b-a4e0-0fd528827692")
+	)
+	(label "PUMP_REF"
+		(at 316.23 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c02b253-4e8b-4a3c-89ac-7d36c95ab066")
 	)
 	(label "-HV_CH"
 		(at 193.04 187.96 0)
