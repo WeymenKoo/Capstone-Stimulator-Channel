@@ -5256,6 +5256,26 @@
 		)
 		(uuid "fffe94db-4ccc-5fae-945a-d53c1d164602")
 	)
+	(label "LDO_5V_FB"
+		(at 257.81 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a72d2f6-c916-4bc7-9b2c-26f29478351e")
+	)
+	(label "LDO_3V3_FB"
+		(at 257.81 209.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61eef720-2541-4a74-836a-eadda9c7aad1")
+	)
 	(label "LDO_P_NR"
 		(at 217.17 73.66 0)
 		(effects
