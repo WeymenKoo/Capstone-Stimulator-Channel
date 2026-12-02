@@ -2744,26 +2744,6 @@
 		)
 		(uuid "ff54985c-64de-4d3c-bce9-d0f3e3422d32")
 	)
-	(label "ADC_A_REFCAP"
-		(at 140.97 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1f3b0cd0-5ddd-4818-8424-78c1616853c8")
-	)
-	(label "ADC_B_REFCAP"
-		(at 318.77 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "eb7d9db8-9cbf-413f-8e3d-3b8be762446d")
-	)
 	(label "ADC_SPARE7"
 		(at 266.7 128.27 0)
 		(effects
@@ -2773,6 +2753,16 @@
 			(justify left bottom)
 		)
 		(uuid "0b34cdcf-3312-471d-9d5e-b8c442894dd6")
+	)
+	(label "ADC_A_REFCAP"
+		(at 140.97 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f3b0cd0-5ddd-4818-8424-78c1616853c8")
 	)
 	(label "ADC_SPARE4"
 		(at 266.7 113.03 0)
@@ -2843,6 +2833,16 @@
 			(justify left bottom)
 		)
 		(uuid "d6c48d8c-7807-4d8e-a288-9f35a156d9f8")
+	)
+	(label "ADC_B_REFCAP"
+		(at 318.77 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb7d9db8-9cbf-413f-8e3d-3b8be762446d")
 	)
 	(hierarchical_label "ISO_ADC_RST"
 		(shape input)
