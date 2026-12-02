@@ -1430,6 +1430,12 @@
 		(uuid "2c1d9c4e-6d8f-5409-aa56-ddb5226cd1e5")
 	)
 	(junction
+		(at 207.01 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "536ed0fb-7fbe-4273-b29e-b9a8712a2f82")
+	)
+	(junction
 		(at 224.79 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1440,6 +1446,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "666de11d-0e47-55a0-a023-77e05f124c84")
+	)
+	(junction
+		(at 181.61 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81f0ea63-2691-4e32-beb2-9a1d9c0e9cd1")
 	)
 	(junction
 		(at 181.61 128.27)
@@ -1462,6 +1474,16 @@
 			(type default)
 		)
 		(uuid "07918f3c-a5c1-5541-9c35-197bb48b599a")
+	)
+	(wire
+		(pts
+			(xy 207.01 151.13) (xy 194.31 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "173b5cb5-e432-4482-b9d2-b2ccc4f09877")
 	)
 	(wire
 		(pts
@@ -1675,6 +1697,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 140.97) (xy 193.04 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4031d1b-92a8-4fa2-9fb6-d8c45c6ff3ba")
+	)
+	(wire
+		(pts
 			(xy 207.01 163.83) (xy 223.52 163.83)
 		)
 		(stroke
@@ -1712,38 +1744,6 @@
 			(type default)
 		)
 		(uuid "f51b7faa-3445-58cf-8cec-32c14b66fd71")
-	)
-	(wire
-		(pts
-			(xy 207.01 151.13) (xy 194.31 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "173b5cb5-e432-4482-b9d2-b2ccc4f09877")
-	)
-	(wire
-		(pts
-			(xy 181.61 140.97) (xy 193.04 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4031d1b-92a8-4fa2-9fb6-d8c45c6ff3ba")
-	)
-	(junction
-		(at 207.01 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "536ed0fb-7fbe-4273-b29e-b9a8712a2f82")
-	)
-	(junction
-		(at 181.61 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "81f0ea63-2691-4e32-beb2-9a1d9c0e9cd1")
 	)
 	(label "DAC_BUF_FB"
 		(at 194.31 151.13 0)
