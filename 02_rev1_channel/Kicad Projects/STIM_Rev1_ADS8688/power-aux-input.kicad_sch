@@ -9,10 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 2 "Edited in KiCad: do not regenerate")
-		(comment 3 "Netlist: expected_netlist_rev1min.csv")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -1702,45 +1700,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 87.63 80.01)
-		(end 218.44 135.89)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "aa900a83-5084-5056-88cc-66e0088d99cc")
-	)
-	(rectangle
-		(start 224.79 80.01)
-		(end 331.47 132.08)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d611bc91-e98a-50df-a16b-47e669500d78")
-	)
-	(rectangle
-		(start 87.63 146.05)
-		(end 218.44 171.45)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "eb1aa7c8-7333-53c9-b5fc-f0d0445bb5a3")
-	)
 	(text "ISOLATION BARRIER (7.0 mm rule)"
 		(exclude_from_sim no)
 		(at 165.1 132.08 0)
@@ -1753,22 +1712,6 @@
 			(justify left bottom)
 		)
 		(uuid "19113318-e5af-5edb-b2b0-86113db14dfd")
-	)
-	(text "Notes"
-		(exclude_from_sim no)
-		(at 226.06 78.74 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "316531cc-4998-5fa7-8bf8-8083e93d8897")
 	)
 	(text "A  VBAT input and isolated +/-12 V (U1)"
 		(exclude_from_sim no)
@@ -1840,78 +1783,6 @@
 			(justify left bottom)
 		)
 		(uuid "d3c52d4b-578d-5364-bd0b-957f1b230435")
-	)
-	(text_box "LAYOUT NOTE L1:\n• J2 and C3 on the FPGA island; U1 straddles the barrier (pins 1-3 FPGA side, 5-8 board side)\n• Pads 3 / 5 are 3.28 mm apart: own rule in the .kicad_dru"
-		(exclude_from_sim no)
-		(at 231.14 115.57 0)
-		(size 92.71 11.43)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5c2cb-729c-47e2-9dea-d21fac8fefa8")
-	)
-	(text_box "DESIGN NOTE D1:\n• U1 RECOM RS3-1212D: 9-18 V in (3S pack), +/-12 V 125 mA, 1 kVDC; it is the supply crossing of the FPGA barrier\n• CTRL open = on; the input fuse is on the power board (P6)\n• +12V load ~90 mA of 125 mA with four LED strings [H]"
-		(exclude_from_sim no)
-		(at 231.14 85.09 0)
-		(size 92.71 16.51)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5c39c-bfe7-4c0a-95d5-8ad4d4c3e4cc")
-	)
-	(text_box "DESIGN NOTE D2:\n• J2 Micro-Fit 3.0 43650-0203, keyed (VBAT 9-12.6 V); footprint is the vendor land pattern for -0203 (two 2.46 mm clip holes)"
-		(exclude_from_sim no)
-		(at 231.14 102.87 0)
-		(size 92.71 11.43)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "ea18c500-7e71-41af-827e-7e30256bd426")
 	)
 	(junction
 		(at 115.57 115.57)
@@ -3596,7 +3467,7 @@
 				)
 			)
 		)
-		(property "LCSC" "TBD"
+		(property "LCSC" "C46594378"
 			(at 163.83 105.41 0)
 			(hide yes)
 			(show_name no)

@@ -9,10 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 2 "Edited in KiCad: do not regenerate")
-		(comment 3 "Netlist: expected_netlist_rev1min.csv")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -2135,21 +2133,6 @@
 		)
 		(uuid "f376241f-b51c-4f01-848e-a504e7b0429b")
 	)
-	(text "-> I_RET_SENSE to [22]"
-		(exclude_from_sim no)
-		(at 370.84 137.16 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.1588)
-				(italic yes)
-				(color 200 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "04860edb-f0ed-57ec-895f-08f70ac46494")
-	)
 	(text "pages 16-19"
 		(exclude_from_sim no)
 		(at 193.04 184.15 0)
@@ -2164,36 +2147,6 @@
 			(justify left bottom)
 		)
 		(uuid "0e486b8a-d147-5e24-8999-9008c3e5752f")
-	)
-	(text "+/-100 V bootstrapped Howland current pumps, shared return electrode. Pages are numbered in signal order: command in, stimulation out, feedback back."
-		(exclude_from_sim no)
-		(at 209.9945 31.75 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.6 1.6)
-				(thickness 0.2)
-				(italic yes)
-				(color 0 0 0 1)
-			)
-			(justify bottom)
-		)
-		(uuid "15981453-7910-53bc-bba2-d338166cc778")
-	)
-	(text "-> head, one volume"
-		(exclude_from_sim no)
-		(at 370.84 129.54 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.1588)
-				(italic yes)
-				(color 200 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "167e2794-6080-5311-924f-470fdcaf3ce4")
 	)
 	(text "magenta  DAC command (set-point)"
 		(exclude_from_sim no)
@@ -2340,21 +2293,6 @@
 		)
 		(uuid "33c87c82-9122-548f-bef6-6d3fd3f9251f")
 	)
-	(text "-> [20] shunt RSHR1"
-		(exclude_from_sim no)
-		(at 370.84 134.62 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.1588)
-				(italic yes)
-				(color 200 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "3b8ce34e-19e6-58bd-be31-99dce8573afc")
-	)
 	(text "ISO_ENABLE: one enable line for all four channels (PhotoMOS on)"
 		(exclude_from_sim no)
 		(at 111.76 90.17 0)
@@ -2399,37 +2337,6 @@
 			(justify left bottom)
 		)
 		(uuid "726685d6-744d-59fa-bf14-359870c74e4d")
-	)
-	(text "SPI bus + ADC control"
-		(exclude_from_sim no)
-		(at 363.22 226.06 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1 1)
-				(thickness 0.125)
-				(italic yes)
-				(color 110 40 170 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "765b02a2-5115-5029-a8e4-9cf0981ea157")
-	)
-	(text "POWER, pages 23-25: the rails reach every block through power symbols"
-		(exclude_from_sim no)
-		(at 254 57.15 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.6 1.6)
-				(thickness 0.32)
-				(bold yes)
-				(italic yes)
-				(color 90 90 90 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "7c040102-86fd-50fb-a4ae-8a63dcde2287")
 	)
 	(text "7.0 mm, inside [2]"
 		(exclude_from_sim no)
@@ -2505,22 +2412,6 @@
 		)
 		(uuid "aa29759e-9d8d-5747-83d7-8349a30ac5e3")
 	)
-	(text "FEEDBACK: CH1-CH4 -> [21] front end -> [22] ADC (2 x ADS8688) -> [2] isolators -> FPGA"
-		(exclude_from_sim no)
-		(at 254 80.01 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.6 1.6)
-				(thickness 0.32)
-				(bold yes)
-				(italic yes)
-				(color 0 100 200 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b0b2a687-5588-5c8f-b595-cb1396094571")
-	)
 	(text "one fault line for all 4 channels"
 		(exclude_from_sim no)
 		(at 85.09 131.318 0)
@@ -2551,38 +2442,6 @@
 			(justify left bottom)
 		)
 		(uuid "b8275b45-35e3-5459-969a-1fa6e98f774c")
-	)
-	(text "FORWARD: FPGA -> [2] isolators -> [3] DAC -> CH1-CH4 -> electrodes"
-		(exclude_from_sim no)
-		(at 91.44 80.01 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.6 1.6)
-				(thickness 0.32)
-				(bold yes)
-				(italic yes)
-				(color 200 0 160 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d2678b40-5a6f-5aa1-8683-c585c557b2fa")
-	)
-	(text "OUTPUT"
-		(exclude_from_sim no)
-		(at 370.84 124.46 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-				(italic yes)
-				(color 200 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e314d623-48ab-5da8-87e4-38bdb2670090")
 	)
 	(text "-> electrode E1 (J105) to the head"
 		(exclude_from_sim no)
@@ -2629,40 +2488,10 @@
 		)
 		(uuid "f17f3bcf-666a-50c5-a42c-7600b4fc3445")
 	)
-	(text "E1-E4 (J105-J405)"
-		(exclude_from_sim no)
-		(at 370.84 127 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.1588)
-				(italic yes)
-				(color 200 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f24fb82c-59cc-58a4-ba3c-0ad10bf636f0")
-	)
-	(text "-> return electrode J6"
-		(exclude_from_sim no)
-		(at 370.84 132.08 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.1588)
-				(italic yes)
-				(color 200 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f382b2ab-e17f-56a7-ac7e-af332f2de941")
-	)
 	(text_box "MISC NOTE:\nBench, test and procurement notes (orange)."
 		(exclude_from_sim no)
 		(at 172.72 248.92 0)
-		(size 38.1 13.335)
+		(size 38.1 13.97)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -2686,7 +2515,7 @@
 	(text_box "LAYOUT NOTE:\nPlacement and routing rules from the PCB design reference (blue)."
 		(exclude_from_sim no)
 		(at 132.08 248.92 0)
-		(size 38.1 10.795)
+		(size 38.1 13.97)
 		(margins 1 1 1 1)
 		(stroke
 			(width 1)
@@ -2710,7 +2539,7 @@
 	(text_box "DESIGN NOTE:\nHow and why a circuit is sized (grey)."
 		(exclude_from_sim no)
 		(at 91.44 248.92 0)
-		(size 38.1 8.89)
+		(size 38.1 13.97)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -2738,10 +2567,16 @@
 		(uuid "1ea26570-b6ec-448c-8c0c-93bb2b11c445")
 	)
 	(junction
-		(at 124.46 220.98)
+		(at 124.46 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "262926dd-8988-4d73-a4ec-c002d39b6237")
+	)
+	(junction
+		(at 127 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29391003-a0da-4f15-a757-bf0beea87ec6")
 	)
 	(junction
 		(at 129.54 226.06)
@@ -2754,6 +2589,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a0e1df9-3e51-4ff7-b83b-ff38da2b3224")
+	)
+	(junction
+		(at 129.54 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb87dc05-6ceb-4285-b6c3-e55c28e02415")
 	)
 	(junction
 		(at 167.64 91.44)
@@ -2846,7 +2687,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 218.44) (xy 76.2 220.98)
+			(xy 76.2 218.44) (xy 76.2 223.52)
 		)
 		(stroke
 			(width 0.3)
@@ -2879,7 +2720,7 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 231.14) (xy 342.9 218.44)
+			(xy 342.9 233.68) (xy 342.9 218.44)
 		)
 		(stroke
 			(width 0.3)
@@ -2934,7 +2775,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 220.98) (xy 332.74 220.98)
+			(xy 124.46 223.52) (xy 332.74 223.52)
 		)
 		(stroke
 			(width 0.3)
@@ -2978,7 +2819,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 223.52) (xy 127 223.52)
+			(xy 73.66 226.06) (xy 127 226.06)
 		)
 		(stroke
 			(width 0.3)
@@ -3011,7 +2852,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 228.6) (xy 340.36 228.6)
+			(xy 68.58 231.14) (xy 340.36 231.14)
 		)
 		(stroke
 			(width 0.3)
@@ -3077,6 +2918,17 @@
 	)
 	(wire
 		(pts
+			(xy 127 226.06) (xy 127 223.52)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "65b72ba9-b5d4-45d2-b488-ef9f6832e0fe")
+	)
+	(wire
+		(pts
 			(xy 243.84 190.5) (xy 243.84 214.63)
 		)
 		(stroke
@@ -3088,7 +2940,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 226.06) (xy 337.82 226.06)
+			(xy 129.54 228.6) (xy 337.82 228.6)
 		)
 		(stroke
 			(width 0.3)
@@ -3110,7 +2962,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 226.06) (xy 337.82 218.44)
+			(xy 337.82 228.6) (xy 337.82 218.44)
 		)
 		(stroke
 			(width 0.3)
@@ -3121,7 +2973,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 223.52) (xy 335.28 223.52)
+			(xy 127 226.06) (xy 335.28 226.06)
 		)
 		(stroke
 			(width 0.3)
@@ -3132,7 +2984,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 220.98) (xy 124.46 220.98)
+			(xy 76.2 223.52) (xy 124.46 223.52)
 		)
 		(stroke
 			(width 0.3)
@@ -3143,7 +2995,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 218.44) (xy 68.58 228.6)
+			(xy 68.58 218.44) (xy 68.58 231.14)
 		)
 		(stroke
 			(width 0.3)
@@ -3154,7 +3006,7 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 228.6) (xy 340.36 218.44)
+			(xy 340.36 231.14) (xy 340.36 218.44)
 		)
 		(stroke
 			(width 0.3)
@@ -3184,6 +3036,17 @@
 			(color 200 0 160 1)
 		)
 		(uuid "8e398033-82b2-4bfa-8fc8-ebceb27f1abe")
+	)
+	(wire
+		(pts
+			(xy 129.54 228.6) (xy 129.54 226.06)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "90305094-0afd-41de-bb44-40955f625a71")
 	)
 	(wire
 		(pts
@@ -3231,7 +3094,7 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 220.98) (xy 332.74 218.44)
+			(xy 332.74 223.52) (xy 332.74 218.44)
 		)
 		(stroke
 			(width 0.3)
@@ -3275,7 +3138,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 218.44) (xy 124.46 220.98)
+			(xy 124.46 218.44) (xy 124.46 223.52)
 		)
 		(stroke
 			(width 0.3)
@@ -3330,7 +3193,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 226.06) (xy 129.54 226.06)
+			(xy 71.12 228.6) (xy 129.54 228.6)
 		)
 		(stroke
 			(width 0.3)
@@ -3352,7 +3215,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 218.44) (xy 66.04 231.14)
+			(xy 66.04 218.44) (xy 66.04 233.68)
 		)
 		(stroke
 			(width 0.3)
@@ -3363,7 +3226,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 218.44) (xy 71.12 226.06)
+			(xy 71.12 218.44) (xy 71.12 228.6)
 		)
 		(stroke
 			(width 0.3)
@@ -3385,7 +3248,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 231.14) (xy 342.9 231.14)
+			(xy 66.04 233.68) (xy 342.9 233.68)
 		)
 		(stroke
 			(width 0.3)
@@ -3396,7 +3259,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 236.22) (xy 347.98 218.44)
+			(xy 347.98 238.76) (xy 347.98 218.44)
 		)
 		(stroke
 			(width 0.3)
@@ -3429,7 +3292,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 218.44) (xy 60.96 236.22)
+			(xy 60.96 218.44) (xy 60.96 238.76)
 		)
 		(stroke
 			(width 0.3)
@@ -3451,7 +3314,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 218.44) (xy 73.66 223.52)
+			(xy 73.66 218.44) (xy 73.66 226.06)
 		)
 		(stroke
 			(width 0.3)
@@ -3517,7 +3380,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 236.22) (xy 347.98 236.22)
+			(xy 60.96 238.76) (xy 347.98 238.76)
 		)
 		(stroke
 			(width 0.3)
@@ -3550,7 +3413,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 223.52) (xy 335.28 218.44)
+			(xy 335.28 226.06) (xy 335.28 218.44)
 		)
 		(stroke
 			(width 0.3)
@@ -3593,7 +3456,7 @@
 		(uuid "0f031a4e-bd6f-4b8c-868b-ec0df944ffa3")
 	)
 	(label "ISO_CS_ADC"
-		(at 88.9 228.6 0)
+		(at 88.9 231.14 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3637,7 +3500,7 @@
 		(uuid "382fcdbe-559d-4382-bc87-3124d533d089")
 	)
 	(label "ISO_SCLK"
-		(at 88.9 220.98 0)
+		(at 88.9 223.52 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3714,7 +3577,7 @@
 		(uuid "849e47a2-137d-4d28-ac63-3ca204aae4cc")
 	)
 	(label "ISO_ADC_RST"
-		(at 88.9 236.22 0)
+		(at 88.9 238.76 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3824,7 +3687,7 @@
 		(uuid "ce06468f-127a-4c87-8822-6636648cb6a6")
 	)
 	(label "ISO_MISO"
-		(at 88.9 226.06 0)
+		(at 88.9 228.6 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3835,7 +3698,7 @@
 		(uuid "d0170cff-f2fb-4731-97f7-1a1693aa1a9e")
 	)
 	(label "ISO_MOSI"
-		(at 88.9 223.52 0)
+		(at 88.9 226.06 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3901,7 +3764,7 @@
 		(uuid "f6ea7c54-0d2f-46ea-b2a0-2f457136764f")
 	)
 	(label "ISO_CS_ADC_B"
-		(at 88.9 231.14 0)
+		(at 88.9 233.68 0)
 		(effects
 			(font
 				(face "JetBrains Mono")

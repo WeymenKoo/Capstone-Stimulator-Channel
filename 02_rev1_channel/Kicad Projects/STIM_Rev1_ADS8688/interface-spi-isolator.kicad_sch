@@ -9,10 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 2 "Edited in KiCad: do not regenerate")
-		(comment 3 "Netlist: expected_netlist_rev1min.csv")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -3309,7 +3307,7 @@
 		(stroke
 			(width 1)
 			(type solid)
-			(color 72 72 72 1)
+			(color 194 194 194 1)
 		)
 		(fill
 			(type none)
@@ -3322,7 +3320,7 @@
 		(stroke
 			(width 1)
 			(type solid)
-			(color 72 72 72 1)
+			(color 194 194 194 1)
 		)
 		(fill
 			(type none)
@@ -3335,26 +3333,12 @@
 		(stroke
 			(width 1)
 			(type solid)
-			(color 72 72 72 1)
+			(color 194 194 194 1)
 		)
 		(fill
 			(type none)
 		)
 		(uuid "a069e9b3-147e-4a02-83ec-38ac745ac79f")
-	)
-	(text "ADC_RST now crosses on U19 channel C (fail-safe low = ADS8688 held in power-down until the FPGA drives it high)"
-		(exclude_from_sim no)
-		(at 35.56 199.39 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "07a20e64-69c1-5ac9-af04-03cd300d3f2f")
 	)
 	(text "B  SPI isolators (FPGA side left of each barrier, board side right)"
 		(exclude_from_sim no)
@@ -3388,20 +3372,6 @@
 		)
 		(uuid "6646523d-2c5a-4e8e-8548-ece68d56542d")
 	)
-	(text "U20 ISO7741DWR not fitted (fit with U16): carries CS_ADC_B; its CONVST and BUSY channels are unused by the ADS8688"
-		(exclude_from_sim no)
-		(at 35.56 196.85 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "9b6a2876-3023-5bb3-8fac-3b5eb0009bde")
-	)
 	(text "D  FPGA interface: what the Red Pitaya drives and reads on J3"
 		(exclude_from_sim no)
 		(at 35.56 214.63 0)
@@ -3417,20 +3387,6 @@
 			(justify left bottom)
 		)
 		(uuid "b49d4f9d-cab2-4706-870b-a5cefcd5c8ba")
-	)
-	(text "J4: board-side test points. A shunt on pins 14-15 (ISO_EN2 to ISO_GND) puts every board-side isolator output in high impedance, so the bus can be driven from J4. Leave open for normal use."
-		(exclude_from_sim no)
-		(at 35.56 201.93 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "b7a7c29f-37b3-43ed-a6ab-ed098a432a2d")
 	)
 	(text "C  Test header J4"
 		(exclude_from_sim no)
@@ -3448,20 +3404,6 @@
 		)
 		(uuid "bb5db785-4481-45a6-9eb2-9118ba8d98e4")
 	)
-	(text "ENABLE: one line for all four channels (the FPGA ran out of pins). J3 pins 14, 16, 18 are free; U19 carries CLR and ADC reset, its A-B inputs are tied to GND and outputs left open."
-		(exclude_from_sim no)
-		(at 35.56 207.01 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "c8bb0258-37eb-4b7d-a73a-135c8b0c408e")
-	)
 	(text "FPGA Connector J3 & SPI Isolators"
 		(exclude_from_sim no)
 		(at 210 22.86 0)
@@ -3476,20 +3418,6 @@
 			)
 		)
 		(uuid "cde1c77f-c20c-595a-89d2-f663c69c9bc9")
-	)
-	(text "R12, R13, R43 pull FAULT_N, MISO and LDAC high and R42 pulls CLR low while the isolator outputs are high impedance or unpowered (DAC held in clear)."
-		(exclude_from_sim no)
-		(at 35.56 204.47 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "d1dcb12b-3cbe-4aa5-8d49-698845c08c5a")
 	)
 	(text_box "U6, U7, U19, U20 VCC1 (this page; U20 not fitted)"
 		(exclude_from_sim no)
@@ -10544,7 +10472,7 @@
 				(justify left)
 			)
 		)
-		(property "Note" "Board-side test header. 1 ISO_MISO, 2 ISO_CS_DAC, 3 ISO_LDAC, 4 ISO_CS_ADC, 5 ISO_FAULT_N, 6 ISO_SCLK, 7 ISO_MOSI, 8 ISO_ENABLE, 9 ISO_CLR, 10 ISO_CS_ADC_B, 11 ISO_CONVST, 12 ISO_ADC_RST, 13 ISO_BUSY, 14 ISO_EN2, 15 ISO_GND. Pins 1-8 keep the old J4 order. Shunt on 14-15 pulls EN2 of U6, U7, U19 and U20 low = all board-side isolator outputs high-impedance, so the bus can be driven from this header. Open for normal (isolated) operation. No +3V3 on purpose."
+		(property "Note" "Board-side test header. 1 ISO_ENABLE, 2 ISO_MOSI, 3 ISO_SCLK, 4 ISO_FAULT_N, 5 ISO_CS_ADC, 6 ISO_LDAC, 7 ISO_CS_DAC, 8 ISO_MISO, 9 ISO_CLR, 10 ISO_CS_ADC_B, 11 ISO_CONVST, 12 ISO_ADC_RST, 13 ISO_BUSY, 14 ISO_EN2, 15 ISO_GND. Shunt on 14-15 pulls EN2 of U6, U7, U19 and U20 low = all board-side isolator outputs high-impedance, so the bus can be driven from this header. Open for normal (isolated) operation. No +3V3 on purpose."
 			(at 370.84 124.46 0)
 			(hide yes)
 			(show_name no)

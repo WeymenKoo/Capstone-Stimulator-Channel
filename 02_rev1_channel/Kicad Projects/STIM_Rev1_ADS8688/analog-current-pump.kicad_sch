@@ -9,10 +9,8 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY: not for fabrication")
-		(comment 2 "Edited in KiCad: do not regenerate")
-		(comment 3 "Netlist: expected_netlist_rev1min.csv")
-		(comment 4 "Not a safety sign-off; dummy loads")
+		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
+		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -2871,25 +2869,12 @@
 		)
 	)
 	(rectangle
-		(start 30.48 190.5)
-		(end 317.5 233.68)
+		(start 170.18 71.12)
+		(end 322.58 208.28)
 		(stroke
 			(width 1)
 			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "0e3948d6-adda-550a-a748-72b637f96e19")
-	)
-	(rectangle
-		(start 177.8 45.72)
-		(end 330.2 182.88)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 72 72 72 1)
+			(color 194 194 194 1)
 		)
 		(fill
 			(type none)
@@ -2897,12 +2882,12 @@
 		(uuid "13faed17-5b0d-5255-9773-07a269a3bbed")
 	)
 	(rectangle
-		(start 30.48 45.72)
-		(end 170.18 182.88)
+		(start 22.86 71.12)
+		(end 162.56 208.28)
 		(stroke
 			(width 1)
 			(type solid)
-			(color 72 72 72 1)
+			(color 194 194 194 1)
 		)
 		(fill
 			(type none)
@@ -2910,45 +2895,17 @@
 		(uuid "7562ef77-bf6c-565d-89cc-fe3866fdfe17")
 	)
 	(rectangle
-		(start 335.28 45.72)
-		(end 403.86 182.88)
+		(start 327.66 71.12)
+		(end 396.24 208.28)
 		(stroke
 			(width 1)
 			(type solid)
-			(color 72 72 72 1)
+			(color 194 194 194 1)
 		)
 		(fill
 			(type none)
 		)
 		(uuid "de2be0f6-c189-5004-8dc4-4ab03ce545a0")
-	)
-	(text "Current-sense amplifier, gain 1: I_MON = 1 V/mA."
-		(exclude_from_sim no)
-		(at 337.82 78.74 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "124a88a1-0977-4e84-88de-ed30e029a00f")
-	)
-	(text "input load of U15 is carried by U11, not the electrode."
-		(exclude_from_sim no)
-		(at 337.82 83.82 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "349ce145-4093-400c-9d69-4b0e14bf7083")
 	)
 	(text "Howland Current Pump"
 		(exclude_from_sim no)
@@ -2965,39 +2922,9 @@
 		)
 		(uuid "3a94b85e-4726-5b67-91b9-10f79dbebf67")
 	)
-	(text "Gate sim G3: DC check done, loop stability pending."
-		(exclude_from_sim no)
-		(at 337.82 86.36 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "5020babf-b155-4a2b-bac6-3428c120088b")
-	)
-	(text "Notes"
-		(exclude_from_sim no)
-		(at 31.75 189.23 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "61e27cd1-6b84-5f22-b634-fddb65a7fedd")
-	)
 	(text "B  Bootstrap supply and bench bias"
 		(exclude_from_sim no)
-		(at 179.07 44.45 0)
+		(at 171.45 69.85 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3011,9 +2938,9 @@
 		)
 		(uuid "7a15a475-63ca-5f25-ae06-e7d21aded884")
 	)
-	(text "C  Current sense R24 (1 V = 1 mA)"
+	(text "C  Current sense Rn24 (1 V = 1 mA)"
 		(exclude_from_sim no)
-		(at 336.55 44.45 0)
+		(at 328.93 69.85 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3027,23 +2954,9 @@
 		)
 		(uuid "85cf5fff-f669-5f94-b201-37540b3e1de3")
 	)
-	(text "-IN reads PUMP_REF (U11 copy of I_SENSE), so the 399k"
+	(text "A  Difference amplifier Un10 (INA149) and REF buffer Un11"
 		(exclude_from_sim no)
-		(at 337.82 81.28 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(color 0 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "9fcfbe79-06ad-453f-8909-82854c4ff320")
-	)
-	(text "A  Difference amplifier U10 (INA149) and REF buffer U11"
-		(exclude_from_sim no)
-		(at 31.75 44.45 0)
+		(at 24.13 69.85 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3057,371 +2970,203 @@
 		)
 		(uuid "dd5615f0-38a8-5efc-beb1-71bf74cd3dc1")
 	)
-	(text_box "MISC NOTE M2:\n• Everything here floats up to +/-110 V: differential or isolated probe\n• TP25 + TP26 across R24: 1 V = 1 mA\n• Lift R50 / R51 to take this channel off the rails"
-		(exclude_from_sim no)
-		(at 129.54 207.01 0)
-		(size 88.9 13.97)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 255 165 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e51174-7c56-4f5b-b53d-c70012cb052c")
-	)
-	(text_box "MISC NOTE M1:\n• JP2/JP3 bench bias: close only at +/-50 V or below, open at +/-100 V (RB1/RB2 overload)"
-		(exclude_from_sim no)
-		(at 129.54 195.58 0)
-		(size 88.9 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 255 165 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e53f33-fca0-4180-8f6d-919bee708372")
-	)
-	(text_box "LAYOUT NOTE L2:\n• C28 at U10 pins 7 / 4, C47 at U11 pins 5 / 2"
-		(exclude_from_sim no)
-		(at 223.52 207.01 0)
-		(size 88.9 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e54379-480e-4e7d-8b6d-93aea0e6d0f1")
-	)
-	(text_box "LAYOUT NOTE L1:\n• Q1/Q2: >= 300 mm^2 L1 pour per tab, 1.5 mm clearance, no vias into L2; C48/C49 at the tabs"
-		(exclude_from_sim no)
-		(at 223.52 195.58 0)
-		(size 88.9 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e55e2c-e169-4e4a-a728-da403abba147")
-	)
-	(text_box "DESIGN NOTE D1:\n• 1 mA/V set by R24 1.00k 0.1 % 25 ppm; U10 senses across it, U11 buffers I_SENSE to REF"
-		(exclude_from_sim no)
-		(at 35.56 195.58 0)
-		(size 88.9 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5cc14-497b-4f82-8912-b99e326390f1")
-	)
-	(text_box "DESIGN NOTE D2:\n• Q1/Q2 followers bootstrap PUMP_V+/- around PUMP_OUT (span >= 4.5 V)\n• Compliance at 5 mA: 11.8-15.2 kOhm at +/-100 V [H]; net names follow the LTspice model"
-		(exclude_from_sim no)
-		(at 35.56 207.01 0)
-		(size 88.9 11.43)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5e609-bcb2-4774-842b-da2419fd5c96")
-	)
-	(text_box "LAYOUT NOTE L3:\n• U10 straddles the HV/LV gap, inputs toward LV"
-		(exclude_from_sim no)
-		(at 223.52 218.44 0)
-		(size 88.9 10.16)
-		(margins 1 1 1 1)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 0 0 255 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "a0e5f6e4-ffec-4da3-8288-a3e1ae04be01")
-	)
 	(junction
-		(at 210.82 162.56)
+		(at 203.2 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ebebe5b-f93f-5d00-bab0-2b6f932b9fd6")
 	)
 	(junction
-		(at 96.52 142.24)
+		(at 88.9 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1554ee84-0c98-5a04-9894-986fa2fccfad")
 	)
 	(junction
-		(at 256.54 133.35)
+		(at 248.92 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17ad8690-b98c-50c7-a513-be31f29eaedb")
 	)
 	(junction
-		(at 256.54 80.01)
+		(at 248.92 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17f5cb56-9b9d-5ec7-9440-34ce4e3fe8b6")
 	)
 	(junction
-		(at 359.41 147.32)
+		(at 351.79 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d2334ba-96c2-4120-b2ee-9225f72a2467")
 	)
 	(junction
-		(at 226.06 132.08)
+		(at 218.44 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "288c4f5b-da8b-5f6d-9213-fc380bd4c42e")
 	)
 	(junction
-		(at 104.14 142.24)
+		(at 96.52 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29efe8b7-4499-4e93-ab98-8567eb9ac52b")
 	)
 	(junction
-		(at 226.06 106.68)
+		(at 218.44 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2cdfa534-a87e-5229-bacd-b43f0c13f568")
 	)
 	(junction
-		(at 55.88 83.82)
+		(at 48.26 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "31f5275b-b929-51e6-87c9-4dc239e9d1e5")
 	)
 	(junction
-		(at 226.06 133.35)
+		(at 218.44 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4bb7cddd-e314-5c22-9105-5f4f40d5fbf7")
 	)
 	(junction
-		(at 78.74 83.82)
+		(at 71.12 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58ce978e-3065-5cc0-9607-dd63eda6e0cd")
 	)
 	(junction
-		(at 269.24 80.01)
+		(at 261.62 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6cd23c4f-6ed3-5651-a6fa-d5f8299e7437")
 	)
 	(junction
-		(at 359.41 101.6)
+		(at 351.79 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6dc6ab6a-35fa-4c77-ac49-f39f38c02a5f")
 	)
 	(junction
-		(at 281.94 55.88)
+		(at 274.32 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "701874c7-6603-5498-9245-cdbd710f14aa")
 	)
 	(junction
-		(at 226.06 81.28)
+		(at 218.44 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70928bd0-5808-58be-885f-0492dd4d8258")
 	)
 	(junction
-		(at 210.82 55.88)
+		(at 203.2 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8319b6fc-9ff2-5edf-9175-0e6be409f9aa")
 	)
 	(junction
-		(at 78.74 119.38)
+		(at 71.12 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "86054896-9d78-5946-b8e9-b9dc0b27267b")
 	)
 	(junction
-		(at 373.38 66.04)
+		(at 365.76 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98f0c702-241d-46ff-a9ac-0034eb602013")
 	)
 	(junction
-		(at 226.06 80.01)
+		(at 218.44 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0a53890-fe2c-5609-b787-4b735bbd1e15")
 	)
 	(junction
-		(at 55.88 119.38)
+		(at 48.26 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a43b7f6b-25f2-5ce2-a4d7-a702368990c0")
 	)
 	(junction
-		(at 149.86 114.3)
+		(at 142.24 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0e40ec0-abd0-51b8-b7ca-43db207e9f91")
 	)
 	(junction
-		(at 226.06 55.88)
+		(at 218.44 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c09c93c4-df95-552e-8afc-a59aa215cf05")
 	)
 	(junction
-		(at 281.94 162.56)
+		(at 274.32 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1acc2d0-5ead-5c27-b8dc-d5266f7c63e2")
 	)
 	(junction
-		(at 355.6 66.04)
+		(at 347.98 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d42c86b0-8191-4eec-85fe-ac0cc6f1f507")
 	)
 	(junction
-		(at 114.3 142.24)
+		(at 106.68 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de0426ed-9cfd-5e17-bcc2-9819e054863f")
 	)
 	(junction
-		(at 63.5 119.38)
+		(at 55.88 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e80d3978-77e4-56eb-ad41-94a116131f62")
 	)
 	(junction
-		(at 226.06 162.56)
+		(at 218.44 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e950393e-e89c-5670-9d87-f4377374e01d")
 	)
 	(junction
-		(at 63.5 83.82)
+		(at 55.88 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed0e448e-572a-5253-a787-9f48d05e53fc")
 	)
 	(junction
-		(at 269.24 133.35)
+		(at 261.62 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2da07f1-27b5-5c4a-b085-2c8446076ad2")
 	)
 	(junction
-		(at 149.86 137.16)
+		(at 142.24 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4dc5127-bc93-50b6-a4f2-ffefb2da437d")
 	)
 	(junction
-		(at 367.03 137.16)
+		(at 359.41 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9f0ff10-92e8-496b-a32f-45228313bdac")
 	)
 	(no_connect
-		(at 369.57 114.3)
+		(at 361.95 139.7)
 		(uuid "9359ec93-4edb-4b6b-b610-f0f3c73a5336")
 	)
 	(no_connect
-		(at 96.52 91.44)
+		(at 88.9 116.84)
 		(uuid "a3eb4750-95de-5717-b878-68e33ea56374")
 	)
 	(wire
 		(pts
-			(xy 368.3 66.04) (xy 373.38 66.04)
+			(xy 360.68 91.44) (xy 365.76 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3431,7 +3176,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 101.6) (xy 359.41 99.06)
+			(xy 351.79 127) (xy 351.79 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3441,7 +3186,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 137.16) (xy 149.86 130.81)
+			(xy 142.24 162.56) (xy 142.24 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3451,7 +3196,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 81.28) (xy 226.06 81.28)
+			(xy 210.82 106.68) (xy 218.44 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3461,7 +3206,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 162.56) (xy 210.82 162.56)
+			(xy 191.77 187.96) (xy 203.2 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3471,7 +3216,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 110.49) (xy 256.54 133.35)
+			(xy 248.92 135.89) (xy 248.92 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3481,7 +3226,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 55.88) (xy 210.82 55.88)
+			(xy 191.77 81.28) (xy 203.2 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3491,7 +3236,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 162.56) (xy 281.94 162.56)
+			(xy 218.44 187.96) (xy 274.32 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3501,7 +3246,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 81.28) (xy 226.06 85.09)
+			(xy 218.44 106.68) (xy 218.44 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3511,7 +3256,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 83.82) (xy 86.36 83.82)
+			(xy 71.12 109.22) (xy 78.74 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3521,7 +3266,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 165.1) (xy 187.96 162.56)
+			(xy 180.34 190.5) (xy 180.34 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3531,7 +3276,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 80.01) (xy 256.54 80.01)
+			(xy 218.44 105.41) (xy 248.92 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3541,7 +3286,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 153.67) (xy 281.94 162.56)
+			(xy 274.32 179.07) (xy 274.32 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3551,7 +3296,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 132.08) (xy 226.06 135.89)
+			(xy 218.44 157.48) (xy 218.44 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3561,7 +3306,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 119.38) (xy 86.36 111.76)
+			(xy 78.74 144.78) (xy 78.74 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3571,7 +3316,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 142.24) (xy 139.7 127)
+			(xy 132.08 167.64) (xy 132.08 152.4)
 		)
 		(stroke
 			(width 0)
@@ -3581,7 +3326,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 92.71) (xy 226.06 95.25)
+			(xy 218.44 118.11) (xy 218.44 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3591,7 +3336,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 133.35) (xy 256.54 133.35)
+			(xy 218.44 158.75) (xy 248.92 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3601,7 +3346,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 137.16) (xy 367.03 137.16)
+			(xy 356.87 162.56) (xy 359.41 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3611,7 +3356,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 162.56) (xy 191.77 162.56)
+			(xy 180.34 187.96) (xy 184.15 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3621,7 +3366,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 55.88) (xy 226.06 59.69)
+			(xy 218.44 81.28) (xy 218.44 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3631,7 +3376,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 110.49) (xy 269.24 133.35)
+			(xy 261.62 135.89) (xy 261.62 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3641,7 +3386,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 142.24) (xy 96.52 142.24)
+			(xy 83.82 167.64) (xy 88.9 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3651,7 +3396,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 137.16) (xy 210.82 162.56)
+			(xy 203.2 162.56) (xy 203.2 187.96)
 		)
 		(stroke
 			(width 0)
@@ -3661,7 +3406,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 119.38) (xy 124.46 114.3)
+			(xy 116.84 144.78) (xy 116.84 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3671,7 +3416,7 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 127) (xy 349.25 127)
+			(xy 346.71 152.4) (xy 341.63 152.4)
 		)
 		(stroke
 			(width 0)
@@ -3681,7 +3426,7 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 137.16) (xy 367.03 139.7)
+			(xy 359.41 162.56) (xy 359.41 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3691,7 +3436,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 104.14) (xy 76.2 104.14)
+			(xy 73.66 129.54) (xy 68.58 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3701,7 +3446,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 80.01) (xy 269.24 80.01)
+			(xy 248.92 105.41) (xy 261.62 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3711,7 +3456,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 105.41) (xy 55.88 119.38)
+			(xy 48.26 130.81) (xy 48.26 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3721,7 +3466,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 142.24) (xy 114.3 142.24)
+			(xy 96.52 167.64) (xy 106.68 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3731,7 +3476,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 104.14) (xy 76.2 106.68)
+			(xy 68.58 129.54) (xy 68.58 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3741,7 +3486,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 114.3) (xy 359.41 101.6)
+			(xy 351.79 139.7) (xy 351.79 127)
 		)
 		(stroke
 			(width 0)
@@ -3751,7 +3496,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 66.04) (xy 355.6 66.04)
+			(xy 341.63 91.44) (xy 347.98 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3761,7 +3506,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 134.62) (xy 364.49 137.16)
+			(xy 356.87 160.02) (xy 356.87 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3771,7 +3516,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 83.82) (xy 55.88 97.79)
+			(xy 48.26 109.22) (xy 48.26 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3781,7 +3526,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 83.82) (xy 63.5 83.82)
+			(xy 48.26 109.22) (xy 55.88 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3791,7 +3536,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 55.88) (xy 281.94 55.88)
+			(xy 218.44 81.28) (xy 274.32 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3801,7 +3546,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 129.54) (xy 114.3 129.54)
+			(xy 111.76 154.94) (xy 106.68 154.94)
 		)
 		(stroke
 			(width 0)
@@ -3811,7 +3556,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 55.88) (xy 281.94 59.69)
+			(xy 274.32 81.28) (xy 274.32 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3821,7 +3566,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 55.88) (xy 191.77 55.88)
+			(xy 180.34 81.28) (xy 184.15 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3831,7 +3576,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 111.76) (xy 91.44 142.24)
+			(xy 83.82 137.16) (xy 83.82 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3841,7 +3586,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 119.38) (xy 86.36 119.38)
+			(xy 71.12 144.78) (xy 78.74 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3851,7 +3596,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 111.76) (xy 96.52 142.24)
+			(xy 88.9 137.16) (xy 88.9 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3861,7 +3606,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 128.27) (xy 226.06 132.08)
+			(xy 218.44 153.67) (xy 218.44 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3871,7 +3616,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 142.24) (xy 139.7 142.24)
+			(xy 106.68 167.64) (xy 132.08 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3881,7 +3626,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 127) (xy 210.82 119.38)
+			(xy 203.2 152.4) (xy 203.2 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3891,7 +3636,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 137.16) (xy 369.57 134.62)
+			(xy 361.95 162.56) (xy 361.95 160.02)
 		)
 		(stroke
 			(width 0)
@@ -3901,7 +3646,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 162.56) (xy 304.8 165.1)
+			(xy 297.18 187.96) (xy 297.18 190.5)
 		)
 		(stroke
 			(width 0)
@@ -3911,7 +3656,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 147.32) (xy 359.41 149.86)
+			(xy 351.79 172.72) (xy 351.79 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3921,7 +3666,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 99.06) (xy 81.28 99.06)
+			(xy 63.5 124.46) (xy 73.66 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3931,7 +3676,7 @@
 	)
 	(wire
 		(pts
-			(xy 374.65 124.46) (xy 379.73 124.46)
+			(xy 367.03 149.86) (xy 372.11 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3941,7 +3686,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 118.11) (xy 226.06 120.65)
+			(xy 218.44 143.51) (xy 218.44 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3951,7 +3696,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 133.35) (xy 269.24 133.35)
+			(xy 248.92 158.75) (xy 261.62 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3961,7 +3706,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 66.04) (xy 379.73 66.04)
+			(xy 365.76 91.44) (xy 372.11 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3971,7 +3716,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 114.3) (xy 157.48 114.3)
+			(xy 142.24 139.7) (xy 149.86 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3981,7 +3726,7 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 137.16) (xy 369.57 137.16)
+			(xy 359.41 162.56) (xy 361.95 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3991,7 +3736,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 137.16) (xy 157.48 137.16)
+			(xy 142.24 162.56) (xy 149.86 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4001,7 +3746,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 101.6) (xy 109.22 101.6)
+			(xy 93.98 127) (xy 101.6 127)
 		)
 		(stroke
 			(width 0)
@@ -4011,7 +3756,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 66.04) (xy 304.8 68.58)
+			(xy 297.18 91.44) (xy 297.18 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4021,7 +3766,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 124.46) (xy 109.22 124.46)
+			(xy 111.76 149.86) (xy 101.6 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4031,7 +3776,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 152.4) (xy 40.64 154.94)
+			(xy 33.02 177.8) (xy 33.02 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4041,7 +3786,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 55.88) (xy 226.06 55.88)
+			(xy 203.2 81.28) (xy 218.44 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4051,7 +3796,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 80.01) (xy 269.24 102.87)
+			(xy 261.62 105.41) (xy 261.62 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4061,7 +3806,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 162.56) (xy 304.8 162.56)
+			(xy 274.32 187.96) (xy 297.18 187.96)
 		)
 		(stroke
 			(width 0)
@@ -4071,7 +3816,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 114.3) (xy 149.86 123.19)
+			(xy 142.24 139.7) (xy 142.24 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4081,7 +3826,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 140.97) (xy 281.94 143.51)
+			(xy 274.32 166.37) (xy 274.32 168.91)
 		)
 		(stroke
 			(width 0)
@@ -4091,7 +3836,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 172.72) (xy 304.8 175.26)
+			(xy 297.18 198.12) (xy 297.18 200.66)
 		)
 		(stroke
 			(width 0)
@@ -4101,7 +3846,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 83.82) (xy 55.88 83.82)
+			(xy 40.64 109.22) (xy 48.26 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4111,7 +3856,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 134.62) (xy 359.41 147.32)
+			(xy 351.79 160.02) (xy 351.79 172.72)
 		)
 		(stroke
 			(width 0)
@@ -4121,7 +3866,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 153.67) (xy 226.06 162.56)
+			(xy 218.44 179.07) (xy 218.44 187.96)
 		)
 		(stroke
 			(width 0)
@@ -4131,7 +3876,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 106.68) (xy 210.82 106.68)
+			(xy 218.44 132.08) (xy 203.2 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4141,7 +3886,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 102.87) (xy 226.06 106.68)
+			(xy 218.44 128.27) (xy 218.44 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4151,7 +3896,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 132.08) (xy 226.06 132.08)
+			(xy 210.82 157.48) (xy 218.44 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4161,7 +3906,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 143.51) (xy 226.06 146.05)
+			(xy 218.44 168.91) (xy 218.44 171.45)
 		)
 		(stroke
 			(width 0)
@@ -4171,7 +3916,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 142.24) (xy 104.14 142.24)
+			(xy 88.9 167.64) (xy 96.52 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4181,7 +3926,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 106.68) (xy 226.06 110.49)
+			(xy 218.44 132.08) (xy 218.44 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4191,7 +3936,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 127) (xy 134.62 127)
+			(xy 132.08 152.4) (xy 127 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4201,7 +3946,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 114.3) (xy 149.86 114.3)
+			(xy 116.84 139.7) (xy 142.24 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4211,7 +3956,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 66.04) (xy 360.68 66.04)
+			(xy 347.98 91.44) (xy 353.06 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4221,7 +3966,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 133.35) (xy 281.94 133.35)
+			(xy 261.62 158.75) (xy 274.32 158.75)
 		)
 		(stroke
 			(width 0)
@@ -4231,7 +3976,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 76.2) (xy 210.82 55.88)
+			(xy 203.2 101.6) (xy 203.2 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4241,7 +3986,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 137.16) (xy 149.86 137.16)
+			(xy 116.84 162.56) (xy 142.24 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4251,7 +3996,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 147.32) (xy 379.73 147.32)
+			(xy 351.79 172.72) (xy 372.11 172.72)
 		)
 		(stroke
 			(width 0)
@@ -4261,7 +4006,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 53.34) (xy 187.96 55.88)
+			(xy 180.34 78.74) (xy 180.34 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4271,7 +4016,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 83.82) (xy 86.36 91.44)
+			(xy 78.74 109.22) (xy 78.74 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4281,7 +4026,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 162.56) (xy 226.06 162.56)
+			(xy 203.2 187.96) (xy 218.44 187.96)
 		)
 		(stroke
 			(width 0)
@@ -4291,7 +4036,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 119.38) (xy 55.88 119.38)
+			(xy 40.64 144.78) (xy 48.26 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4301,7 +4046,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 55.88) (xy 304.8 58.42)
+			(xy 297.18 81.28) (xy 297.18 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4311,7 +4056,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 86.36) (xy 210.82 93.98)
+			(xy 203.2 111.76) (xy 203.2 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4321,7 +4066,7 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 121.92) (xy 349.25 121.92)
+			(xy 346.71 147.32) (xy 341.63 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4331,7 +4076,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 67.31) (xy 226.06 69.85)
+			(xy 218.44 92.71) (xy 218.44 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4341,7 +4086,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 129.54) (xy 114.3 142.24)
+			(xy 106.68 154.94) (xy 106.68 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4351,7 +4096,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 134.62) (xy 124.46 137.16)
+			(xy 116.84 160.02) (xy 116.84 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4361,7 +4106,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 80.01) (xy 281.94 80.01)
+			(xy 261.62 105.41) (xy 274.32 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4371,7 +4116,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 119.38) (xy 78.74 119.38)
+			(xy 55.88 144.78) (xy 71.12 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4381,7 +4126,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 101.6) (xy 379.73 101.6)
+			(xy 351.79 127) (xy 372.11 127)
 		)
 		(stroke
 			(width 0)
@@ -4391,7 +4136,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 77.47) (xy 226.06 81.28)
+			(xy 218.44 102.87) (xy 218.44 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4401,7 +4146,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 80.01) (xy 256.54 102.87)
+			(xy 248.92 105.41) (xy 248.92 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4411,7 +4156,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 83.82) (xy 78.74 83.82)
+			(xy 55.88 109.22) (xy 71.12 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4421,7 +4166,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 119.38) (xy 63.5 119.38)
+			(xy 48.26 144.78) (xy 55.88 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4431,7 +4176,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 69.85) (xy 281.94 72.39)
+			(xy 274.32 95.25) (xy 274.32 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4441,7 +4186,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 55.88) (xy 304.8 55.88)
+			(xy 274.32 81.28) (xy 297.18 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4450,7 +4195,7 @@
 		(uuid "ff60d01f-975d-5c4a-90c6-861dcf5007c4")
 	)
 	(label "PUMP_V+"
-		(at 210.82 93.98 180)
+		(at 203.2 119.38 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4461,7 +4206,7 @@
 		(uuid "02607b0b-5910-5096-9243-91a5582e31d0")
 	)
 	(label "PUMP_V+"
-		(at 157.48 114.3 0)
+		(at 149.86 139.7 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4472,7 +4217,7 @@
 		(uuid "15d85592-bd29-5744-9553-cd5464607ca4")
 	)
 	(label "BIAS_R3_D1"
-		(at 226.06 93.98 180)
+		(at 218.44 119.38 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4483,7 +4228,7 @@
 		(uuid "19eb4cdd-6fa4-56d6-be92-230a1b7adb51")
 	)
 	(label "BIAS_D2_R4"
-		(at 226.06 119.38 180)
+		(at 218.44 144.78 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4494,7 +4239,7 @@
 		(uuid "2d4b4733-8e33-565c-a983-d958573a2e7a")
 	)
 	(label "PUMP_OUT"
-		(at 349.25 121.92 180)
+		(at 341.63 147.32 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4505,7 +4250,7 @@
 		(uuid "2e243d5b-5c50-4c78-868f-37ea17769d7e")
 	)
 	(label "BIAS_R5_R6"
-		(at 226.06 144.78 180)
+		(at 218.44 170.18 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4516,7 +4261,7 @@
 		(uuid "2e86444b-97cc-551b-9916-2608e6d94bc6")
 	)
 	(label "PUMP_OUT"
-		(at 109.22 101.6 0)
+		(at 101.6 127 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4527,7 +4272,7 @@
 		(uuid "317979a1-b7d2-5ab5-88fd-45751226ea53")
 	)
 	(label "PUMP_OUT"
-		(at 349.25 66.04 180)
+		(at 341.63 91.44 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4538,7 +4283,7 @@
 		(uuid "37472e1a-84e8-4633-aad1-093ff2c7e516")
 	)
 	(label "PUMP_REF"
-		(at 116.84 142.24 0)
+		(at 109.22 167.64 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4549,7 +4294,7 @@
 		(uuid "48010f1e-55c4-568b-a4e0-0fd528827692")
 	)
 	(label "PUMP_REF"
-		(at 349.25 127 180)
+		(at 341.63 152.4 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4560,7 +4305,7 @@
 		(uuid "5af77c48-4b94-4aeb-9ddf-61d83ed453d7")
 	)
 	(label "-HV_CH"
-		(at 203.2 162.56 0)
+		(at 195.58 187.96 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4571,7 +4316,7 @@
 		(uuid "6a23cb95-e9b8-51f9-877b-9021069b088a")
 	)
 	(label "Q1_BASE"
-		(at 241.3 133.35 0)
+		(at 233.68 158.75 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4582,7 +4327,7 @@
 		(uuid "6ab75a3c-89e6-53ac-bd60-8f4e7dc37b75")
 	)
 	(label "+HV_CH"
-		(at 203.2 55.88 0)
+		(at 195.58 81.28 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4593,7 +4338,7 @@
 		(uuid "762478f0-e110-5722-8881-540ae592817d")
 	)
 	(label "PUMP_V-"
-		(at 210.82 119.38 180)
+		(at 203.2 144.78 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4604,7 +4349,7 @@
 		(uuid "791163ab-a55f-5dbd-bc08-44c5fb47354a")
 	)
 	(label "PUMP_V-"
-		(at 48.26 119.38 180)
+		(at 40.64 144.78 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4615,7 +4360,7 @@
 		(uuid "7eb493da-6c34-5bac-addb-dc94ff165f1c")
 	)
 	(label "I_SENSE"
-		(at 109.22 124.46 180)
+		(at 101.6 149.86 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4626,7 +4371,7 @@
 		(uuid "821c5f05-06d0-5044-8b2a-f5584cbcba55")
 	)
 	(label "PUMP_OUT"
-		(at 210.82 106.68 180)
+		(at 203.2 132.08 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4637,7 +4382,7 @@
 		(uuid "8ce24ad1-dc6d-5c49-b92d-c0618400980e")
 	)
 	(label "PUMP_V-"
-		(at 157.48 137.16 0)
+		(at 149.86 162.56 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4648,7 +4393,7 @@
 		(uuid "940f87f2-c0af-568c-b9c9-f0c7c2e0153e")
 	)
 	(label "BIAS_R1_R2"
-		(at 226.06 68.58 180)
+		(at 218.44 93.98 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4659,7 +4404,7 @@
 		(uuid "ac3646a1-b430-52a0-92b1-10eeafa574a0")
 	)
 	(label "PUMP_V+"
-		(at 48.26 83.82 180)
+		(at 40.64 109.22 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4670,7 +4415,7 @@
 		(uuid "b2e422d5-b60d-53ce-9114-ebc1336ba387")
 	)
 	(label "BENCH_BIAS_P"
-		(at 281.94 71.12 180)
+		(at 274.32 96.52 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4681,7 +4426,7 @@
 		(uuid "ca524687-79c3-5c52-9f0d-6973fef24568")
 	)
 	(label "BENCH_BIAS_N"
-		(at 281.94 142.24 180)
+		(at 274.32 167.64 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4692,7 +4437,7 @@
 		(uuid "cfece413-d52f-5656-8162-c82cdcab93d2")
 	)
 	(label "Q2_BASE"
-		(at 241.3 80.01 0)
+		(at 233.68 105.41 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4704,7 +4449,7 @@
 	)
 	(hierarchical_label "DAC_BUF"
 		(shape input)
-		(at 71.12 99.06 180)
+		(at 63.5 124.46 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4716,7 +4461,7 @@
 	)
 	(hierarchical_label "I_SENSE"
 		(shape output)
-		(at 379.73 66.04 0)
+		(at 372.11 91.44 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4728,7 +4473,7 @@
 	)
 	(hierarchical_label "I_MON"
 		(shape output)
-		(at 379.73 124.46 0)
+		(at 372.11 149.86 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4741,7 +4486,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 207.01 55.88 0)
+		(at 199.39 81.28 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4751,7 +4496,7 @@
 		)
 		(uuid "99159287-db32-44c4-ad2b-8b06d7df3a05")
 		(property "Netclass" "HV_POS"
-			(at 207.91 52.4 0)
+			(at 200.29 77.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4767,7 +4512,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 207.01 162.56 0)
+		(at 199.39 187.96 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -4777,7 +4522,7 @@
 		)
 		(uuid "eeac411f-e093-4a84-b489-c272f5262eb3")
 		(property "Netclass" "HV_NEG"
-			(at 207.91 166 0)
+			(at 200.29 191.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4792,7 +4537,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 195.58 55.88 90)
+		(at 187.96 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4802,7 +4547,7 @@
 		(dnp no)
 		(uuid "01ea227b-a4d9-5ce0-a377-1437c9932783")
 		(property "Reference" "R150"
-			(at 195.58 53.594 90)
+			(at 187.96 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4813,7 +4558,7 @@
 			)
 		)
 		(property "Value" "0R 1206"
-			(at 195.58 58.801 90)
+			(at 187.96 84.201 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4824,7 +4569,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4836,7 +4581,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4848,7 +4593,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4860,7 +4605,7 @@
 			)
 		)
 		(property "MPN" "1206W4F0000T5E"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4872,7 +4617,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4884,7 +4629,7 @@
 			)
 		)
 		(property "LCSC" "C17888"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4896,7 +4641,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4908,7 +4653,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4920,7 +4665,7 @@
 			)
 		)
 		(property "Sim.Params" "r=0"
-			(at 195.58 55.88 0)
+			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4960,7 +4705,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:PWR_FLAG")
-		(at 78.74 119.38 180)
+		(at 71.12 144.78 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4970,7 +4715,7 @@
 		(dnp no)
 		(uuid "03181cea-1636-571e-99cc-c06157b17bae")
 		(property "Reference" "#FLG1010"
-			(at 78.74 119.38 0)
+			(at 71.12 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4982,7 +4727,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 78.74 124.206 0)
+			(at 71.12 149.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4993,7 +4738,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 119.38 0)
+			(at 71.12 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5005,7 +4750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 119.38 0)
+			(at 71.12 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,7 +4762,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 78.74 119.38 0)
+			(at 71.12 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5053,7 +4798,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 195.58 162.56 270)
+		(at 187.96 187.96 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5063,7 +4808,7 @@
 		(dnp no)
 		(uuid "17da9d8b-1043-55bb-ae94-2e6ead3cef00")
 		(property "Reference" "R151"
-			(at 195.58 160.274 90)
+			(at 187.96 185.674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5074,7 +4819,7 @@
 			)
 		)
 		(property "Value" "0R 1206"
-			(at 195.58 165.481 90)
+			(at 187.96 190.881 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5085,7 +4830,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,7 +4842,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,7 +4854,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +4866,7 @@
 			)
 		)
 		(property "MPN" "1206W4F0000T5E"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5133,7 +4878,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5145,7 +4890,7 @@
 			)
 		)
 		(property "LCSC" "C17888"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5157,7 +4902,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5169,7 +4914,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5181,7 +4926,7 @@
 			)
 		)
 		(property "Sim.Params" "r=0"
-			(at 195.58 162.56 0)
+			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5221,7 +4966,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 379.73 105.41 0)
+		(at 372.11 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5231,7 +4976,7 @@
 		(dnp no)
 		(uuid "19c388ae-9497-58f0-af6b-1621c4648ff1")
 		(property "Reference" "C150"
-			(at 382.905 104.14 0)
+			(at 375.285 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5243,7 +4988,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 382.905 106.68 0)
+			(at 375.285 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5255,7 +5000,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 379.73 105.41 0)
+			(at 372.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5267,7 +5012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 105.41 0)
+			(at 372.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,7 +5024,7 @@
 			)
 		)
 		(property "Description" "current-sense amplifier +12V supply pin"
-			(at 379.73 105.41 0)
+			(at 372.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5291,7 +5036,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 379.73 105.41 0)
+			(at 372.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5303,7 +5048,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 379.73 105.41 0)
+			(at 372.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5315,7 +5060,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 379.73 105.41 0)
+			(at 372.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5327,7 +5072,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 379.73 105.41 0)
+			(at 372.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5367,7 +5112,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 364.49 66.04 90)
+		(at 356.87 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5377,7 +5122,7 @@
 		(dnp no)
 		(uuid "1b3e21e5-09a9-5f6b-9a18-5754389b50b1")
 		(property "Reference" "R124"
-			(at 364.49 63.754 90)
+			(at 356.87 89.154 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5388,7 +5133,7 @@
 			)
 		)
 		(property "Value" "1.00k 0.1% 25ppm 0805"
-			(at 364.49 68.961 90)
+			(at 356.87 94.361 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5399,7 +5144,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0805_2012Metric"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5411,7 +5156,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5423,7 +5168,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5435,7 +5180,7 @@
 			)
 		)
 		(property "Note" "sets the transconductance (1 mA/V)"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5447,7 +5192,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5459,7 +5204,7 @@
 			)
 		)
 		(property "Sim.Params" "r=1000"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5471,7 +5216,7 @@
 			)
 		)
 		(property "MPN" "RT0805BRD071KL"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5483,7 +5228,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5495,7 +5240,7 @@
 			)
 		)
 		(property "LCSC" "C110774"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5507,7 +5252,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 364.49 66.04 0)
+			(at 356.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5547,7 +5292,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 304.8 68.58 0)
+		(at 297.18 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5557,7 +5302,7 @@
 		(dnp no)
 		(uuid "20da249f-75f8-5a9a-a962-eb9c65a011c2")
 		(property "Reference" "#PWR1202"
-			(at 304.8 68.58 0)
+			(at 297.18 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,7 +5314,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 304.8 73.406 0)
+			(at 297.18 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5580,7 +5325,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 68.58 0)
+			(at 297.18 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5592,7 +5337,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 68.58 0)
+			(at 297.18 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5604,7 +5349,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 304.8 68.58 0)
+			(at 297.18 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5640,7 +5385,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 304.8 175.26 0)
+		(at 297.18 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5650,7 +5395,7 @@
 		(dnp no)
 		(uuid "2725866e-1579-5c05-a55f-19a8d440c204")
 		(property "Reference" "#PWR1203"
-			(at 304.8 175.26 0)
+			(at 297.18 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5662,7 +5407,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 304.8 180.086 0)
+			(at 297.18 205.486 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5673,7 +5418,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 175.26 0)
+			(at 297.18 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5685,7 +5430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 175.26 0)
+			(at 297.18 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5697,7 +5442,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 304.8 175.26 0)
+			(at 297.18 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5733,7 +5478,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 281.94 137.16 180)
+		(at 274.32 162.56 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5743,7 +5488,7 @@
 		(dnp no)
 		(uuid "34b45ae5-b458-5967-bbb3-0beda973c618")
 		(property "Reference" "RB102"
-			(at 284.48 135.89 0)
+			(at 276.86 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5755,7 +5500,7 @@
 			)
 		)
 		(property "Value" "41.2k 1% 200V 1206"
-			(at 284.48 138.43 0)
+			(at 276.86 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5767,7 +5512,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5779,7 +5524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5791,7 +5536,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5803,7 +5548,7 @@
 			)
 		)
 		(property "Note" "bench bias: parallels R22+R23"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5815,7 +5560,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5827,7 +5572,7 @@
 			)
 		)
 		(property "Sim.Params" "r=41200"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5839,7 +5584,7 @@
 			)
 		)
 		(property "MPN" "1206W4F4122T5E"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +5596,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5863,7 +5608,7 @@
 			)
 		)
 		(property "LCSC" "C247267"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5875,7 +5620,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 281.94 137.16 0)
+			(at 274.32 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5915,7 +5660,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 304.8 168.91 180)
+		(at 297.18 194.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5925,7 +5670,7 @@
 		(dnp no)
 		(uuid "3fba3bc5-6d85-5ea0-a3fa-d8fe43062bd6")
 		(property "Reference" "C149"
-			(at 307.34 167.64 0)
+			(at 299.72 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5937,7 +5682,7 @@
 			)
 		)
 		(property "Value" "100n X7R 250V 1206"
-			(at 307.34 170.18 0)
+			(at 299.72 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5949,7 +5694,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_1206_3216Metric"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5961,7 +5706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5973,7 +5718,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5985,7 +5730,7 @@
 			)
 		)
 		(property "MPN" "TCC1206X7R104M251FT"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5997,7 +5742,7 @@
 			)
 		)
 		(property "Manufacturer" "CCTC"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6009,7 +5754,7 @@
 			)
 		)
 		(property "LCSC" "C282822"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6021,7 +5766,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6033,7 +5778,7 @@
 			)
 		)
 		(property "Note" "-HV local decoupling at the Q2 collector tab, one per channel on shared rails; 4-ch revamp 2026-11-24"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6045,7 +5790,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6057,7 +5802,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 304.8 168.91 0)
+			(at 297.18 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6097,7 +5842,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:BAS16")
-		(at 226.06 99.06 90)
+		(at 218.44 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -6107,7 +5852,7 @@
 		(dnp no)
 		(uuid "42cd95f8-4178-53ff-8a6a-3a214e811159")
 		(property "Reference" "D106"
-			(at 228.6 97.79 90)
+			(at 220.98 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6119,7 +5864,7 @@
 			)
 		)
 		(property "Value" "BAS16"
-			(at 228.6 100.33 90)
+			(at 220.98 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6131,7 +5876,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOT-23"
-			(at 226.06 99.06 0)
+			(at 218.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6143,7 +5888,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAS16.pdf"
-			(at 226.06 99.06 0)
+			(at 218.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6155,7 +5900,7 @@
 			)
 		)
 		(property "Description" "BAS16"
-			(at 226.06 99.06 0)
+			(at 218.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6167,7 +5912,7 @@
 			)
 		)
 		(property "MPN" "BAS16"
-			(at 226.06 99.06 0)
+			(at 218.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6179,7 +5924,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng (R+O)"
-			(at 226.06 99.06 0)
+			(at 218.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6191,7 +5936,7 @@
 			)
 		)
 		(property "LCSC" "C7502724"
-			(at 226.06 99.06 0)
+			(at 218.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6203,7 +5948,7 @@
 			)
 		)
 		(property "JLC" "Preferred"
-			(at 226.06 99.06 0)
+			(at 218.44 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6246,7 +5991,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 40.64 154.94 0)
+		(at 33.02 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6256,7 +6001,7 @@
 		(dnp no)
 		(uuid "4a3d0239-bb49-5323-aa99-74cead265b28")
 		(property "Reference" "#PWR1201"
-			(at 40.64 154.94 0)
+			(at 33.02 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6268,7 +6013,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 40.64 159.766 0)
+			(at 33.02 185.166 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6279,7 +6024,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 154.94 0)
+			(at 33.02 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6291,7 +6036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 154.94 0)
+			(at 33.02 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6303,7 +6048,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 40.64 154.94 0)
+			(at 33.02 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6339,7 +6084,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:BZX84C6V2")
-		(at 269.24 106.68 270)
+		(at 261.62 132.08 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -6349,7 +6094,7 @@
 		(dnp no)
 		(uuid "4d583f5b-bdd1-474c-b696-1077ab08c667")
 		(property "Reference" "D108"
-			(at 271.78 105.41 90)
+			(at 264.16 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6361,7 +6106,7 @@
 			)
 		)
 		(property "Value" "BZX84C36"
-			(at 271.78 107.95 90)
+			(at 264.16 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6373,7 +6118,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOT-23"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6385,7 +6130,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds18001.pdf"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6397,7 +6142,7 @@
 			)
 		)
 		(property "Description" "BZX84C36"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6409,7 +6154,7 @@
 			)
 		)
 		(property "MPN" "BZX84C36LT1G"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6421,7 +6166,7 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6433,7 +6178,7 @@
 			)
 		)
 		(property "LCSC" "C235982"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6445,7 +6190,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6457,7 +6202,7 @@
 			)
 		)
 		(property "Note" "clamps Q2_BASE - Q1_BASE at ~36 V so U10/U11 stay below 40 V if JP2/JP3 are left closed above +/-50 V (review M5); off in normal use (<= 31 V at +/-110 V)"
-			(at 269.24 106.68 0)
+			(at 261.62 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6500,7 +6245,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 149.86 127 0)
+		(at 142.24 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6510,7 +6255,7 @@
 		(dnp no)
 		(uuid "5af7704a-0a6d-55c1-8cc7-e1cae6017460")
 		(property "Reference" "C147"
-			(at 152.4 125.73 0)
+			(at 144.78 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6522,7 +6267,7 @@
 			)
 		)
 		(property "Value" "100n X7R 250V 1206"
-			(at 152.4 128.27 0)
+			(at 144.78 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6534,7 +6279,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_1206_3216Metric"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6546,7 +6291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6558,7 +6303,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6570,7 +6315,7 @@
 			)
 		)
 		(property "MPN" "TCC1206X7R104M251FT"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6582,7 +6327,7 @@
 			)
 		)
 		(property "Manufacturer" "CCTC"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6594,7 +6339,7 @@
 			)
 		)
 		(property "LCSC" "C282822"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6606,7 +6351,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6618,7 +6363,7 @@
 			)
 		)
 		(property "Note" "floating-supply decoupling at U11 pins 5 / 2 (C28 does U10); 4-ch revamp 2026-11-24"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6630,7 +6375,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6642,7 +6387,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 149.86 127 0)
+			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6682,7 +6427,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:INA149")
-		(at 91.44 101.6 0)
+		(at 83.82 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6692,7 +6437,7 @@
 		(dnp no)
 		(uuid "631abe86-d9ba-5d33-a990-3503ec85f70c")
 		(property "Reference" "U110"
-			(at 96.52 88.9 0)
+			(at 88.9 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6704,7 +6449,7 @@
 			)
 		)
 		(property "Value" "INA149"
-			(at 101.6 91.44 0)
+			(at 93.98 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6716,7 +6461,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6728,7 +6473,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina149.pdf"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6740,7 +6485,7 @@
 			)
 		)
 		(property "Description" "INA149AIDR"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6752,7 +6497,7 @@
 			)
 		)
 		(property "MPN" "INA149AIDR"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6764,7 +6509,7 @@
 			)
 		)
 		(property "Manufacturer" "TI"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6776,7 +6521,7 @@
 			)
 		)
 		(property "LCSC" "C183089"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6788,7 +6533,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6800,7 +6545,7 @@
 			)
 		)
 		(property "Alternate" "INA149AID (tube) C1346122"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6812,7 +6557,7 @@
 			)
 		)
 		(property "Note" "Howland pump: V(PUMP_OUT) - V(I_SENSE) = V(DAC_BUF)"
-			(at 91.44 101.6 0)
+			(at 83.82 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6870,7 +6615,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 373.38 66.04 0)
+		(at 365.76 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6880,7 +6625,7 @@
 		(dnp yes)
 		(uuid "6501c01e-ea16-51a9-8c64-1c6ce5aa9d2a")
 		(property "Reference" "TP126"
-			(at 374.65 60.325 0)
+			(at 367.03 85.725 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6892,7 +6637,7 @@
 			)
 		)
 		(property "Value" "I_SENSE"
-			(at 374.65 62.865 0)
+			(at 367.03 88.265 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6904,7 +6649,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 373.38 66.04 0)
+			(at 365.76 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6916,7 +6661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 66.04 0)
+			(at 365.76 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6928,7 +6673,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm (HV node, never clip ground here)"
-			(at 373.38 66.04 0)
+			(at 365.76 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6940,7 +6685,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 373.38 66.04 0)
+			(at 365.76 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6977,7 +6722,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 55.88 101.6 0)
+		(at 48.26 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6987,7 +6732,7 @@
 		(dnp no)
 		(uuid "6a5480e2-72a5-5b1b-ba8a-901336308eab")
 		(property "Reference" "C128"
-			(at 52.705 100.33 0)
+			(at 45.085 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6999,7 +6744,7 @@
 			)
 		)
 		(property "Value" "100n X7R 250V 1206"
-			(at 52.705 102.87 0)
+			(at 45.085 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7011,7 +6756,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_1206_3216Metric"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7023,7 +6768,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7035,7 +6780,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7047,7 +6792,7 @@
 			)
 		)
 		(property "MPN" "TCC1206X7R104M251FT"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7059,7 +6804,7 @@
 			)
 		)
 		(property "Manufacturer" "CCTC"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7071,7 +6816,7 @@
 			)
 		)
 		(property "LCSC" "C282822"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7083,7 +6828,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7095,7 +6840,7 @@
 			)
 		)
 		(property "Note" "floating-supply decoupling at U10/U11; 250 V part as C29 (review 2026-11-15 S3)"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7107,7 +6852,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7119,7 +6864,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 55.88 101.6 0)
+			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7159,7 +6904,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 379.73 154.94 0)
+		(at 372.11 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7169,7 +6914,7 @@
 		(dnp no)
 		(uuid "6fa9ae9a-49a7-52c9-9daa-c849769afe06")
 		(property "Reference" "#PWR19013"
-			(at 379.73 154.94 0)
+			(at 372.11 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7181,7 +6926,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 379.73 159.24 0)
+			(at 372.11 184.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7192,7 +6937,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 379.73 154.94 0)
+			(at 372.11 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7204,7 +6949,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 154.94 0)
+			(at 372.11 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7216,7 +6961,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 379.73 154.94 0)
+			(at 372.11 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7253,7 +6998,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 226.06 63.5 0)
+		(at 218.44 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7263,7 +7008,7 @@
 		(dnp no)
 		(uuid "72b9d598-ae06-5746-99f8-085ba2c24471")
 		(property "Reference" "R118"
-			(at 228.6 62.23 0)
+			(at 220.98 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7275,7 +7020,7 @@
 			)
 		)
 		(property "Value" "44.2k 1% 200V 1206"
-			(at 228.6 64.77 0)
+			(at 220.98 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7287,7 +7032,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7299,7 +7044,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7311,7 +7056,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7323,7 +7068,7 @@
 			)
 		)
 		(property "MPN" "CL1206FN44K2PS"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7335,7 +7080,7 @@
 			)
 		)
 		(property "Manufacturer" "CHANGLONG"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7347,7 +7092,7 @@
 			)
 		)
 		(property "LCSC" "C53284084"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7359,7 +7104,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7371,7 +7116,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7383,7 +7128,7 @@
 			)
 		)
 		(property "Sim.Params" "r=44200"
-			(at 226.06 63.5 0)
+			(at 218.44 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7423,7 +7168,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 63.5 83.82 0)
+		(at 55.88 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7433,7 +7178,7 @@
 		(dnp yes)
 		(uuid "752388db-52a0-5f3d-8b66-01be8fd5fb63")
 		(property "Reference" "TP122"
-			(at 64.77 78.105 0)
+			(at 57.15 103.505 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7445,7 +7190,7 @@
 			)
 		)
 		(property "Value" "PUMP_V+"
-			(at 64.77 80.645 0)
+			(at 57.15 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7457,7 +7202,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 83.82 0)
+			(at 55.88 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7469,7 +7214,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 83.82 0)
+			(at 55.88 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7481,7 +7226,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm (HV node, never clip ground here)"
-			(at 63.5 83.82 0)
+			(at 55.88 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7493,7 +7238,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 63.5 83.82 0)
+			(at 55.88 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7530,7 +7275,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:-12V")
-		(at 359.41 149.86 180)
+		(at 351.79 175.26 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7540,7 +7285,7 @@
 		(dnp no)
 		(uuid "79f6e9aa-c7a7-53e9-bbf9-6671b7e4fb34")
 		(property "Reference" "#PWR19008"
-			(at 359.41 149.86 0)
+			(at 351.79 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7552,7 +7297,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 359.41 154.16 0)
+			(at 351.79 179.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7563,7 +7308,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 359.41 149.86 0)
+			(at 351.79 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7575,7 +7320,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 359.41 149.86 0)
+			(at 351.79 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7587,7 +7332,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 359.41 149.86 0)
+			(at 351.79 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7624,7 +7369,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:MJD350")
-		(at 213.36 132.08 180)
+		(at 205.74 157.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -7634,7 +7379,7 @@
 		(dnp no)
 		(uuid "81770074-35d5-5fcd-b669-38f01d1f24eb")
 		(property "Reference" "Q102"
-			(at 207.01 133.35 0)
+			(at 199.39 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7646,7 +7391,7 @@
 			)
 		)
 		(property "Value" "MJD350"
-			(at 207.01 135.89 0)
+			(at 199.39 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7658,7 +7403,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TO-252-2"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7670,7 +7415,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/part/view/MJD350"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7682,7 +7427,7 @@
 			)
 		)
 		(property "Description" "MJD350 PNP 300 V DPAK"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7694,7 +7439,7 @@
 			)
 		)
 		(property "MPN" "MJD350-13"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7706,7 +7451,7 @@
 			)
 		)
 		(property "Manufacturer" "DIODES"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7718,7 +7463,7 @@
 			)
 		)
 		(property "LCSC" "C460225"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7730,7 +7475,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7742,7 +7487,7 @@
 			)
 		)
 		(property "Note" "BOTTOM device = PNP; collector pour >= 300 mm^2"
-			(at 213.36 132.08 0)
+			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7785,7 +7530,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 226.06 139.7 0)
+		(at 218.44 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7795,7 +7540,7 @@
 		(dnp no)
 		(uuid "94d355f1-33d6-54ad-a147-412fce02a00d")
 		(property "Reference" "R122"
-			(at 228.6 138.43 0)
+			(at 220.98 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7807,7 +7552,7 @@
 			)
 		)
 		(property "Value" "44.2k 1% 200V 1206"
-			(at 228.6 140.97 0)
+			(at 220.98 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7819,7 +7564,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7831,7 +7576,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7843,7 +7588,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7855,7 +7600,7 @@
 			)
 		)
 		(property "MPN" "CL1206FN44K2PS"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7867,7 +7612,7 @@
 			)
 		)
 		(property "Manufacturer" "CHANGLONG"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7879,7 +7624,7 @@
 			)
 		)
 		(property "LCSC" "C53284084"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7891,7 +7636,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7903,7 +7648,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7915,7 +7660,7 @@
 			)
 		)
 		(property "Sim.Params" "r=44200"
-			(at 226.06 139.7 0)
+			(at 218.44 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7955,7 +7700,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 226.06 88.9 0)
+		(at 218.44 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7965,7 +7710,7 @@
 		(dnp no)
 		(uuid "96c6752f-bb81-58c3-bba7-d9219f588638")
 		(property "Reference" "R120"
-			(at 228.6 87.63 0)
+			(at 220.98 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7977,7 +7722,7 @@
 			)
 		)
 		(property "Value" "14.3k 1% 0805"
-			(at 228.6 90.17 0)
+			(at 220.98 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7989,7 +7734,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0805_2012Metric"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8001,7 +7746,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8013,7 +7758,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +7770,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1432T5E"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8037,7 +7782,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8049,7 +7794,7 @@
 			)
 		)
 		(property "LCSC" "C17456"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8061,7 +7806,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8073,7 +7818,7 @@
 			)
 		)
 		(property "Note" "D-05; 0805 for power: up to ~1.95 mA x 14.3k = 28 V, 54 mW (110 V rail, output at -90 V)"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8085,7 +7830,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8097,7 +7842,7 @@
 			)
 		)
 		(property "Sim.Params" "r=14300"
-			(at 226.06 88.9 0)
+			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8137,7 +7882,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 226.06 149.86 0)
+		(at 218.44 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8147,7 +7892,7 @@
 		(dnp no)
 		(uuid "9ef4905d-2bb2-5daa-8831-f8f49db1911e")
 		(property "Reference" "R123"
-			(at 228.6 148.59 0)
+			(at 220.98 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8159,7 +7904,7 @@
 			)
 		)
 		(property "Value" "44.2k 1% 200V 1206"
-			(at 228.6 151.13 0)
+			(at 220.98 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8171,7 +7916,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8183,7 +7928,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8195,7 +7940,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8207,7 +7952,7 @@
 			)
 		)
 		(property "MPN" "CL1206FN44K2PS"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8219,7 +7964,7 @@
 			)
 		)
 		(property "Manufacturer" "CHANGLONG"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8231,7 +7976,7 @@
 			)
 		)
 		(property "LCSC" "C53284084"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8243,7 +7988,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8255,7 +8000,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8267,7 +8012,7 @@
 			)
 		)
 		(property "Sim.Params" "r=44200"
-			(at 226.06 149.86 0)
+			(at 218.44 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8307,7 +8052,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:BAS16")
-		(at 226.06 114.3 90)
+		(at 218.44 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -8317,7 +8062,7 @@
 		(dnp no)
 		(uuid "a395212f-349c-5295-9de3-7e438c58405e")
 		(property "Reference" "D107"
-			(at 228.6 113.03 90)
+			(at 220.98 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8329,7 +8074,7 @@
 			)
 		)
 		(property "Value" "BAS16"
-			(at 228.6 115.57 90)
+			(at 220.98 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8341,7 +8086,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOT-23"
-			(at 226.06 114.3 0)
+			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8353,7 +8098,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BAS16.pdf"
-			(at 226.06 114.3 0)
+			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8365,7 +8110,7 @@
 			)
 		)
 		(property "Description" "BAS16"
-			(at 226.06 114.3 0)
+			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8377,7 +8122,7 @@
 			)
 		)
 		(property "MPN" "BAS16"
-			(at 226.06 114.3 0)
+			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8389,7 +8134,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng (R+O)"
-			(at 226.06 114.3 0)
+			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8401,7 +8146,7 @@
 			)
 		)
 		(property "LCSC" "C7502724"
-			(at 226.06 114.3 0)
+			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8413,7 +8158,7 @@
 			)
 		)
 		(property "JLC" "Preferred"
-			(at 226.06 114.3 0)
+			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8456,7 +8201,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+HV")
-		(at 187.96 53.34 0)
+		(at 180.34 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8466,7 +8211,7 @@
 		(dnp no)
 		(uuid "a83c234c-0113-5401-b606-5a3410f5e7cd")
 		(property "Reference" "#PWR1105"
-			(at 187.96 53.34 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8478,7 +8223,7 @@
 			)
 		)
 		(property "Value" "+HV"
-			(at 187.96 49.53 0)
+			(at 180.34 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8489,7 +8234,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 53.34 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8501,7 +8246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 53.34 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8513,7 +8258,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 53.34 0)
+			(at 180.34 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8549,7 +8294,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:OPA192")
-		(at 127 127 0)
+		(at 119.38 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8559,7 +8304,7 @@
 		(dnp no)
 		(uuid "baf910ce-6d66-57f9-a647-fe6f69cdcf1d")
 		(property "Reference" "U111"
-			(at 129.54 116.84 0)
+			(at 121.92 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8571,7 +8316,7 @@
 			)
 		)
 		(property "Value" "OPA197"
-			(at 129.54 119.38 0)
+			(at 121.92 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8583,7 +8328,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOT-23-5"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8595,7 +8340,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa197.pdf"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8607,7 +8352,7 @@
 			)
 		)
 		(property "Description" "OPA197IDBVR"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,7 +8364,7 @@
 			)
 		)
 		(property "MPN" "OPA197IDBVR"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8631,7 +8376,7 @@
 			)
 		)
 		(property "Manufacturer" "TI"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8643,7 +8388,7 @@
 			)
 		)
 		(property "LCSC" "C221351"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8655,7 +8400,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8667,7 +8412,7 @@
 			)
 		)
 		(property "Note" "buffers I_SENSE back to the INA149 REF pins (D-05)"
-			(at 127 127 0)
+			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8716,7 +8461,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 367.03 139.7 0)
+		(at 359.41 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8726,7 +8471,7 @@
 		(dnp no)
 		(uuid "bc06ed0f-1d96-5e89-98a6-1102a59e8402")
 		(property "Reference" "#PWR19011"
-			(at 367.03 139.7 0)
+			(at 359.41 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +8483,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 367.03 144 0)
+			(at 359.41 169.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8749,7 +8494,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 367.03 139.7 0)
+			(at 359.41 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8761,7 +8506,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 367.03 139.7 0)
+			(at 359.41 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8773,7 +8518,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 367.03 139.7 0)
+			(at 359.41 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8810,7 +8555,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 304.8 62.23 0)
+		(at 297.18 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8820,7 +8565,7 @@
 		(dnp no)
 		(uuid "be7e3a88-edd3-59a1-9697-ff59282a31bc")
 		(property "Reference" "C148"
-			(at 307.34 60.96 0)
+			(at 299.72 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8832,7 +8577,7 @@
 			)
 		)
 		(property "Value" "100n X7R 250V 1206"
-			(at 307.34 63.5 0)
+			(at 299.72 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8844,7 +8589,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_1206_3216Metric"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8856,7 +8601,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8868,7 +8613,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8880,7 +8625,7 @@
 			)
 		)
 		(property "MPN" "TCC1206X7R104M251FT"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8892,7 +8637,7 @@
 			)
 		)
 		(property "Manufacturer" "CCTC"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8904,7 +8649,7 @@
 			)
 		)
 		(property "LCSC" "C282822"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8916,7 +8661,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8928,7 +8673,7 @@
 			)
 		)
 		(property "Note" "+HV local decoupling at the Q1 collector tab, one per channel on shared rails; 4-ch revamp 2026-11-24"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8940,7 +8685,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8952,7 +8697,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 304.8 62.23 0)
+			(at 297.18 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8992,7 +8737,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 226.06 73.66 0)
+		(at 218.44 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9002,7 +8747,7 @@
 		(dnp no)
 		(uuid "c222ca90-dd66-5122-9f7c-5a5ce6edfa8e")
 		(property "Reference" "R119"
-			(at 228.6 72.39 0)
+			(at 220.98 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9014,7 +8759,7 @@
 			)
 		)
 		(property "Value" "44.2k 1% 200V 1206"
-			(at 228.6 74.93 0)
+			(at 220.98 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9026,7 +8771,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9038,7 +8783,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9050,7 +8795,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,7 +8807,7 @@
 			)
 		)
 		(property "MPN" "CL1206FN44K2PS"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9074,7 +8819,7 @@
 			)
 		)
 		(property "Manufacturer" "CHANGLONG"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +8831,7 @@
 			)
 		)
 		(property "LCSC" "C53284084"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9098,7 +8843,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9110,7 +8855,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9122,7 +8867,7 @@
 			)
 		)
 		(property "Sim.Params" "r=44200"
-			(at 226.06 73.66 0)
+			(at 218.44 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9162,7 +8907,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Jumper")
-		(at 281.94 64.77 270)
+		(at 274.32 90.17 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9172,7 +8917,7 @@
 		(dnp yes)
 		(uuid "c3d5bc59-2630-5211-b4ca-cf41b1cb4159")
 		(property "Reference" "JP102"
-			(at 284.48 63.5 90)
+			(at 276.86 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9184,7 +8929,7 @@
 			)
 		)
 		(property "Value" "2x1P post 5.08"
-			(at 284.48 66.04 90)
+			(at 276.86 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9196,7 +8941,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:PinPost_2x1Pin_P5.08mm_Vertical"
-			(at 281.94 64.77 0)
+			(at 274.32 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9208,7 +8953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 64.77 0)
+			(at 274.32 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9220,7 +8965,7 @@
 			)
 		)
 		(property "Description" "two 1-pin 2.54 mm header posts, 5.08 mm apart; link with a female-female jumper wire"
-			(at 281.94 64.77 0)
+			(at 274.32 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9232,7 +8977,7 @@
 			)
 		)
 		(property "Note" "BENCH: close together with JP3 only at rails <= +/-50 V (bench uses +/-30 V); open at +/-100 V. See MISC NOTE M1"
-			(at 281.94 64.77 0)
+			(at 274.32 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9272,7 +9017,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Jumper")
-		(at 281.94 148.59 270)
+		(at 274.32 173.99 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9282,7 +9027,7 @@
 		(dnp yes)
 		(uuid "c67b0a55-d76c-4c78-ae14-d3cd1787be3e")
 		(property "Reference" "JP103"
-			(at 284.48 147.32 90)
+			(at 276.86 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9294,7 +9039,7 @@
 			)
 		)
 		(property "Value" "2x1P post 5.08"
-			(at 284.48 149.86 90)
+			(at 276.86 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9306,7 +9051,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:PinPost_2x1Pin_P5.08mm_Vertical"
-			(at 281.94 148.59 0)
+			(at 274.32 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9318,7 +9063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 148.59 0)
+			(at 274.32 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9330,7 +9075,7 @@
 			)
 		)
 		(property "Description" "two 1-pin 2.54 mm header posts, 5.08 mm apart; link with a female-female jumper wire"
-			(at 281.94 148.59 0)
+			(at 274.32 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9342,7 +9087,7 @@
 			)
 		)
 		(property "Note" "BENCH: close together with JP2 only at rails <= +/-50 V (bench uses +/-30 V); open at +/-100 V. See MISC NOTE M1"
-			(at 281.94 148.59 0)
+			(at 274.32 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9382,7 +9127,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:PWR_FLAG")
-		(at 78.74 83.82 0)
+		(at 71.12 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9392,7 +9137,7 @@
 		(dnp no)
 		(uuid "c8fb303c-8c2b-59ea-9211-a2ca0b7f8356")
 		(property "Reference" "#FLG1009"
-			(at 78.74 83.82 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9404,7 +9149,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 78.74 80.01 0)
+			(at 71.12 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9415,7 +9160,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 83.82 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9427,7 +9172,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 83.82 0)
+			(at 71.12 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9439,7 +9184,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 78.74 83.82 0)
+			(at 71.12 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9475,7 +9220,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:MJD340")
-		(at 213.36 81.28 0)
+		(at 205.74 106.68 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9486,7 +9231,7 @@
 		(dnp no)
 		(uuid "cc610f23-a416-5f6f-aa6a-86d674c11af2")
 		(property "Reference" "Q101"
-			(at 207.01 77.47 0)
+			(at 199.39 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9498,7 +9243,7 @@
 			)
 		)
 		(property "Value" "MJD340"
-			(at 207.01 80.01 0)
+			(at 199.39 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9510,7 +9255,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TO-252-2"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9522,7 +9267,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/part/view/MJD340"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9534,7 +9279,7 @@
 			)
 		)
 		(property "Description" "MJD340 NPN 300 V DPAK"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9546,7 +9291,7 @@
 			)
 		)
 		(property "MPN" "MJD340-13"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9558,7 +9303,7 @@
 			)
 		)
 		(property "Manufacturer" "DIODES"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9570,7 +9315,7 @@
 			)
 		)
 		(property "LCSC" "C443830"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9582,7 +9327,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9594,7 +9339,7 @@
 			)
 		)
 		(property "Alternate" "MJD340T4G onsemi C140579"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9606,7 +9351,7 @@
 			)
 		)
 		(property "Note" "TOP device = NPN (the S01 BOM had Q1/Q2 swapped); collector pour >= 300 mm^2"
-			(at 213.36 81.28 0)
+			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9649,7 +9394,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 256.54 106.68 0)
+		(at 248.92 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9659,7 +9404,7 @@
 		(dnp no)
 		(uuid "cee9ad1d-1fdd-5776-9760-608f04699645")
 		(property "Reference" "C129"
-			(at 254 105.41 0)
+			(at 246.38 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9671,7 +9416,7 @@
 			)
 		)
 		(property "Value" "100n X7R 250V 1206"
-			(at 254 107.95 0)
+			(at 246.38 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9683,7 +9428,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_1206_3216Metric"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9695,7 +9440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9707,7 +9452,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9719,7 +9464,7 @@
 			)
 		)
 		(property "MPN" "TCC1206X7R104M251FT"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9731,7 +9476,7 @@
 			)
 		)
 		(property "Manufacturer" "CCTC"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9743,7 +9488,7 @@
 			)
 		)
 		(property "LCSC" "C282822"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9755,7 +9500,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9767,7 +9512,7 @@
 			)
 		)
 		(property "Note" "S01 C1 between the driver bases"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9779,7 +9524,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9791,7 +9536,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 256.54 106.68 0)
+			(at 248.92 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9831,7 +9576,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 40.64 152.4 0)
+		(at 33.02 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9841,7 +9586,7 @@
 		(dnp yes)
 		(uuid "d16d4b1f-0ff4-5ebe-95ca-2c696f331c38")
 		(property "Reference" "TP130"
-			(at 41.91 146.685 0)
+			(at 34.29 172.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9853,7 +9598,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 41.91 149.225 0)
+			(at 34.29 174.625 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9865,7 +9610,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 40.64 152.4 0)
+			(at 33.02 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9877,7 +9622,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 152.4 0)
+			(at 33.02 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9889,7 +9634,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm (ISO_GND, scope / DMM ground clip for this channel)"
-			(at 40.64 152.4 0)
+			(at 33.02 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9901,7 +9646,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 40.64 152.4 0)
+			(at 33.02 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9938,7 +9683,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 226.06 124.46 0)
+		(at 218.44 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9948,7 +9693,7 @@
 		(dnp no)
 		(uuid "dab6a2b6-2729-5f84-a129-7d3c655e6ddb")
 		(property "Reference" "R121"
-			(at 228.6 123.19 0)
+			(at 220.98 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9960,7 +9705,7 @@
 			)
 		)
 		(property "Value" "14.3k 1% 0805"
-			(at 228.6 125.73 0)
+			(at 220.98 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9972,7 +9717,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0805_2012Metric"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9984,7 +9729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9996,7 +9741,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10008,7 +9753,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1432T5E"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10020,7 +9765,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10032,7 +9777,7 @@
 			)
 		)
 		(property "LCSC" "C17456"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10044,7 +9789,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10056,7 +9801,7 @@
 			)
 		)
 		(property "Note" "D-05; 0805 for power: up to ~1.95 mA x 14.3k = 28 V, 54 mW (110 V rail, output at -90 V)"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10068,7 +9813,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10080,7 +9825,7 @@
 			)
 		)
 		(property "Sim.Params" "r=14300"
-			(at 226.06 124.46 0)
+			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10120,7 +9865,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+12V")
-		(at 359.41 99.06 0)
+		(at 351.79 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10130,7 +9875,7 @@
 		(dnp no)
 		(uuid "dbc534cd-6c72-54e5-a337-7a1cfd6af065")
 		(property "Reference" "#PWR19007"
-			(at 359.41 99.06 0)
+			(at 351.79 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10142,7 +9887,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 359.41 95.46 0)
+			(at 351.79 120.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10153,7 +9898,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 359.41 99.06 0)
+			(at 351.79 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10165,7 +9910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 359.41 99.06 0)
+			(at 351.79 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10177,7 +9922,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 359.41 99.06 0)
+			(at 351.79 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10214,7 +9959,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 63.5 119.38 0)
+		(at 55.88 144.78 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10225,7 +9970,7 @@
 		(dnp yes)
 		(uuid "dc121d89-7e10-47f9-a5c7-fca8fa42a5d5")
 		(property "Reference" "TP123"
-			(at 64.77 123.825 0)
+			(at 57.15 149.225 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10237,7 +9982,7 @@
 			)
 		)
 		(property "Value" "PUMP_V-"
-			(at 64.77 126.365 0)
+			(at 57.15 151.765 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10249,7 +9994,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 63.5 119.38 0)
+			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10261,7 +10006,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 119.38 0)
+			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10273,7 +10018,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm (HV node, never clip ground here)"
-			(at 63.5 119.38 0)
+			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10285,7 +10030,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 63.5 119.38 0)
+			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10322,7 +10067,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:INA149")
-		(at 364.49 124.46 0)
+		(at 356.87 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10332,7 +10077,7 @@
 		(dnp no)
 		(uuid "def4f6b6-119d-5de1-9f33-1fcc25343542")
 		(property "Reference" "U115"
-			(at 372.11 118.11 0)
+			(at 364.49 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10344,7 +10089,7 @@
 			)
 		)
 		(property "Value" "INA149"
-			(at 372.11 129.54 0)
+			(at 364.49 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10356,7 +10101,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 364.49 124.46 0)
+			(at 356.87 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10368,7 +10113,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina149.pdf"
-			(at 364.49 124.46 0)
+			(at 356.87 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10380,7 +10125,7 @@
 			)
 		)
 		(property "Description" "Channel current sense: high common-mode difference amplifier across R24, 1 V/mA"
-			(at 364.49 124.46 0)
+			(at 356.87 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10392,7 +10137,7 @@
 			)
 		)
 		(property "MPN" "INA149AIDR"
-			(at 364.49 124.46 0)
+			(at 356.87 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10404,7 +10149,7 @@
 			)
 		)
 		(property "LCSC" "C183089"
-			(at 364.49 124.46 0)
+			(at 356.87 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10462,7 +10207,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 76.2 106.68 0)
+		(at 68.58 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10472,7 +10217,7 @@
 		(dnp no)
 		(uuid "e0fba575-ab78-5958-ad33-c162aadcac01")
 		(property "Reference" "#PWR1104"
-			(at 76.2 106.68 0)
+			(at 68.58 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10484,7 +10229,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 76.2 111.506 0)
+			(at 68.58 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10495,7 +10240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 106.68 0)
+			(at 68.58 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10507,7 +10252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 106.68 0)
+			(at 68.58 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10519,7 +10264,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 106.68 0)
+			(at 68.58 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10555,7 +10300,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 379.73 109.22 0)
+		(at 372.11 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10565,7 +10310,7 @@
 		(dnp no)
 		(uuid "e11eabd5-b2e3-52a6-be73-bdef0ad66e84")
 		(property "Reference" "#PWR19009"
-			(at 379.73 109.22 0)
+			(at 372.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10577,7 +10322,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 379.73 113.52 0)
+			(at 372.11 138.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10588,7 +10333,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 379.73 109.22 0)
+			(at 372.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10600,7 +10345,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 109.22 0)
+			(at 372.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10612,7 +10357,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 379.73 109.22 0)
+			(at 372.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10649,7 +10394,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 104.14 142.24 0)
+		(at 96.52 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10659,7 +10404,7 @@
 		(dnp yes)
 		(uuid "e9ea7dee-83b4-4949-84d5-49dc2779b475")
 		(property "Reference" "TP127"
-			(at 105.41 136.525 0)
+			(at 97.79 161.925 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10671,7 +10416,7 @@
 			)
 		)
 		(property "Value" "PUMP_OUT"
-			(at 105.41 139.065 0)
+			(at 97.79 164.465 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10683,7 +10428,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 104.14 142.24 0)
+			(at 96.52 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10695,7 +10440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 142.24 0)
+			(at 96.52 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10707,7 +10452,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm (HV node, never clip ground here)"
-			(at 104.14 142.24 0)
+			(at 96.52 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10719,7 +10464,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 104.14 142.24 0)
+			(at 96.52 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10756,7 +10501,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 281.94 76.2 0)
+		(at 274.32 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10766,7 +10511,7 @@
 		(dnp no)
 		(uuid "f083cdb5-618b-58a2-b907-b41ccab49c92")
 		(property "Reference" "RB101"
-			(at 284.48 74.93 0)
+			(at 276.86 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10778,7 +10523,7 @@
 			)
 		)
 		(property "Value" "41.2k 1% 200V 1206"
-			(at 284.48 77.47 0)
+			(at 276.86 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10790,7 +10535,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_1206_3216Metric"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10802,7 +10547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10814,7 +10559,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10826,7 +10571,7 @@
 			)
 		)
 		(property "Note" "bench bias: parallels R18+R19 so the string passes ~0.3 mA at +/-15..30 V"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10838,7 +10583,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10850,7 +10595,7 @@
 			)
 		)
 		(property "Sim.Params" "r=41200"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10862,7 +10607,7 @@
 			)
 		)
 		(property "MPN" "1206W4F4122T5E"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10874,7 +10619,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10886,7 +10631,7 @@
 			)
 		)
 		(property "LCSC" "C247267"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10898,7 +10643,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 281.94 76.2 0)
+			(at 274.32 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10938,7 +10683,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 379.73 151.13 0)
+		(at 372.11 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10948,7 +10693,7 @@
 		(dnp no)
 		(uuid "f5019486-f4fa-5ab1-9de7-bb3df596a178")
 		(property "Reference" "C151"
-			(at 382.905 149.86 0)
+			(at 375.285 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10960,7 +10705,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 382.905 152.4 0)
+			(at 375.285 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10972,7 +10717,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 379.73 151.13 0)
+			(at 372.11 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10984,7 +10729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 151.13 0)
+			(at 372.11 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10996,7 +10741,7 @@
 			)
 		)
 		(property "Description" "current-sense amplifier -12V supply pin"
-			(at 379.73 151.13 0)
+			(at 372.11 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11008,7 +10753,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 379.73 151.13 0)
+			(at 372.11 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11020,7 +10765,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 379.73 151.13 0)
+			(at 372.11 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11032,7 +10777,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 379.73 151.13 0)
+			(at 372.11 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11044,7 +10789,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 379.73 151.13 0)
+			(at 372.11 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11084,7 +10829,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 355.6 66.04 0)
+		(at 347.98 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11094,7 +10839,7 @@
 		(dnp yes)
 		(uuid "f67dd419-bbe9-5881-be98-9a3349799f2e")
 		(property "Reference" "TP125"
-			(at 354.33 59.055 0)
+			(at 346.71 84.455 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11106,7 +10851,7 @@
 			)
 		)
 		(property "Value" "PUMP_OUT"
-			(at 354.33 61.595 0)
+			(at 346.71 86.995 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11118,7 +10863,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 355.6 66.04 0)
+			(at 347.98 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11130,7 +10875,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 355.6 66.04 0)
+			(at 347.98 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11142,7 +10887,7 @@
 			)
 		)
 		(property "Description" "test pin 1x01 2.54 mm (HV node, never clip ground here)"
-			(at 355.6 66.04 0)
+			(at 347.98 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11154,7 +10899,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 355.6 66.04 0)
+			(at 347.98 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11191,7 +10936,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:-HV")
-		(at 187.96 165.1 180)
+		(at 180.34 190.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11201,7 +10946,7 @@
 		(dnp no)
 		(uuid "fa252bfe-d60e-597c-a4b2-f6135f8bde78")
 		(property "Reference" "#PWR1106"
-			(at 187.96 165.1 0)
+			(at 180.34 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11213,7 +10958,7 @@
 			)
 		)
 		(property "Value" "-HV"
-			(at 187.96 169.926 0)
+			(at 180.34 195.326 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11224,7 +10969,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 165.1 0)
+			(at 180.34 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11236,7 +10981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 165.1 0)
+			(at 180.34 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11248,7 +10993,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 165.1 0)
+			(at 180.34 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
