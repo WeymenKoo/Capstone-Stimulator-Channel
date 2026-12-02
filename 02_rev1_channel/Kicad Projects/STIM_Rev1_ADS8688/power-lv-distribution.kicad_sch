@@ -164,7 +164,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -175,7 +174,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -187,7 +185,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -199,7 +196,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -211,7 +207,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -296,7 +291,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -307,7 +301,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -319,7 +312,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -331,7 +323,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -343,7 +334,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -428,7 +418,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -439,7 +428,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -451,7 +439,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -463,7 +450,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -475,7 +461,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -687,7 +672,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -698,7 +682,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -710,7 +693,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -722,7 +704,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -734,7 +715,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -819,7 +799,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -830,7 +809,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -842,7 +820,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -854,7 +831,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -866,7 +842,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1264,7 +1239,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1275,7 +1249,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1287,7 +1260,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1299,7 +1271,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1311,7 +1282,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1730,7 +1700,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 					(justify left)
@@ -1742,7 +1711,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 					(justify left)
@@ -1755,7 +1723,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1767,7 +1734,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -1779,7 +1745,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2171,7 +2136,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2182,7 +2146,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2194,7 +2157,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2206,7 +2168,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2218,7 +2179,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2910,7 +2870,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2921,7 +2880,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2933,7 +2891,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2945,7 +2902,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -2957,7 +2913,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3126,7 +3081,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3137,7 +3091,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3149,7 +3102,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3161,7 +3113,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3173,7 +3124,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3256,7 +3206,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3267,7 +3216,6 @@
 				(do_not_autoplace no)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3279,7 +3227,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3291,7 +3238,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3303,7 +3249,6 @@
 				(hide yes)
 				(effects
 					(font
-						(face "JetBrains Mono")
 						(size 1.27 1.27)
 					)
 				)
@@ -3373,7 +3318,6 @@
 		(at 138.43 101.6 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 				(color 255 0 0 1)
 			)
@@ -3386,7 +3330,6 @@
 		(at 62.23 48.26 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 2.54 2.54)
 				(thickness 0.508)
 				(bold yes)
@@ -3402,7 +3345,6 @@
 		(at 62.23 154.94 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 2.54 2.54)
 				(thickness 0.508)
 				(bold yes)
@@ -3418,7 +3360,6 @@
 		(at 62.23 114.3 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 2.54 2.54)
 				(thickness 0.508)
 				(bold yes)
@@ -3434,7 +3375,6 @@
 		(at 142.24 57.15 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -3446,7 +3386,6 @@
 		(at 78.74 57.15 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -3458,7 +3397,6 @@
 		(at 180.34 48.26 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 2.54 2.54)
 				(thickness 0.508)
 				(bold yes)
@@ -5363,7 +5301,6 @@
 		(at 167.64 72.39 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify left)
@@ -5386,7 +5323,6 @@
 		(at 115.57 179.07 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify left)
@@ -5420,7 +5356,6 @@
 		(at 167.64 91.44 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify left)
@@ -5995,7 +5930,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6006,7 +5940,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6017,7 +5950,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6028,7 +5960,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6039,7 +5970,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6074,7 +6004,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6085,7 +6014,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6097,7 +6025,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6109,7 +6036,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6120,7 +6046,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6910,7 +6835,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6921,7 +6845,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6933,7 +6856,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6945,7 +6867,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -6956,7 +6877,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7443,7 +7363,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7454,7 +7373,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7466,7 +7384,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7478,7 +7395,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7489,7 +7405,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7524,7 +7439,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7535,7 +7449,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7546,7 +7459,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7557,7 +7469,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7568,7 +7479,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7602,7 +7512,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -7614,7 +7523,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -7627,7 +7535,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7639,7 +7546,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7651,7 +7557,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7663,7 +7568,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7675,7 +7579,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7860,7 +7763,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7871,7 +7773,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7883,7 +7784,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7895,7 +7795,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -7906,7 +7805,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8554,7 +8452,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8565,7 +8462,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8577,7 +8473,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8589,7 +8484,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8600,7 +8494,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8634,7 +8527,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -8646,7 +8538,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -8659,7 +8550,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8671,7 +8561,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8683,7 +8572,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8695,7 +8583,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8730,7 +8617,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8741,7 +8627,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8753,7 +8638,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8765,7 +8649,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8776,7 +8659,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8811,7 +8693,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8822,7 +8703,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8834,7 +8714,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8846,7 +8725,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -8858,7 +8736,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9355,7 +9232,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9366,7 +9242,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9378,7 +9253,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9390,7 +9264,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9402,7 +9275,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9413,7 +9285,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9425,7 +9296,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9437,7 +9307,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9449,7 +9318,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9461,7 +9329,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9473,7 +9340,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9511,7 +9377,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9522,7 +9387,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9534,7 +9398,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9546,7 +9409,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9558,7 +9420,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9985,7 +9846,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -9996,7 +9856,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10007,7 +9866,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10018,7 +9876,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10029,7 +9886,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10063,7 +9919,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10075,7 +9930,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10088,7 +9942,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10100,7 +9953,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10112,7 +9964,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10124,7 +9975,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10696,7 +10546,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10708,7 +10557,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10721,7 +10569,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10733,7 +10580,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10745,7 +10591,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10757,7 +10602,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10769,7 +10613,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10806,7 +10649,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10818,7 +10660,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10831,7 +10672,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10843,7 +10683,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10855,7 +10694,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10867,7 +10705,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -10977,7 +10814,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10989,7 +10825,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -11002,7 +10837,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11014,7 +10848,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11026,7 +10859,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11038,7 +10870,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11072,7 +10903,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -11084,7 +10914,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -11097,7 +10926,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11109,7 +10937,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11121,7 +10948,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11133,7 +10959,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11145,7 +10970,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11157,7 +10981,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11169,7 +10992,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11181,7 +11003,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11193,7 +11014,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11245,7 +11065,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify right)
@@ -11257,7 +11076,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11269,7 +11087,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11280,7 +11097,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11292,7 +11108,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11304,7 +11119,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11316,7 +11130,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11328,7 +11141,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11340,7 +11152,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11352,7 +11163,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11364,7 +11174,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11376,7 +11185,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11489,7 +11297,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -11501,7 +11308,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -11514,7 +11320,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11526,7 +11331,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11538,7 +11342,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)
@@ -11550,7 +11353,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 				)
 			)

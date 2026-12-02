@@ -111,7 +111,6 @@
 		(at 166.37 130.048 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1 1)
 				(thickness 0.32)
 				(bold yes)
@@ -127,7 +126,6 @@
 		(at 229.87 130.048 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1 1)
 				(thickness 0.32)
 				(bold yes)
@@ -253,7 +251,6 @@
 		(at 97.79 130.81 180)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify right)
@@ -265,7 +262,6 @@
 		(at 97.79 158.75 180)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify right)
@@ -277,7 +273,6 @@
 		(at 323.85 113.03 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify left)
@@ -289,7 +284,6 @@
 		(at 323.85 138.43 0)
 		(effects
 			(font
-				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
 			(justify left)
@@ -319,7 +313,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.905 1.905)
 					(thickness 0.381)
 					(bold yes)
@@ -334,7 +327,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1 1)
 				)
 				(justify left top)
@@ -345,7 +337,6 @@
 			(uuid "e20430cb-d7a7-422c-9802-18df274191b0")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
@@ -359,7 +350,6 @@
 			(uuid "02ac65f5-040a-4110-88d1-6b8414f98b8f")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
@@ -373,7 +363,6 @@
 			(uuid "c365a775-192e-5930-8ea1-9ba98cb27c74")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
@@ -422,7 +411,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.905 1.905)
 					(thickness 0.381)
 					(bold yes)
@@ -437,7 +425,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1 1)
 				)
 				(justify left top)
@@ -448,7 +435,6 @@
 			(uuid "a36aae07-49be-4678-95ea-85dc113d86f6")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
@@ -462,7 +448,6 @@
 			(uuid "6227557e-1025-4448-8473-9ff9fe5a633d")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
@@ -511,7 +496,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.905 1.905)
 					(thickness 0.381)
 					(bold yes)
@@ -526,7 +510,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1 1)
 				)
 				(justify left top)
@@ -537,7 +520,6 @@
 			(uuid "17b7393b-d9b7-42dc-9fc8-d432daeed2b1")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
@@ -551,7 +533,6 @@
 			(uuid "391ed2de-f12d-4708-8326-f0d3be7d8f33")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
@@ -565,7 +546,6 @@
 			(uuid "60d7706a-6ca8-435e-8d4e-9b9698a72f27")
 			(effects
 				(font
-					(face "JetBrains Mono")
 					(size 1.27 1.27)
 					(thickness 0.3048)
 					(bold yes)
