@@ -2084,7 +2084,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 196.85) (xy 248.92 196.85)
+			(xy 236.22 196.85) (xy 248.92 196.85)
 		)
 		(stroke
 			(width 0)
@@ -2164,7 +2164,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 113.03) (xy 267.97 113.03)
+			(xy 283.21 113.03) (xy 266.7 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2264,7 +2264,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 123.19) (xy 267.97 123.19)
+			(xy 283.21 123.19) (xy 266.7 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2314,7 +2314,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 196.85) (xy 363.22 196.85)
+			(xy 350.52 196.85) (xy 363.22 196.85)
 		)
 		(stroke
 			(width 0)
@@ -2324,7 +2324,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 196.85) (xy 287.02 196.85)
+			(xy 274.32 196.85) (xy 287.02 196.85)
 		)
 		(stroke
 			(width 0)
@@ -2514,7 +2514,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 128.27) (xy 267.97 128.27)
+			(xy 283.21 128.27) (xy 266.7 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2564,7 +2564,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 196.85) (xy 325.12 196.85)
+			(xy 312.42 196.85) (xy 325.12 196.85)
 		)
 		(stroke
 			(width 0)
@@ -2704,7 +2704,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 118.11) (xy 267.97 118.11)
+			(xy 283.21 118.11) (xy 266.7 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2783,90 +2783,90 @@
 		(uuid "ff54985c-64de-4d3c-bce9-d0f3e3422d32")
 	)
 	(label "ADC_SPARE7"
-		(at 267.97 128.27 180)
+		(at 266.7 128.27 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "0b34cdcf-3312-471d-9d5e-b8c442894dd6")
 	)
 	(label "ADC_SPARE4"
-		(at 267.97 113.03 180)
+		(at 266.7 113.03 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "246e2bb8-8af7-46fe-929b-0f26f39f7b43")
 	)
 	(label "ADC_SPARE5"
-		(at 267.97 118.11 180)
+		(at 266.7 118.11 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "63e2f75e-ae2e-4aef-9cd5-3c906beee482")
 	)
 	(label "ADC_SPARE5"
-		(at 279.4 196.85 180)
+		(at 274.32 196.85 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "73c2e329-a1c0-4185-b4ff-48a835bea641")
 	)
 	(label "ADC_SPARE6"
-		(at 317.5 196.85 180)
+		(at 312.42 196.85 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "781cc48c-5551-4be8-adc5-5d43da787d07")
 	)
 	(label "ADC_SPARE6"
-		(at 267.97 123.19 180)
+		(at 266.7 123.19 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "cb2fef9e-aa4c-44fb-91f1-6a03b7497447")
 	)
 	(label "ADC_SPARE4"
-		(at 241.3 196.85 180)
+		(at 236.22 196.85 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d2325c45-39d2-40e9-8fbd-8009e7fa31d3")
 	)
 	(label "ADC_SPARE7"
-		(at 355.6 196.85 180)
+		(at 350.52 196.85 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d6c48d8c-7807-4d8e-a288-9f35a156d9f8")
 	)

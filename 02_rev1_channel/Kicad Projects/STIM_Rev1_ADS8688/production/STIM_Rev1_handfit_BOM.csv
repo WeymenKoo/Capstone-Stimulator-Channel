@@ -1,0 +1,22 @@
+Group,Designators,Qty per board,Qty for 2 boards,Value,MPN,Manufacturer,Source / part number,Fitted on this build,Unit price (C$),Line total (C$),Note
+Connector,J1,1,2,HV_IN Micro-Fit 3.0 3-pin,43650-0303,Molex,,Yes,,,"Keyed; check -0303 pegs against the 43650-0300 footprint"
+Connector,J2,1,2,VBAT_IN Micro-Fit 3.0 2-pin,43650-0202,Molex,,Yes,,,"MPN field says -0202, sheet note says -0203: confirm"
+Connector,J3,1,2,FPGA_IF 2x13 2.54 mm box header,302-S261,BOOMELE / On Shore,LCSC C9040 or DigiKey ED10526-ND,Yes (DNP for JLC),,,"Red Pitaya ribbon. Board cannot be driven without it"
+Connector,"J105, J205",2,4,4 mm banana jack red,CT3151SP-2,Cal Test,,Yes,,,"Electrodes E1-E2; CH3/CH4 jacks not bought"
+Connector,J6,1,2,4 mm banana jack black,CT3151SP-0,Cal Test,,Yes,,,"Return electrode, always connected"
+Converter,U1,1,2,RS3-1212D,RS3-1212D,RECOM,LCSC C46594378 or DigiKey 945-1563-5-ND,Yes,,,"In JLC quote as THT; socket it for Rev 2 reuse"
+Socket,U1 socket,1,2,SIP-8 machined-pin socket 2.54 mm,,,,Optional,,,"Rev 2 reuse"
+Test,J4,1,2,1x15 2.54 mm header,TBD,,,Optional,,,"Isolated-side bus header"
+Test,"JP102, JP103, JP202, JP203",4,8,5.08 mm 2-pin post + shunt,TBD,,,Bench only,,,"Close only at rails <= +/-50 V"
+Test,"TP (pin type)",27,54,1x01 2.54 mm pin,TBD,,,Yes,,,"Bench probe pins"
+Test,"TP (pad type)",11,0,1.2 mm pad,,,,No part,,,"Bare copper pads"
+Test,"TP (GND clip slot)",2,0,plated slot,,,,No part,,,"Scope ground clips"
+Limiter study,"M101, M102, M201, M202",4,20,DN2540N8,DN2540N8-G,Microchip,LCSC C145573,Fit after pairing,,,"Buy ~10 per channel, pair within 100 mV of Vgs"
+Limiter study,"RLIM101, RLIM201",2,4,165-432 ohm 0805 1 %,E96 kit,,,Fit on test,,,"Select after DN2540 pairing"
+Limiter study,"D110, D210",2,4,SMBJ100CA,SMBJ100CA,,LCSC C1972909,Optional,,,"Output TVS"
+Mechanical,H1-H4,4,8,M3 standoff + screw,,,,Yes,,,"Four corners"
+,,,,,,,,,,,
+Totals,,,,,,,,,Assembled parts (JLC sheet),291.06,"Sum of STIM_Rev1_JLCPCB_BOM.xlsm column H, 2 boards"
+Totals,,,,,,,,,Hand-fit parts (this sheet),,Fill unit prices above
+Totals,,,,,,,,,PCB fab + JLC assembly fees,,From the JLC order page
+Totals,,,,,,,,,Total for 2 boards,,

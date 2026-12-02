@@ -3076,7 +3076,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 297.18 138.43 0)
+		(at 297.18 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3086,7 +3086,7 @@
 		(dnp no)
 		(uuid "03493d60-0ae7-5473-a66f-9910527e2798")
 		(property "Reference" "TP46"
-			(at 299.72 138.43 0)
+			(at 302.514 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3098,7 +3098,7 @@
 			)
 		)
 		(property "Value" "DAC_CMD8"
-			(at 305.435 138.43 0)
+			(at 287.782 137.414 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4522,7 +4522,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 297.18 130.81 0)
+		(at 297.18 130.81 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4532,7 +4532,7 @@
 		(dnp no)
 		(uuid "33dac929-da73-5443-b1f8-d9eb542f5fcd")
 		(property "Reference" "TP43"
-			(at 299.72 130.81 0)
+			(at 302.514 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4544,7 +4544,7 @@
 			)
 		)
 		(property "Value" "DAC_CMD5"
-			(at 305.435 130.81 0)
+			(at 287.782 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4605,7 +4605,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 297.18 133.35 0)
+		(at 297.18 133.35 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4615,7 +4615,7 @@
 		(dnp no)
 		(uuid "5af81e93-a426-5b9c-a8ab-bc2b15339907")
 		(property "Reference" "TP44"
-			(at 299.72 133.35 0)
+			(at 302.514 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4627,7 +4627,7 @@
 			)
 		)
 		(property "Value" "DAC_CMD6"
-			(at 305.435 133.35 0)
+			(at 287.782 132.334 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5505,7 +5505,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 297.18 135.89 0)
+		(at 297.18 135.89 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5515,7 +5515,7 @@
 		(dnp no)
 		(uuid "a4874682-f5ba-55b5-9fa4-0d9ccd3f395f")
 		(property "Reference" "TP45"
-			(at 299.72 135.89 0)
+			(at 302.514 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5527,7 +5527,7 @@
 			)
 		)
 		(property "Value" "DAC_CMD7"
-			(at 305.435 135.89 0)
+			(at 287.782 134.874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7085,7 +7085,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 297.18 140.97 0)
+		(at 297.18 140.97 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7095,7 +7095,7 @@
 		(dnp no)
 		(uuid "f5353ffe-c46a-577c-972a-df3379c059dc")
 		(property "Reference" "TP47"
-			(at 299.72 140.97 0)
+			(at 302.514 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7107,7 +7107,7 @@
 			)
 		)
 		(property "Value" "DAC_TEMP"
-			(at 305.435 140.97 0)
+			(at 287.782 139.954 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

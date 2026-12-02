@@ -3303,48 +3303,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 34.29 36.83)
-		(end 105.41 186.69)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 194 194 194 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "75e1c3c6-61b6-488f-95df-69ed8975781b")
-	)
-	(rectangle
-		(start 344.17 36.83)
-		(end 384.81 186.69)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 194 194 194 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "820a0434-bcb7-4150-af60-fd0867b47478")
-	)
-	(rectangle
-		(start 109.22 36.83)
-		(end 340.36 186.69)
-		(stroke
-			(width 1)
-			(type solid)
-			(color 194 194 194 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a069e9b3-147e-4a02-83ec-38ac745ac79f")
-	)
 	(text "B  SPI isolators (FPGA side left of each barrier, board side right)"
 		(exclude_from_sim no)
-		(at 110.49 35.56 0)
+		(at 111.76 64.77 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3360,7 +3321,7 @@
 	)
 	(text "A  FPGA connector J3"
 		(exclude_from_sim no)
-		(at 35.56 35.56 0)
+		(at 36.83 64.77 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3374,25 +3335,9 @@
 		)
 		(uuid "6646523d-2c5a-4e8e-8548-ece68d56542d")
 	)
-	(text "D  FPGA interface: what the Red Pitaya drives and reads on J3"
-		(exclude_from_sim no)
-		(at 35.56 208.28 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b49d4f9d-cab2-4706-870b-a5cefcd5c8ba")
-	)
 	(text "C  Test header J4"
 		(exclude_from_sim no)
-		(at 345.44 35.56 0)
+		(at 346.71 64.77 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -3406,2409 +3351,229 @@
 		)
 		(uuid "bb5db785-4481-45a6-9eb2-9118ba8d98e4")
 	)
-	(text_box "U6, U7, U19, U20 VCC1 (this page; U20 not fitted)"
-		(exclude_from_sim no)
-		(at 107.95 212.852 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#2")
-		)
-		(uuid "03a09457-cb8e-42cb-9e20-347b079e85e9")
-	)
-	(text_box "J3-1, J3-2"
-		(exclude_from_sim no)
-		(at 64.77 212.852 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "081811de-37e0-412a-b675-ed6ce2bd59b8")
-	)
-	(text_box "Why"
-		(exclude_from_sim no)
-		(at 161.29 209.55 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 225 225 225 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "09253f9c-cee1-4fe3-8b6b-143d489ccabb")
-	)
-	(text_box "free"
-		(exclude_from_sim no)
-		(at 82.55 259.08 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "0aaf24e8-af96-4cba-9039-4a7ec85500cf")
-	)
-	(text_box "SPI_CLR  out"
-		(exclude_from_sim no)
-		(at 82.55 239.268 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "0e4bbd7f-452d-488b-9638-09eec28fbe3f")
-	)
-	(text_box "J3-6"
-		(exclude_from_sim no)
-		(at 64.77 226.06 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "106799b8-19bb-48f3-a983-25f5d436c2dc")
-	)
-	(text_box "J3-3"
-		(exclude_from_sim no)
-		(at 64.77 216.154 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "11508a3b-5dde-462d-92a3-6813d4038c00")
-	)
-	(text_box "-"
-		(exclude_from_sim no)
-		(at 161.29 216.154 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "13ba2590-0f65-442d-96f0-148307616dc6")
-	)
-	(text_box "DIO4_N (pin 12)"
-		(exclude_from_sim no)
-		(at 34.29 245.872 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "1f8638aa-6d8a-46ff-8c8c-cbd912f3b0d6")
-	)
-	(text_box "Goes to (part it controls, page)"
-		(exclude_from_sim no)
-		(at 107.95 209.55 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 225 225 225 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "206189fa-a25c-42f4-8c8b-f6fdfcbc56c6")
-	)
-	(text_box "-"
-		(exclude_from_sim no)
-		(at 107.95 259.08 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "2145c690-5045-4699-95d8-ebbfc063713b")
-	)
-	(text_box "DIO1_N (pin 6)"
-		(exclude_from_sim no)
-		(at 34.29 226.06 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "21e2aea3-631e-4242-9b1b-7661f277e857")
-	)
-	(text_box "DIO7_P (pin 17)"
-		(exclude_from_sim no)
-		(at 34.29 255.778 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "224af0a5-721c-4eb8-a7cf-13b0db3fc0e9")
-	)
-	(text_box "U8 CLR (page 3)"
-		(exclude_from_sim no)
-		(at 107.95 239.268 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#3")
-		)
-		(uuid "2551593b-9538-4740-bf30-b822d2e7338d")
-	)
-	(text_box "Red Pitaya E1"
-		(exclude_from_sim no)
-		(at 34.29 209.55 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 225 225 225 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "256e7912-f238-4acb-939c-9b94027e904d")
-	)
-	(text_box "J3-15"
-		(exclude_from_sim no)
-		(at 64.77 252.476 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "270ccaeb-09cb-4817-9ec9-ef6fd77d7629")
-	)
-	(text_box "U8 SDO (page 3); U15, U16 SDO (page 22)"
-		(exclude_from_sim no)
-		(at 107.95 222.758 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#3")
-		)
-		(uuid "27d55c64-bfa6-48e2-a6b4-62183f1a2f37")
-	)
-	(text_box "J3-12"
-		(exclude_from_sim no)
-		(at 64.77 245.872 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "2f9a439b-2687-421e-a0b5-1ae483f0a1b9")
-	)
-	(text_box "SPI_CS_ADC  out"
-		(exclude_from_sim no)
-		(at 82.55 242.57 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "34b39467-ce8a-4220-bc61-13e4f2da7cf9")
-	)
-	(text_box "J3-25, J3-26"
-		(exclude_from_sim no)
-		(at 64.77 265.684 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "3958504f-e272-412c-a998-f75e54a30d77")
-	)
-	(text_box "SPI_SCLK  out"
-		(exclude_from_sim no)
-		(at 82.55 249.174 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "3aed2e57-a322-4fb6-95ab-20f88dce2e86")
-	)
-	(text_box "ADC_BUSY  in"
-		(exclude_from_sim no)
-		(at 82.55 216.154 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "3dbbfe5a-c589-4f1e-9d9f-6adc0497d2d3")
-	)
-	(text_box "DIO3_N (pin 10)"
-		(exclude_from_sim no)
-		(at 34.29 239.268 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "40314777-210e-45df-ba86-9d98ee6ffb46")
-	)
-	(text_box "ADC reset / power-down, active low"
-		(exclude_from_sim no)
-		(at 161.29 219.456 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "42f44812-b700-456a-8a39-54cdeda9b9a4")
-	)
-	(text_box "ADC_CONVST  out"
-		(exclude_from_sim no)
-		(at 82.55 232.664 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "434b1875-29ee-4e34-957f-71572babff1e")
-	)
-	(text_box "U16 CS via U20 (page 22; both not fitted)"
-		(exclude_from_sim no)
-		(at 107.95 226.06 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#22")
-		)
-		(uuid "46ebdf97-f768-428d-8c3b-c17e2050046b")
-	)
-	(text_box "U8 SDI (page 3); U15, U16 SDI (page 22)"
-		(exclude_from_sim no)
-		(at 107.95 252.476 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#3")
-		)
-		(uuid "4be12119-950c-4270-af1b-94f1972b1add")
-	)
-	(text_box "selects ADC A"
-		(exclude_from_sim no)
-		(at 161.29 242.57 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "4bf1ca32-ba8e-4d37-8bc1-a6cc2e9a4a0c")
-	)
-	(text_box "DIO4_P (pin 11)"
-		(exclude_from_sim no)
-		(at 34.29 242.57 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "4da65a05-ea3c-4782-a343-63ba131b8b07")
-	)
-	(text_box "J3-5"
-		(exclude_from_sim no)
-		(at 64.77 222.758 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "525b657d-4953-4d0f-98ad-36e2c91bcfa7")
-	)
-	(text_box "isolator GND1 pins (this page)"
-		(exclude_from_sim no)
-		(at 107.95 265.684 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#2")
-		)
-		(uuid "56fdcf4f-7eea-4c5c-9c94-16f34bef9baf")
-	)
-	(text_box "FPGA-side return, isolated from ISO_GND"
-		(exclude_from_sim no)
-		(at 161.29 265.684 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "58402957-9620-40d7-8ed5-6283db757118")
-	)
-	(text_box "J3-7"
-		(exclude_from_sim no)
-		(at 64.77 229.362 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "587c33fc-47c2-4f3e-9d7f-5310ca3a4666")
-	)
-	(text_box "Board pin"
-		(exclude_from_sim no)
-		(at 64.77 209.55 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 225 225 225 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "59aa35f0-7eb0-4d44-a079-eb667c1a6c7a")
-	)
-	(text_box "U8 ALMOUT (page 3)"
-		(exclude_from_sim no)
-		(at 107.95 245.872 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#3")
-		)
-		(uuid "5f8c0eda-0905-4aa4-afda-9e3af9e8774a")
-	)
-	(text_box "DIO5_P (pin 13)"
-		(exclude_from_sim no)
-		(at 34.29 249.174 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "60a96ded-aa1c-4e3d-957f-a393237b634b")
-	)
-	(text_box "pins 14, 16, 18"
-		(exclude_from_sim no)
-		(at 34.29 259.08 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "60efdc71-1910-4508-a36b-12716ba9b711")
-	)
-	(text_box "selects the DAC"
-		(exclude_from_sim no)
-		(at 161.29 229.362 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "62cba932-4eff-42b3-8c46-f82d4244298c")
-	)
-	(text_box "DIO2_P (pin 7)"
-		(exclude_from_sim no)
-		(at 34.29 229.362 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "6a1ec3ec-6f6e-4f45-8306-62b4ae4074c1")
-	)
-	(text_box "J3-14, 16, 18"
-		(exclude_from_sim no)
-		(at 64.77 259.08 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "6b39d42b-c7f6-4807-9a80-966c93c8a40e")
-	)
-	(text_box "low forces every DAC output to 0 V"
-		(exclude_from_sim no)
-		(at 161.29 239.268 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "6d80e435-f930-44d0-a14b-f431515b1474")
-	)
-	(text_box "Net (FPGA side)"
-		(exclude_from_sim no)
-		(at 82.55 209.55 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 225 225 225 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "6df996d0-e2c2-453a-984b-049c8f052250")
-	)
-	(text_box "SPI write data"
-		(exclude_from_sim no)
-		(at 161.29 252.476 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "7127c4ca-2e0a-4764-ba60-c4e2402d2a20")
-	)
-	(text_box "one fault line for all channels, active low"
-		(exclude_from_sim no)
-		(at 161.29 245.872 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "7644593a-aac3-40d5-8cd1-fd8296fac77a")
-	)
-	(text_box "not used (U20 not fitted)"
-		(exclude_from_sim no)
-		(at 107.95 216.154 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#22")
-		)
-		(uuid "77f0ecf3-521d-4a18-8fd8-e8bae8a1ee38")
-	)
-	(text_box "pins 19-24 (NC)"
-		(exclude_from_sim no)
-		(at 34.29 262.382 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "7926adf3-6210-4c37-aaa4-17ef97eff3e5")
-	)
-	(text_box "SPI_MISO  in"
-		(exclude_from_sim no)
-		(at 82.55 222.758 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "7ed032d0-88b6-4a1e-a565-a03ec0e95725")
-	)
-	(text_box "DIO1_P (pin 5)"
-		(exclude_from_sim no)
-		(at 34.29 222.758 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "82f71641-6d66-47fd-8994-82bc52d6be56")
-	)
-	(text_box "FAULT_N  in"
-		(exclude_from_sim no)
-		(at 82.55 245.872 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "843c99e5-f0f8-451e-933c-367b66ce8b48")
-	)
-	(text_box "U8 CS (page 3)"
-		(exclude_from_sim no)
-		(at 107.95 229.362 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#3")
-		)
-		(uuid "85d1a307-4052-42ce-b6b8-187a4b300705")
-	)
-	(text_box "J3-11"
-		(exclude_from_sim no)
-		(at 64.77 242.57 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "863516f8-5781-4435-9294-55b3030967cf")
-	)
-	(text_box "GND"
-		(exclude_from_sim no)
-		(at 82.55 265.684 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "87831542-318d-40bb-9a70-1ac6bf95e793")
-	)
-	(text_box "DIO0_P (pin 3)"
-		(exclude_from_sim no)
-		(at 34.29 216.154 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "897f6fbb-7f78-4d88-a193-765036c94fd6")
-	)
-	(text_box "J3-17"
-		(exclude_from_sim no)
-		(at 64.77 255.778 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "89fd5991-03f0-4fd0-9165-c2c622c9ee1e")
-	)
-	(text_box "updates all DAC outputs together"
-		(exclude_from_sim no)
-		(at 161.29 235.966 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "8e5a143f-3d20-4155-a8be-b52ac81ae85f")
-	)
-	(text_box "SPI_CS_DAC  out"
-		(exclude_from_sim no)
-		(at 82.55 229.362 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "8fb41de1-b37f-4fe2-a2e2-8004a3692904")
-	)
-	(text_box "SPI_MOSI  out"
-		(exclude_from_sim no)
-		(at 82.55 252.476 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "920492ad-bc6e-4908-b5ce-d1b8d3f3bf06")
-	)
-	(text_box "U15 CS (page 22)"
-		(exclude_from_sim no)
-		(at 107.95 242.57 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#22")
-		)
-		(uuid "932bcac6-40cf-4c38-8b46-f9a6935de1e0")
-	)
-	(text_box "-"
-		(exclude_from_sim no)
-		(at 107.95 262.382 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "942e58dc-305b-4eb2-8b97-f479b56adfbb")
-	)
-	(text_box "not connected"
-		(exclude_from_sim no)
-		(at 82.55 262.382 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "9c4db356-d8ea-43be-89f5-2981fe5e7ed2")
-	)
-	(text_box "SPI clock"
-		(exclude_from_sim no)
-		(at 161.29 249.174 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "a12b0f77-29aa-40f7-a7d6-1cd22a5d0586")
-	)
-	(text_box "U8 SCLK (page 3); U15, U16 SCLK (page 22)"
-		(exclude_from_sim no)
-		(at 107.95 249.174 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#3")
-		)
-		(uuid "a37127bd-c81a-40a4-877c-3c6893f9e537")
-	)
-	(text_box "DIO6_P (pin 15)"
-		(exclude_from_sim no)
-		(at 34.29 252.476 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "aa496659-d60b-4d23-8e27-692d001f5a46")
-	)
-	(text_box "ENABLE  out"
-		(exclude_from_sim no)
-		(at 82.55 255.778 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "b0aae941-8ea7-4215-b12b-f25956b25862")
-	)
-	(text_box "powers the FPGA side of the four isolators"
-		(exclude_from_sim no)
-		(at 161.29 212.852 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "b23a5cc1-5632-484d-b84f-2cca446a0cb9")
-	)
-	(text_box "3V3 (pins 1, 2)"
-		(exclude_from_sim no)
-		(at 34.29 212.852 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "b46fc545-d80f-4a45-a91e-fc2d2f809ac4")
-	)
-	(text_box "selects ADC B"
-		(exclude_from_sim no)
-		(at 161.29 226.06 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "b58892f7-7a77-4cfa-b0c5-e8f56b6dd42e")
-	)
-	(text_box "U15, U16 RST/PD via U19 C (page 22)"
-		(exclude_from_sim no)
-		(at 107.95 219.456 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#22")
-		)
-		(uuid "b7eb7713-ffdb-48eb-b7b4-37c387960aa1")
-	)
-	(text_box "J3-4"
-		(exclude_from_sim no)
-		(at 64.77 219.456 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "b87d6cd8-83ce-40a9-a62b-c581ddf41432")
-	)
-	(text_box "J3-10"
-		(exclude_from_sim no)
-		(at 64.77 239.268 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "bf2d0fec-3885-4321-a741-0848a4049bef")
-	)
-	(text_box "SPI_CS_ADC_B  out"
-		(exclude_from_sim no)
-		(at 82.55 226.06 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "c18ce1ae-258a-4d04-b9c0-52630e9b69e2")
-	)
-	(text_box "SPI read data, one shared line"
-		(exclude_from_sim no)
-		(at 161.29 222.758 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "c29e7598-da49-498d-a08f-7b9f7913bdb7")
-	)
-	(text_box "J3-8"
-		(exclude_from_sim no)
-		(at 64.77 232.664 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "c32a9cd2-f048-459c-8fe1-f72b1e397575")
-	)
-	(text_box "spare since the single enable"
-		(exclude_from_sim no)
-		(at 161.29 259.08 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "c5a0e377-a712-484f-8b19-3c56fdf23524")
-	)
-	(text_box "GND (pins 25, 26)"
-		(exclude_from_sim no)
-		(at 34.29 265.684 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "c6d30d51-1740-4341-9470-bbd701c34f4a")
-	)
-	(text_box "one enable for all 4 channels: high = electrodes on"
-		(exclude_from_sim no)
-		(at 161.29 255.778 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "c88c8ba0-c043-49f0-b595-181e7752bba6")
-	)
-	(text_box "J3-19 to 24"
-		(exclude_from_sim no)
-		(at 64.77 262.382 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "cb647629-1ece-4d9b-9d7f-ad3bbe000e21")
-	)
-	(text_box "DIO3_P (pin 9)"
-		(exclude_from_sim no)
-		(at 34.29 235.966 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "d2b1612a-4fae-4c3b-b95b-042a581edf55")
-	)
-	(text_box "J3-9"
-		(exclude_from_sim no)
-		(at 64.77 235.966 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "d4ea1f7c-530f-4ed5-9533-0f6c7ab40815")
-	)
-	(text_box "-"
-		(exclude_from_sim no)
-		(at 161.29 262.382 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "da2f44c1-7542-4919-8729-2cdb1a3def02")
-	)
-	(text_box "+3V3_FPGA"
-		(exclude_from_sim no)
-		(at 82.55 212.852 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "db86dbae-6f89-42df-941c-846344f36896")
-	)
-	(text_box "SPI_LDAC  out"
-		(exclude_from_sim no)
-		(at 82.55 235.966 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "dc8239a6-fe2a-42e8-8f9c-ea7678c7ae42")
-	)
-	(text_box "- (the ADS8688 converts on CS)"
-		(exclude_from_sim no)
-		(at 161.29 232.664 0)
-		(size 57.15 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "dfd11792-6682-4e25-8348-6cb1c97e98cc")
-	)
-	(text_box "DIO0_N (pin 4)"
-		(exclude_from_sim no)
-		(at 34.29 219.456 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "e904c2c7-6a44-4cf9-bfa2-501409839613")
-	)
-	(text_box "J3-13"
-		(exclude_from_sim no)
-		(at 64.77 249.174 0)
-		(size 17.78 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "f3656831-0f84-442c-bbe2-d09d8b1bbabb")
-	)
-	(text_box "ADC_RST  out"
-		(exclude_from_sim no)
-		(at 82.55 219.456 0)
-		(size 25.4 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "f39e1f25-0e59-427a-8e86-35f904396483")
-	)
-	(text_box "U8 LDAC (page 3)"
-		(exclude_from_sim no)
-		(at 107.95 235.966 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#3")
-		)
-		(uuid "f752a3ed-1df2-44e5-99dd-b5ae5dd9a81e")
-	)
-	(text_box "Q103-Q403 > PhotoMOS (pages 7, 11, 15, 19)"
-		(exclude_from_sim no)
-		(at 107.95 255.778 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#7")
-		)
-		(uuid "fc24c59d-809a-47f3-b7cb-67176695f735")
-	)
-	(text_box "DIO2_N (pin 8)"
-		(exclude_from_sim no)
-		(at 34.29 232.664 0)
-		(size 30.48 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "fdf933d7-ccff-4719-8f7c-d9ef9f00a993")
-	)
-	(text_box "not used (U20 not fitted)"
-		(exclude_from_sim no)
-		(at 107.95 232.664 0)
-		(size 53.34 3.302)
-		(margins 0.6 0.6 0.6 0.6)
-		(stroke
-			(width 0.15)
-			(type solid)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-				(color 0 70 200 1)
-			)
-			(justify left top)
-			(href "#22")
-		)
-		(uuid "fee01981-c700-4738-a4e4-37a1678fb68c")
-	)
 	(junction
-		(at 77.47 92.71)
+		(at 78.74 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "07394ff5-e976-48fd-b399-dff58083bde4")
 	)
 	(junction
-		(at 250.19 97.79)
+		(at 251.46 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15ec98cd-1c41-4896-bbc0-a30a594dda90")
 	)
 	(junction
-		(at 146.05 173.99)
+		(at 147.32 203.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1db0f523-756c-4ae5-b596-f4d07bded307")
 	)
 	(junction
-		(at 59.69 92.71)
+		(at 60.96 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1df62a8f-978b-40a7-8da9-d2b876fdae47")
 	)
 	(junction
-		(at 68.58 133.35)
+		(at 69.85 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3bb86e6c-3e83-467f-926d-a2a400ceb8df")
 	)
 	(junction
-		(at 146.05 97.79)
+		(at 147.32 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4bddb7ad-4c63-4684-a5f3-40b32704c7d8")
 	)
 	(junction
-		(at 186.69 80.01)
+		(at 187.96 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51ee98e6-20e7-410f-aaae-0e923d2257cf")
 	)
 	(junction
-		(at 260.35 97.79)
+		(at 261.62 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "603dfdba-c32a-4b94-ae47-2d3bec1e5d05")
 	)
 	(junction
-		(at 156.21 173.99)
+		(at 157.48 203.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79840d0f-af34-4ae2-b5e4-20edd9a97cad")
 	)
 	(junction
-		(at 146.05 128.27)
+		(at 147.32 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7e7ecab1-12de-4c4b-ba6d-b64785594929")
 	)
 	(junction
-		(at 156.21 52.07)
+		(at 157.48 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82d32583-5c87-438e-8221-06e98b9ae3b8")
 	)
 	(junction
-		(at 250.19 173.99)
+		(at 251.46 203.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8eb83fdd-6e0b-4fff-9c0b-5304ddb8666c")
 	)
 	(junction
-		(at 133.35 146.05)
+		(at 134.62 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "934409e6-e6e9-4906-94a6-3ccc630d848b")
 	)
 	(junction
-		(at 156.21 128.27)
+		(at 157.48 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a52c3df7-3cb6-4469-a476-19d1d96499ea")
 	)
 	(junction
-		(at 250.19 52.07)
+		(at 251.46 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b007edf2-bf09-4248-b011-7f02f3303bf9")
 	)
 	(junction
-		(at 260.35 128.27)
+		(at 261.62 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bce62c68-cfff-43e3-8d45-ea3379559983")
 	)
 	(junction
-		(at 290.83 72.39)
+		(at 292.1 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c33a9f49-b72c-4985-88b8-e39efc246517")
 	)
 	(junction
-		(at 186.69 156.21)
+		(at 187.96 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c832e4fc-e5be-4263-9fe4-afca93472596")
 	)
 	(junction
-		(at 260.35 52.07)
+		(at 261.62 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdcc53c8-cacf-4ac8-83f6-8508ee0723ba")
 	)
 	(junction
-		(at 146.05 52.07)
+		(at 147.32 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cffe0af7-ac6f-4675-9a13-03c498c7d061")
 	)
 	(junction
-		(at 311.15 80.01)
+		(at 312.42 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d8442e42-c1f7-410b-94ac-a69c07e61fd6")
 	)
 	(junction
-		(at 260.35 173.99)
+		(at 261.62 203.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef6fd830-35ce-45b7-b5f7-252de9594acc")
 	)
 	(junction
-		(at 250.19 128.27)
+		(at 251.46 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f30cd648-74e1-4817-ba31-b1dc66372a36")
 	)
 	(junction
-		(at 156.21 97.79)
+		(at 157.48 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5a487b8-cec1-4d36-a9f4-8d3ecde6b97f")
 	)
 	(junction
-		(at 68.58 92.71)
+		(at 69.85 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f62f31d7-5f27-44d4-ad4a-44683a0777aa")
 	)
 	(junction
-		(at 59.69 133.35)
+		(at 60.96 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fbb61834-a835-477f-aab6-fecb4028770f")
 	)
 	(no_connect
-		(at 62.23 125.73)
+		(at 63.5 154.94)
 		(uuid "18ed025e-a19e-4a6a-a5f9-de21d7f03ef9")
 	)
 	(no_connect
-		(at 242.57 85.09)
+		(at 243.84 114.3)
 		(uuid "3fa51895-2377-46bf-8658-0063697beb23")
 	)
 	(no_connect
-		(at 138.43 161.29)
+		(at 139.7 190.5)
 		(uuid "477f6d21-d44b-4621-a081-b3ea621294ef")
 	)
 	(no_connect
-		(at 62.23 123.19)
+		(at 63.5 152.4)
 		(uuid "54cbb0e2-b63e-4f0c-90bd-97126aa177e9")
 	)
 	(no_connect
-		(at 163.83 146.05)
+		(at 165.1 175.26)
 		(uuid "553d42d1-c961-4c30-b0de-e6b1d553a27d")
 	)
 	(no_connect
-		(at 74.93 123.19)
+		(at 76.2 152.4)
 		(uuid "73f717b8-5bd2-4638-ba0b-1159cd503210")
 	)
 	(no_connect
-		(at 267.97 151.13)
+		(at 269.24 180.34)
 		(uuid "87b97c6b-b6ad-4875-9587-dc5dcb522721")
 	)
 	(no_connect
-		(at 163.83 148.59)
+		(at 165.1 177.8)
 		(uuid "904fbef3-b7c1-41f9-a57d-b1a0ed766ae7")
 	)
 	(no_connect
-		(at 74.93 118.11)
+		(at 76.2 147.32)
 		(uuid "915f7df7-2991-4b50-aebe-fc358a29d0d1")
 	)
 	(no_connect
-		(at 138.43 85.09)
+		(at 139.7 114.3)
 		(uuid "c19a6139-0044-4dad-b445-4eedd71e1060")
 	)
 	(no_connect
-		(at 62.23 120.65)
+		(at 63.5 149.86)
 		(uuid "ce3bb6ed-74a5-4ef5-92a5-0448b04f594c")
 	)
 	(no_connect
-		(at 242.57 161.29)
+		(at 243.84 190.5)
 		(uuid "dd2203f8-13ea-47f5-ac2a-71d733390c8c")
 	)
 	(no_connect
-		(at 74.93 113.03)
+		(at 76.2 142.24)
 		(uuid "e4450fce-44b8-4fcc-8366-44e6ce412adc")
 	)
 	(no_connect
-		(at 74.93 120.65)
+		(at 76.2 149.86)
 		(uuid "f32f04b7-9988-4512-9f24-8a4c3a3463aa")
 	)
 	(no_connect
-		(at 74.93 115.57)
+		(at 76.2 144.78)
 		(uuid "f3cc0466-816d-4887-a143-699824b9ea4d")
 	)
 	(no_connect
-		(at 74.93 125.73)
+		(at 76.2 154.94)
 		(uuid "f70ca8fd-1184-4e6b-aa9e-c75c5f3a277e")
 	)
 	(wire
 		(pts
-			(xy 156.21 173.99) (xy 156.21 176.53)
+			(xy 157.48 203.2) (xy 157.48 205.74)
 		)
 		(stroke
 			(width 0)
@@ -5818,7 +3583,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 128.27) (xy 156.21 125.73)
+			(xy 157.48 157.48) (xy 157.48 154.94)
 		)
 		(stroke
 			(width 0)
@@ -5828,7 +3593,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 92.71) (xy 77.47 92.71)
+			(xy 69.85 121.92) (xy 78.74 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5838,7 +3603,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 100.33) (xy 57.15 100.33)
+			(xy 63.5 129.54) (xy 43.18 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5848,7 +3613,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 128.27) (xy 77.47 133.35)
+			(xy 78.74 157.48) (xy 78.74 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5858,7 +3623,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 52.07) (xy 273.05 52.07)
+			(xy 261.62 81.28) (xy 274.32 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5868,7 +3633,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 52.07) (xy 237.49 52.07)
+			(xy 251.46 81.28) (xy 238.76 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5878,7 +3643,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 72.39) (xy 237.49 72.39)
+			(xy 243.84 101.6) (xy 229.87 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5888,7 +3653,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 128.27) (xy 133.35 128.27)
+			(xy 147.32 157.48) (xy 134.62 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5898,7 +3663,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 173.99) (xy 158.75 173.99)
+			(xy 157.48 203.2) (xy 160.02 203.2)
 		)
 		(stroke
 			(width 0)
@@ -5908,7 +3673,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 97.79) (xy 156.21 97.79)
+			(xy 154.94 127) (xy 157.48 127)
 		)
 		(stroke
 			(width 0)
@@ -5918,7 +3683,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 52.07) (xy 260.35 49.53)
+			(xy 261.62 81.28) (xy 261.62 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5928,7 +3693,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 120.65) (xy 360.68 120.65)
+			(xy 367.03 149.86) (xy 353.06 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5938,7 +3703,7 @@
 	)
 	(polyline
 		(pts
-			(xy 255.27 40.64) (xy 255.27 182.88)
+			(xy 256.54 69.85) (xy 256.54 212.09)
 		)
 		(stroke
 			(width 0.5)
@@ -5949,7 +3714,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 97.79) (xy 146.05 100.33)
+			(xy 147.32 127) (xy 147.32 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5959,7 +3724,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 97.79) (xy 250.19 100.33)
+			(xy 251.46 127) (xy 251.46 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5969,7 +3734,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 151.13) (xy 171.45 151.13)
+			(xy 165.1 180.34) (xy 172.72 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5979,7 +3744,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 128.27) (xy 273.05 128.27)
+			(xy 261.62 157.48) (xy 274.32 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5989,7 +3754,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 72.39) (xy 133.35 72.39)
+			(xy 139.7 101.6) (xy 129.54 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5999,7 +3764,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 97.79) (xy 148.59 97.79)
+			(xy 147.32 127) (xy 149.86 127)
 		)
 		(stroke
 			(width 0)
@@ -6009,7 +3774,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 128.27) (xy 360.68 128.27)
+			(xy 367.03 157.48) (xy 353.06 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6019,7 +3784,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 135.89) (xy 146.05 128.27)
+			(xy 147.32 165.1) (xy 147.32 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6029,7 +3794,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 130.81) (xy 360.68 130.81)
+			(xy 367.03 160.02) (xy 353.06 160.02)
 		)
 		(stroke
 			(width 0)
@@ -6039,7 +3804,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 95.25) (xy 257.81 97.79)
+			(xy 259.08 124.46) (xy 259.08 127)
 		)
 		(stroke
 			(width 0)
@@ -6049,7 +3814,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 146.05) (xy 120.65 153.67)
+			(xy 121.92 175.26) (xy 121.92 182.88)
 		)
 		(stroke
 			(width 0)
@@ -6059,7 +3824,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 97.79) (xy 146.05 97.79)
+			(xy 144.78 127) (xy 147.32 127)
 		)
 		(stroke
 			(width 0)
@@ -6069,7 +3834,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 69.85) (xy 273.05 69.85)
+			(xy 269.24 99.06) (xy 274.32 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6079,7 +3844,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 133.35) (xy 59.69 133.35)
+			(xy 50.8 162.56) (xy 60.96 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6089,7 +3854,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 128.27) (xy 59.69 133.35)
+			(xy 60.96 157.48) (xy 60.96 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6099,7 +3864,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 173.99) (xy 250.19 176.53)
+			(xy 251.46 203.2) (xy 251.46 205.74)
 		)
 		(stroke
 			(width 0)
@@ -6109,7 +3874,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 128.27) (xy 237.49 128.27)
+			(xy 251.46 157.48) (xy 238.76 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6119,7 +3884,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 80.01) (xy 311.15 80.01)
+			(xy 269.24 109.22) (xy 312.42 109.22)
 		)
 		(stroke
 			(width 0)
@@ -6129,7 +3894,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 156.21) (xy 273.05 156.21)
+			(xy 269.24 185.42) (xy 281.94 185.42)
 		)
 		(stroke
 			(width 0)
@@ -6139,7 +3904,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 156.21) (xy 237.49 156.21)
+			(xy 243.84 185.42) (xy 229.87 185.42)
 		)
 		(stroke
 			(width 0)
@@ -6149,7 +3914,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 140.97) (xy 87.63 140.97)
+			(xy 93.98 170.18) (xy 85.09 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6159,7 +3924,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 173.99) (xy 148.59 173.99)
+			(xy 147.32 203.2) (xy 149.86 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6169,7 +3934,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 74.93) (xy 237.49 74.93)
+			(xy 243.84 104.14) (xy 229.87 104.14)
 		)
 		(stroke
 			(width 0)
@@ -6179,7 +3944,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 97.79) (xy 77.47 92.71)
+			(xy 78.74 127) (xy 78.74 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6189,7 +3954,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 156.21) (xy 133.35 156.21)
+			(xy 139.7 185.42) (xy 129.54 185.42)
 		)
 		(stroke
 			(width 0)
@@ -6199,7 +3964,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 110.49) (xy 80.01 110.49)
+			(xy 76.2 139.7) (xy 86.36 139.7)
 		)
 		(stroke
 			(width 0)
@@ -6209,7 +3974,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 156.21) (xy 191.77 156.21)
+			(xy 187.96 185.42) (xy 193.04 185.42)
 		)
 		(stroke
 			(width 0)
@@ -6219,7 +3984,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 113.03) (xy 57.15 113.03)
+			(xy 63.5 142.24) (xy 43.18 142.24)
 		)
 		(stroke
 			(width 0)
@@ -6229,7 +3994,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 102.87) (xy 57.15 102.87)
+			(xy 63.5 132.08) (xy 43.18 132.08)
 		)
 		(stroke
 			(width 0)
@@ -6239,7 +4004,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 69.85) (xy 133.35 69.85)
+			(xy 139.7 99.06) (xy 129.54 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6249,7 +4014,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 151.13) (xy 237.49 151.13)
+			(xy 243.84 180.34) (xy 229.87 180.34)
 		)
 		(stroke
 			(width 0)
@@ -6259,7 +4024,7 @@
 	)
 	(polyline
 		(pts
-			(xy 151.13 40.64) (xy 151.13 182.88)
+			(xy 152.4 69.85) (xy 152.4 212.09)
 		)
 		(stroke
 			(width 0.5)
@@ -6270,7 +4035,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 118.11) (xy 360.68 118.11)
+			(xy 367.03 147.32) (xy 353.06 147.32)
 		)
 		(stroke
 			(width 0)
@@ -6280,7 +4045,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 128.27) (xy 168.91 128.27)
+			(xy 157.48 157.48) (xy 170.18 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6290,7 +4055,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 146.05) (xy 133.35 148.59)
+			(xy 134.62 175.26) (xy 134.62 177.8)
 		)
 		(stroke
 			(width 0)
@@ -6300,7 +4065,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 171.45) (xy 153.67 173.99)
+			(xy 154.94 200.66) (xy 154.94 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6310,7 +4075,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 74.93) (xy 168.91 74.93)
+			(xy 165.1 104.14) (xy 170.18 104.14)
 		)
 		(stroke
 			(width 0)
@@ -6320,7 +4085,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 156.21) (xy 186.69 156.21)
+			(xy 165.1 185.42) (xy 187.96 185.42)
 		)
 		(stroke
 			(width 0)
@@ -6330,7 +4095,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 97.79) (xy 158.75 97.79)
+			(xy 157.48 127) (xy 160.02 127)
 		)
 		(stroke
 			(width 0)
@@ -6340,7 +4105,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 135.89) (xy 360.68 135.89)
+			(xy 367.03 165.1) (xy 361.95 165.1)
 		)
 		(stroke
 			(width 0)
@@ -6350,7 +4115,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 92.71) (xy 68.58 90.17)
+			(xy 69.85 121.92) (xy 69.85 119.38)
 		)
 		(stroke
 			(width 0)
@@ -6360,7 +4125,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 135.89) (xy 260.35 128.27)
+			(xy 261.62 165.1) (xy 261.62 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6370,7 +4135,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 161.29) (xy 168.91 161.29)
+			(xy 165.1 190.5) (xy 173.99 190.5)
 		)
 		(stroke
 			(width 0)
@@ -6380,7 +4145,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 59.69) (xy 146.05 52.07)
+			(xy 147.32 88.9) (xy 147.32 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6390,7 +4155,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 171.45) (xy 257.81 173.99)
+			(xy 259.08 200.66) (xy 259.08 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6400,7 +4165,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 173.99) (xy 156.21 173.99)
+			(xy 154.94 203.2) (xy 157.48 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6410,7 +4175,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 80.01) (xy 191.77 80.01)
+			(xy 187.96 109.22) (xy 193.04 109.22)
 		)
 		(stroke
 			(width 0)
@@ -6420,7 +4185,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 105.41) (xy 360.68 105.41)
+			(xy 367.03 134.62) (xy 353.06 134.62)
 		)
 		(stroke
 			(width 0)
@@ -6430,7 +4195,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 107.95) (xy 360.68 107.95)
+			(xy 367.03 137.16) (xy 353.06 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6440,7 +4205,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 173.99) (xy 146.05 173.99)
+			(xy 144.78 203.2) (xy 147.32 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6450,7 +4215,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 97.79) (xy 260.35 97.79)
+			(xy 259.08 127) (xy 261.62 127)
 		)
 		(stroke
 			(width 0)
@@ -6460,7 +4225,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 128.27) (xy 77.47 128.27)
+			(xy 76.2 157.48) (xy 78.74 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6470,7 +4235,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 171.45) (xy 143.51 173.99)
+			(xy 144.78 200.66) (xy 144.78 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6480,7 +4245,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 97.79) (xy 156.21 100.33)
+			(xy 157.48 127) (xy 157.48 129.54)
 		)
 		(stroke
 			(width 0)
@@ -6490,7 +4255,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 92.71) (xy 68.58 92.71)
+			(xy 60.96 121.92) (xy 69.85 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6500,7 +4265,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 59.69) (xy 250.19 52.07)
+			(xy 251.46 88.9) (xy 251.46 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6510,7 +4275,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 113.03) (xy 360.68 113.03)
+			(xy 367.03 142.24) (xy 353.06 142.24)
 		)
 		(stroke
 			(width 0)
@@ -6520,7 +4285,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 95.25) (xy 247.65 97.79)
+			(xy 248.92 124.46) (xy 248.92 127)
 		)
 		(stroke
 			(width 0)
@@ -6530,7 +4295,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 173.99) (xy 250.19 173.99)
+			(xy 248.92 203.2) (xy 251.46 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6540,7 +4305,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 97.79) (xy 158.75 95.25)
+			(xy 160.02 127) (xy 160.02 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6550,7 +4315,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 173.99) (xy 252.73 171.45)
+			(xy 254 203.2) (xy 254 200.66)
 		)
 		(stroke
 			(width 0)
@@ -6560,7 +4325,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 173.99) (xy 148.59 171.45)
+			(xy 149.86 203.2) (xy 149.86 200.66)
 		)
 		(stroke
 			(width 0)
@@ -6570,7 +4335,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 135.89) (xy 360.68 138.43)
+			(xy 361.95 165.1) (xy 361.95 167.64)
 		)
 		(stroke
 			(width 0)
@@ -6580,7 +4345,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 128.27) (xy 146.05 125.73)
+			(xy 147.32 157.48) (xy 147.32 154.94)
 		)
 		(stroke
 			(width 0)
@@ -6590,7 +4355,7 @@
 	)
 	(wire
 		(pts
-			(xy 311.15 80.01) (xy 316.23 80.01)
+			(xy 312.42 109.22) (xy 317.5 109.22)
 		)
 		(stroke
 			(width 0)
@@ -6600,7 +4365,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 92.71) (xy 59.69 92.71)
+			(xy 50.8 121.92) (xy 60.96 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6610,7 +4375,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 105.41) (xy 57.15 105.41)
+			(xy 63.5 134.62) (xy 43.18 134.62)
 		)
 		(stroke
 			(width 0)
@@ -6620,7 +4385,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 97.79) (xy 262.89 97.79)
+			(xy 261.62 127) (xy 264.16 127)
 		)
 		(stroke
 			(width 0)
@@ -6630,7 +4395,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 110.49) (xy 57.15 110.49)
+			(xy 63.5 139.7) (xy 43.18 139.7)
 		)
 		(stroke
 			(width 0)
@@ -6640,7 +4405,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 97.79) (xy 250.19 97.79)
+			(xy 248.92 127) (xy 251.46 127)
 		)
 		(stroke
 			(width 0)
@@ -6650,7 +4415,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 85.09) (xy 273.05 85.09)
+			(xy 269.24 114.3) (xy 281.94 114.3)
 		)
 		(stroke
 			(width 0)
@@ -6660,7 +4425,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 161.29) (xy 273.05 161.29)
+			(xy 269.24 190.5) (xy 281.94 190.5)
 		)
 		(stroke
 			(width 0)
@@ -6670,7 +4435,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 102.87) (xy 360.68 102.87)
+			(xy 367.03 132.08) (xy 353.06 132.08)
 		)
 		(stroke
 			(width 0)
@@ -6680,7 +4445,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 102.87) (xy 80.01 102.87)
+			(xy 76.2 132.08) (xy 86.36 132.08)
 		)
 		(stroke
 			(width 0)
@@ -6690,7 +4455,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 118.11) (xy 57.15 118.11)
+			(xy 63.5 147.32) (xy 43.18 147.32)
 		)
 		(stroke
 			(width 0)
@@ -6700,7 +4465,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 173.99) (xy 252.73 173.99)
+			(xy 251.46 203.2) (xy 254 203.2)
 		)
 		(stroke
 			(width 0)
@@ -6710,7 +4475,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 85.09) (xy 168.91 85.09)
+			(xy 165.1 114.3) (xy 173.99 114.3)
 		)
 		(stroke
 			(width 0)
@@ -6720,7 +4485,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 52.07) (xy 133.35 52.07)
+			(xy 147.32 81.28) (xy 134.62 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6730,7 +4495,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 151.13) (xy 135.89 151.13)
+			(xy 139.7 180.34) (xy 129.54 180.34)
 		)
 		(stroke
 			(width 0)
@@ -6740,7 +4505,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 97.79) (xy 59.69 97.79)
+			(xy 63.5 127) (xy 60.96 127)
 		)
 		(stroke
 			(width 0)
@@ -6750,7 +4515,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 52.07) (xy 146.05 49.53)
+			(xy 147.32 81.28) (xy 147.32 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6760,7 +4525,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 69.85) (xy 237.49 69.85)
+			(xy 243.84 99.06) (xy 229.87 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6770,7 +4535,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 97.79) (xy 148.59 95.25)
+			(xy 149.86 127) (xy 149.86 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6780,7 +4545,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 173.99) (xy 158.75 171.45)
+			(xy 160.02 203.2) (xy 160.02 200.66)
 		)
 		(stroke
 			(width 0)
@@ -6790,7 +4555,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 80.01) (xy 133.35 80.01)
+			(xy 139.7 109.22) (xy 129.54 109.22)
 		)
 		(stroke
 			(width 0)
@@ -6800,7 +4565,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 128.27) (xy 250.19 125.73)
+			(xy 251.46 157.48) (xy 251.46 154.94)
 		)
 		(stroke
 			(width 0)
@@ -6810,7 +4575,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 133.35) (xy 360.68 133.35)
+			(xy 367.03 162.56) (xy 353.06 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6820,7 +4585,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 146.05) (xy 120.65 146.05)
+			(xy 134.62 175.26) (xy 121.92 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6830,7 +4595,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 135.89) (xy 156.21 128.27)
+			(xy 157.48 165.1) (xy 157.48 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6840,7 +4605,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 97.79) (xy 260.35 100.33)
+			(xy 261.62 127) (xy 261.62 129.54)
 		)
 		(stroke
 			(width 0)
@@ -6850,7 +4615,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 148.59) (xy 237.49 148.59)
+			(xy 243.84 177.8) (xy 229.87 177.8)
 		)
 		(stroke
 			(width 0)
@@ -6860,7 +4625,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 146.05) (xy 237.49 146.05)
+			(xy 243.84 175.26) (xy 229.87 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6870,7 +4635,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 97.79) (xy 262.89 95.25)
+			(xy 264.16 127) (xy 264.16 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6880,7 +4645,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 133.35) (xy 68.58 133.35)
+			(xy 60.96 162.56) (xy 69.85 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6890,7 +4655,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 92.71) (xy 85.09 92.71)
+			(xy 78.74 121.92) (xy 86.36 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6900,7 +4665,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 173.99) (xy 262.89 171.45)
+			(xy 264.16 203.2) (xy 264.16 200.66)
 		)
 		(stroke
 			(width 0)
@@ -6910,7 +4675,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 72.39) (xy 295.91 72.39)
+			(xy 292.1 101.6) (xy 297.18 101.6)
 		)
 		(stroke
 			(width 0)
@@ -6920,7 +4685,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 52.07) (xy 156.21 49.53)
+			(xy 157.48 81.28) (xy 157.48 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6930,7 +4695,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 97.79) (xy 59.69 92.71)
+			(xy 60.96 127) (xy 60.96 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6940,7 +4705,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 107.95) (xy 80.01 107.95)
+			(xy 76.2 137.16) (xy 86.36 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6950,7 +4715,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 100.33) (xy 80.01 100.33)
+			(xy 76.2 129.54) (xy 86.36 129.54)
 		)
 		(stroke
 			(width 0)
@@ -6960,7 +4725,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 128.27) (xy 59.69 128.27)
+			(xy 63.5 157.48) (xy 60.96 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6970,7 +4735,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 107.95) (xy 57.15 107.95)
+			(xy 63.5 137.16) (xy 43.18 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6980,7 +4745,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 105.41) (xy 80.01 105.41)
+			(xy 76.2 134.62) (xy 86.36 134.62)
 		)
 		(stroke
 			(width 0)
@@ -6990,7 +4755,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 69.85) (xy 168.91 69.85)
+			(xy 165.1 99.06) (xy 170.18 99.06)
 		)
 		(stroke
 			(width 0)
@@ -7000,7 +4765,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 125.73) (xy 360.68 125.73)
+			(xy 367.03 154.94) (xy 353.06 154.94)
 		)
 		(stroke
 			(width 0)
@@ -7010,7 +4775,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 135.89) (xy 250.19 128.27)
+			(xy 251.46 165.1) (xy 251.46 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7020,7 +4785,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 97.79) (xy 252.73 95.25)
+			(xy 254 127) (xy 254 124.46)
 		)
 		(stroke
 			(width 0)
@@ -7030,7 +4795,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 59.69) (xy 156.21 52.07)
+			(xy 157.48 88.9) (xy 157.48 81.28)
 		)
 		(stroke
 			(width 0)
@@ -7040,7 +4805,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 115.57) (xy 360.68 115.57)
+			(xy 367.03 144.78) (xy 353.06 144.78)
 		)
 		(stroke
 			(width 0)
@@ -7050,7 +4815,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 52.07) (xy 250.19 49.53)
+			(xy 251.46 81.28) (xy 251.46 78.74)
 		)
 		(stroke
 			(width 0)
@@ -7060,7 +4825,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 123.19) (xy 360.68 123.19)
+			(xy 367.03 152.4) (xy 353.06 152.4)
 		)
 		(stroke
 			(width 0)
@@ -7070,7 +4835,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 74.93) (xy 133.35 74.93)
+			(xy 139.7 104.14) (xy 129.54 104.14)
 		)
 		(stroke
 			(width 0)
@@ -7080,7 +4845,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 146.05) (xy 273.05 146.05)
+			(xy 269.24 175.26) (xy 274.32 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7090,7 +4855,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 115.57) (xy 57.15 115.57)
+			(xy 63.5 144.78) (xy 43.18 144.78)
 		)
 		(stroke
 			(width 0)
@@ -7100,7 +4865,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 80.01) (xy 237.49 80.01)
+			(xy 243.84 109.22) (xy 229.87 109.22)
 		)
 		(stroke
 			(width 0)
@@ -7110,7 +4875,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 133.35) (xy 77.47 133.35)
+			(xy 69.85 162.56) (xy 78.74 162.56)
 		)
 		(stroke
 			(width 0)
@@ -7120,7 +4885,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 97.79) (xy 252.73 97.79)
+			(xy 251.46 127) (xy 254 127)
 		)
 		(stroke
 			(width 0)
@@ -7130,7 +4895,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 59.69) (xy 260.35 52.07)
+			(xy 261.62 88.9) (xy 261.62 81.28)
 		)
 		(stroke
 			(width 0)
@@ -7140,7 +4905,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 146.05) (xy 133.35 146.05)
+			(xy 139.7 175.26) (xy 134.62 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7150,7 +4915,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 173.99) (xy 260.35 176.53)
+			(xy 261.62 203.2) (xy 261.62 205.74)
 		)
 		(stroke
 			(width 0)
@@ -7160,7 +4925,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 173.99) (xy 146.05 176.53)
+			(xy 147.32 203.2) (xy 147.32 205.74)
 		)
 		(stroke
 			(width 0)
@@ -7170,7 +4935,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 171.45) (xy 247.65 173.99)
+			(xy 248.92 200.66) (xy 248.92 203.2)
 		)
 		(stroke
 			(width 0)
@@ -7180,7 +4945,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 95.25) (xy 143.51 97.79)
+			(xy 144.78 124.46) (xy 144.78 127)
 		)
 		(stroke
 			(width 0)
@@ -7190,7 +4955,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 148.59) (xy 133.35 148.59)
+			(xy 139.7 177.8) (xy 134.62 177.8)
 		)
 		(stroke
 			(width 0)
@@ -7200,7 +4965,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 97.79) (xy 77.47 97.79)
+			(xy 76.2 127) (xy 78.74 127)
 		)
 		(stroke
 			(width 0)
@@ -7210,7 +4975,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 148.59) (xy 273.05 148.59)
+			(xy 269.24 177.8) (xy 281.94 177.8)
 		)
 		(stroke
 			(width 0)
@@ -7220,7 +4985,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 52.07) (xy 168.91 52.07)
+			(xy 157.48 81.28) (xy 170.18 81.28)
 		)
 		(stroke
 			(width 0)
@@ -7230,7 +4995,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 173.99) (xy 260.35 173.99)
+			(xy 259.08 203.2) (xy 261.62 203.2)
 		)
 		(stroke
 			(width 0)
@@ -7240,7 +5005,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 100.33) (xy 360.68 100.33)
+			(xy 367.03 129.54) (xy 353.06 129.54)
 		)
 		(stroke
 			(width 0)
@@ -7250,7 +5015,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 72.39) (xy 290.83 72.39)
+			(xy 269.24 101.6) (xy 292.1 101.6)
 		)
 		(stroke
 			(width 0)
@@ -7260,7 +5025,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 110.49) (xy 360.68 110.49)
+			(xy 367.03 139.7) (xy 353.06 139.7)
 		)
 		(stroke
 			(width 0)
@@ -7270,7 +5035,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 80.01) (xy 186.69 80.01)
+			(xy 165.1 109.22) (xy 187.96 109.22)
 		)
 		(stroke
 			(width 0)
@@ -7280,7 +5045,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 128.27) (xy 260.35 125.73)
+			(xy 261.62 157.48) (xy 261.62 154.94)
 		)
 		(stroke
 			(width 0)
@@ -7290,7 +5055,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 74.93) (xy 273.05 74.93)
+			(xy 269.24 104.14) (xy 274.32 104.14)
 		)
 		(stroke
 			(width 0)
@@ -7300,7 +5065,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 72.39) (xy 168.91 72.39)
+			(xy 165.1 101.6) (xy 170.18 101.6)
 		)
 		(stroke
 			(width 0)
@@ -7310,7 +5075,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 173.99) (xy 262.89 173.99)
+			(xy 261.62 203.2) (xy 264.16 203.2)
 		)
 		(stroke
 			(width 0)
@@ -7320,7 +5085,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 95.25) (xy 153.67 97.79)
+			(xy 154.94 124.46) (xy 154.94 127)
 		)
 		(stroke
 			(width 0)
@@ -7330,7 +5095,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 133.35) (xy 68.58 135.89)
+			(xy 69.85 162.56) (xy 69.85 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7339,502 +5104,447 @@
 		(uuid "fcb1837e-46e6-4992-ae8b-7864a5a97a0c")
 	)
 	(label "ISO_MISO"
-		(at 360.68 118.11 180)
+		(at 353.06 147.32 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "00e77fe9-7784-4a76-8fdf-073ebfaafe95")
 	)
 	(label "SPI_SCLK"
-		(at 133.35 74.93 180)
+		(at 129.54 104.14 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "02fabd53-7b85-4b2c-a389-78dbe82c1b00")
 	)
 	(label "ADC_BUSY"
-		(at 237.49 156.21 180)
+		(at 229.87 185.42 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "031acfbc-af97-4afa-9586-da425210180e")
 	)
 	(label "ISO_CONVST"
-		(at 273.05 148.59 0)
+		(at 281.94 177.8 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "058dd284-ed0b-59c1-9615-c23a49c61e75")
 	)
 	(label "SPI_MISO"
-		(at 80.01 107.95 0)
+		(at 86.36 137.16 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "09868228-88c3-40f9-874e-be469ee217f0")
 	)
 	(label "FAULT_N"
-		(at 133.35 80.01 180)
+		(at 129.54 109.22 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "0e4df415-a27f-4613-9245-cd226e0b8e83")
 	)
 	(label "ISO_BUSY"
-		(at 360.68 130.81 180)
+		(at 353.06 160.02 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "0f655066-8132-4c25-97b3-86a5ee5b7d9f")
 	)
 	(label "ENABLE"
-		(at 133.35 69.85 180)
+		(at 129.54 99.06 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "129aa7f0-01fe-400d-b898-463c0847214a")
 	)
 	(label "ISO_CONVST"
-		(at 360.68 125.73 180)
+		(at 353.06 154.94 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "1442e3e2-a0b9-492f-a230-aa87f3773fe8")
 	)
 	(label "ISO_CS_ADC_B"
-		(at 360.68 123.19 180)
+		(at 353.06 152.4 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "167cc918-eedd-41a2-92c3-8ab519752513")
 	)
 	(label "SPI_MISO"
-		(at 237.49 80.01 180)
+		(at 229.87 109.22 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "1872543a-314d-4476-b4d3-8ae415147306")
 	)
 	(label "FAULT_N"
-		(at 80.01 102.87 0)
+		(at 86.36 132.08 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "18c203a3-a0a2-42cd-8ecf-ebbcf72333b7")
 	)
 	(label "SPI_CS_DAC"
-		(at 57.15 107.95 180)
+		(at 43.18 137.16 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "28bc555c-18a8-4448-9e98-761592c7f1fc")
 	)
 	(label "ADC_CONVST"
-		(at 237.49 148.59 180)
+		(at 229.87 177.8 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "2eb1a6c4-c52f-4009-a63d-5756bdb24259")
 	)
 	(label "SPI_CLR"
-		(at 80.01 110.49 0)
+		(at 86.36 139.7 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "34437238-ce29-477e-944c-b3923f09cd89")
 	)
 	(label "ISO_EN2"
-		(at 273.05 85.09 0)
+		(at 281.94 114.3 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "3567304c-0b1e-4611-9fe8-b6623d94604f")
 	)
 	(label "SPI_SCLK"
-		(at 57.15 102.87 180)
+		(at 43.18 132.08 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "38aaf531-5ea3-4ec9-b87b-8cb3ccb8a7a6")
 	)
 	(label "FAULT_N"
-		(at 87.63 140.97 180)
+		(at 85.09 170.18 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "39ff28f7-c14a-4654-a459-3fd14f2195b6")
 	)
 	(label "ADC_BUSY"
-		(at 57.15 118.11 180)
+		(at 43.18 147.32 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "4220d529-e0ad-445f-a162-24bd466564f1")
 	)
 	(label "ISO_EN2"
-		(at 168.91 161.29 0)
+		(at 173.99 190.5 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "59fd7c6e-ab60-403d-8058-cd29726ca360")
 	)
 	(label "SPI_LDAC"
-		(at 237.49 72.39 180)
+		(at 229.87 101.6 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6181005e-3e1a-4e38-a041-7227589a1c58")
 	)
 	(label "SPI_CS_ADC_B"
-		(at 57.15 110.49 180)
+		(at 43.18 139.7 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "683dbf65-249e-48b9-8a73-27010d6c7eef")
 	)
 	(label "ISO_SCLK"
-		(at 360.68 105.41 180)
+		(at 353.06 134.62 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6cfe1fc2-1fd7-44eb-a8af-351221a93643")
 	)
 	(label "ADC_RST"
-		(at 237.49 151.13 180)
+		(at 229.87 180.34 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "78ff0b03-4946-4c5b-b210-5598eb70e428")
 	)
 	(label "ISO_BUSY"
-		(at 273.05 156.21 0)
+		(at 281.94 185.42 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "7bf99c49-bd3a-5b29-bea4-b6b4b5b533d2")
 	)
 	(label "SPI_CS_DAC"
-		(at 237.49 74.93 180)
+		(at 229.87 104.14 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "891a2b21-c926-465a-90a0-f19925b0c58a")
 	)
 	(label "ISO_ENABLE"
-		(at 360.68 100.33 180)
+		(at 353.06 129.54 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "92ca30d6-e751-484e-bee7-0eb8494abd92")
 	)
 	(label "ISO_CS_ADC"
-		(at 360.68 110.49 180)
+		(at 353.06 139.7 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "949fa12c-b6e7-44a9-a4c6-e404e3f87956")
 	)
 	(label "SPI_MOSI"
-		(at 80.01 100.33 0)
+		(at 86.36 129.54 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a4c44aa0-d44b-45fc-9be5-89d75b93805c")
 	)
 	(label "ISO_EN2"
-		(at 360.68 133.35 180)
+		(at 353.06 162.56 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a5778e25-e5b2-4942-afa3-f94a05559cb4")
 	)
 	(label "ADC_RST"
-		(at 135.89 151.13 180)
+		(at 129.54 180.34 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "ad1b44de-7dcc-4644-be74-f273b281fb77")
 	)
 	(label "SPI_CS_ADC_B"
-		(at 237.49 146.05 180)
+		(at 229.87 175.26 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b490a94f-bba5-4875-861a-aee5ef09a894")
 	)
 	(label "ISO_CS_DAC"
-		(at 360.68 115.57 180)
+		(at 353.06 144.78 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b6560a39-cc12-4ede-9891-51da410978b5")
 	)
 	(label "SPI_MOSI"
-		(at 133.35 72.39 180)
+		(at 129.54 101.6 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b73f23cd-9ea3-4dea-b044-a2a57b2a1cda")
 	)
 	(label "ISO_ADC_RST"
-		(at 360.68 128.27 180)
+		(at 353.06 157.48 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "c565d7b1-7968-4f06-acb2-b4da7cdc9b40")
 	)
 	(label "ISO_MOSI"
-		(at 360.68 102.87 180)
+		(at 353.06 132.08 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "cb20932c-d9db-4ad5-bd6d-61eccceb313c")
 	)
 	(label "SPI_LDAC"
-		(at 80.01 105.41 0)
+		(at 86.36 134.62 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "d118b887-1af9-456a-a280-9187be67f3da")
 	)
 	(label "ADC_CONVST"
-		(at 57.15 113.03 180)
+		(at 43.18 142.24 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d22af61f-c638-426f-84d4-4439de298e2e")
 	)
 	(label "ENABLE"
-		(at 57.15 100.33 180)
+		(at 43.18 129.54 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "de2b859e-fff8-4ea5-be90-163f5ef44102")
 	)
 	(label "ISO_EN2"
-		(at 273.05 161.29 0)
+		(at 281.94 190.5 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "e571af4b-da1d-4ac0-b0f9-23b156730221")
 	)
 	(label "SPI_CS_ADC"
-		(at 237.49 69.85 180)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f0182615-25af-457a-ac72-cb2d4b4d817e")
-	)
-	(label "ADC_RST"
-		(at 57.15 115.57 180)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f321124c-e313-4bb9-9f80-f363ae24add3")
-	)
-	(label "ISO_LDAC"
-		(at 360.68 113.03 180)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f38fbee7-5f37-4188-8a1b-df80ae030452")
-	)
-	(label "SPI_CS_ADC"
-		(at 57.15 105.41 180)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f51e5dd5-c1b2-4847-af33-9058bc40fa6b")
-	)
-	(label "ISO_FAULT_N"
-		(at 360.68 107.95 180)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f7087a67-968b-4958-b86d-5a1d315e5331")
-	)
-	(label "ISO_EN2"
-		(at 168.91 85.09 0)
+		(at 229.87 99.06 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7842,10 +5552,54 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f84c570b-8969-4b88-b636-0447e172cc45")
+		(uuid "f0182615-25af-457a-ac72-cb2d4b4d817e")
 	)
-	(label "SPI_CLR"
-		(at 133.35 156.21 180)
+	(label "ADC_RST"
+		(at 43.18 144.78 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f321124c-e313-4bb9-9f80-f363ae24add3")
+	)
+	(label "ISO_LDAC"
+		(at 353.06 142.24 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f38fbee7-5f37-4188-8a1b-df80ae030452")
+	)
+	(label "SPI_CS_ADC"
+		(at 43.18 134.62 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f51e5dd5-c1b2-4847-af33-9058bc40fa6b")
+	)
+	(label "ISO_FAULT_N"
+		(at 353.06 137.16 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7087a67-968b-4958-b86d-5a1d315e5331")
+	)
+	(label "ISO_EN2"
+		(at 173.99 114.3 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7853,22 +5607,33 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "f8c73fee-344d-4dbc-bd28-b4358d293fce")
+		(uuid "f84c570b-8969-4b88-b636-0447e172cc45")
 	)
-	(label "ISO_CLR"
-		(at 360.68 120.65 180)
+	(label "SPI_CLR"
+		(at 129.54 185.42 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
+		)
+		(uuid "f8c73fee-344d-4dbc-bd28-b4358d293fce")
+	)
+	(label "ISO_CLR"
+		(at 353.06 149.86 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "fb6cb4b6-9880-47f1-89f0-3f7193c86e1b")
 	)
 	(hierarchical_label "ISO_SCLK"
 		(shape output)
-		(at 168.91 74.93 0)
+		(at 170.18 104.14 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7880,7 +5645,7 @@
 	)
 	(hierarchical_label "ISO_ENABLE"
 		(shape output)
-		(at 168.91 69.85 0)
+		(at 170.18 99.06 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7892,7 +5657,7 @@
 	)
 	(hierarchical_label "ISO_CS_ADC"
 		(shape output)
-		(at 273.05 69.85 0)
+		(at 274.32 99.06 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7904,7 +5669,7 @@
 	)
 	(hierarchical_label "ISO_FAULT_N"
 		(shape input)
-		(at 191.77 80.01 0)
+		(at 193.04 109.22 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7916,7 +5681,7 @@
 	)
 	(hierarchical_label "ISO_MISO"
 		(shape input)
-		(at 316.23 80.01 0)
+		(at 317.5 109.22 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7928,7 +5693,7 @@
 	)
 	(hierarchical_label "ISO_LDAC"
 		(shape output)
-		(at 295.91 72.39 0)
+		(at 297.18 101.6 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7940,7 +5705,7 @@
 	)
 	(hierarchical_label "ISO_ADC_RST"
 		(shape output)
-		(at 171.45 151.13 0)
+		(at 172.72 180.34 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7952,7 +5717,7 @@
 	)
 	(hierarchical_label "ISO_CS_ADC_B"
 		(shape output)
-		(at 273.05 146.05 0)
+		(at 274.32 175.26 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7964,7 +5729,7 @@
 	)
 	(hierarchical_label "ISO_MOSI"
 		(shape output)
-		(at 168.91 72.39 0)
+		(at 170.18 101.6 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7976,7 +5741,7 @@
 	)
 	(hierarchical_label "ISO_CLR"
 		(shape output)
-		(at 191.77 156.21 0)
+		(at 193.04 185.42 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -7988,7 +5753,7 @@
 	)
 	(hierarchical_label "ISO_CS_DAC"
 		(shape output)
-		(at 273.05 74.93 0)
+		(at 274.32 104.14 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -8000,7 +5765,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 260.35 100.33 0)
+		(at 261.62 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8010,7 +5775,7 @@
 		(dnp no)
 		(uuid "03a92f9d-0086-4f7e-a393-aae65f33864b")
 		(property "Reference" "#PWR073"
-			(at 260.35 100.33 0)
+			(at 261.62 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8022,7 +5787,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 260.35 104.6353 0)
+			(at 261.62 133.8453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8033,7 +5798,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 100.33 0)
+			(at 261.62 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8045,7 +5810,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 100.33 0)
+			(at 261.62 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8057,7 +5822,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 260.35 100.33 0)
+			(at 261.62 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8082,7 +5847,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 260.35 125.73 0)
+		(at 261.62 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8092,7 +5857,7 @@
 		(dnp no)
 		(uuid "04cf0a1f-8245-4d39-a5e7-2fea431f6bfe")
 		(property "Reference" "#PWR95002"
-			(at 260.35 125.73 0)
+			(at 261.62 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8104,7 +5869,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 260.35 122.1359 0)
+			(at 261.62 151.3459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8115,7 +5880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 125.73 0)
+			(at 261.62 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8127,7 +5892,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 125.73 0)
+			(at 261.62 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8139,7 +5904,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
-			(at 260.35 125.73 0)
+			(at 261.62 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8164,7 +5929,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 237.49 135.89 0)
+		(at 238.76 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8174,7 +5939,7 @@
 		(dnp no)
 		(uuid "056ac8c0-2774-5dd2-992f-7b36a7fb9443")
 		(property "Reference" "#PWR94005"
-			(at 237.49 135.89 0)
+			(at 238.76 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8186,7 +5951,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 140.1953 0)
+			(at 238.76 169.4053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8197,7 +5962,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 135.89 0)
+			(at 238.76 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8209,7 +5974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 135.89 0)
+			(at 238.76 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8221,7 +5986,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 135.89 0)
+			(at 238.76 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8246,7 +6011,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 290.83 68.58 0)
+		(at 292.1 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8256,7 +6021,7 @@
 		(dnp no)
 		(uuid "08b3b67f-c2eb-5b2a-a793-8cf77680ce13")
 		(property "Reference" "R43"
-			(at 292.735 67.31 0)
+			(at 294.005 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8268,7 +6033,7 @@
 			)
 		)
 		(property "Value" "100k 1% 0603"
-			(at 292.735 69.85 0)
+			(at 294.005 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8280,7 +6045,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0603_1608Metric"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8292,7 +6057,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8304,7 +6069,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8316,7 +6081,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8328,7 +6093,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8340,7 +6105,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8352,7 +6117,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8364,7 +6129,7 @@
 			)
 		)
 		(property "Note" "ISO_FAULT_N idle high (not faulted) until Rev 2 logic drives it low"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8376,7 +6141,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8388,7 +6153,7 @@
 			)
 		)
 		(property "Sim.Params" "r=100000"
-			(at 290.83 68.58 0)
+			(at 292.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8416,7 +6181,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 273.05 135.89 0)
+		(at 274.32 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8426,7 +6191,7 @@
 		(dnp no)
 		(uuid "0cd57aee-f4e4-4c59-8b48-fafb061d4398")
 		(property "Reference" "#PWR074"
-			(at 273.05 135.89 0)
+			(at 274.32 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8438,7 +6203,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 273.05 140.1953 0)
+			(at 274.32 169.4053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8449,7 +6214,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 273.05 135.89 0)
+			(at 274.32 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8461,7 +6226,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 135.89 0)
+			(at 274.32 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8473,7 +6238,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 273.05 135.89 0)
+			(at 274.32 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8498,7 +6263,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 146.05 100.33 0)
+		(at 147.32 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8508,7 +6273,7 @@
 		(dnp no)
 		(uuid "0ff966be-bc07-48bc-b964-054d8e380d5b")
 		(property "Reference" "#PWR059"
-			(at 146.05 100.33 0)
+			(at 147.32 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8520,7 +6285,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 104.6353 0)
+			(at 147.32 133.8453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8531,7 +6296,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 100.33 0)
+			(at 147.32 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8543,7 +6308,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 100.33 0)
+			(at 147.32 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8555,7 +6320,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 146.05 100.33 0)
+			(at 147.32 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8580,7 +6345,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 156.21 49.53 0)
+		(at 157.48 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8590,7 +6355,7 @@
 		(dnp no)
 		(uuid "13c90976-6951-578d-9913-32dd2658bc08")
 		(property "Reference" "#PWR0410"
-			(at 156.21 49.53 0)
+			(at 157.48 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8602,7 +6367,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 156.21 45.9359 0)
+			(at 157.48 75.1459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8613,7 +6378,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 49.53 0)
+			(at 157.48 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8625,7 +6390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 49.53 0)
+			(at 157.48 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8637,7 +6402,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
-			(at 156.21 49.53 0)
+			(at 157.48 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8662,7 +6427,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 156.21 176.53 0)
+		(at 157.48 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8672,7 +6437,7 @@
 		(dnp no)
 		(uuid "1a100fc7-f2ab-471d-8789-35d984b9dee9")
 		(property "Reference" "#PWR071"
-			(at 156.21 176.53 0)
+			(at 157.48 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8684,7 +6449,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 156.21 180.8353 0)
+			(at 157.48 210.0453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8695,7 +6460,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 176.53 0)
+			(at 157.48 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8707,7 +6472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 176.53 0)
+			(at 157.48 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8719,7 +6484,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 156.21 176.53 0)
+			(at 157.48 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8744,7 +6509,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 168.91 135.89 0)
+		(at 170.18 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8754,7 +6519,7 @@
 		(dnp no)
 		(uuid "2475c1ce-93bf-55ed-a982-8064b2cae812")
 		(property "Reference" "#PWR0411"
-			(at 168.91 135.89 0)
+			(at 170.18 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8766,7 +6531,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 168.91 140.1953 0)
+			(at 170.18 169.4053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8777,7 +6542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 135.89 0)
+			(at 170.18 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8789,7 +6554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 135.89 0)
+			(at 170.18 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8801,7 +6566,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 168.91 135.89 0)
+			(at 170.18 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8826,7 +6591,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 250.19 100.33 0)
+		(at 251.46 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8836,7 +6601,7 @@
 		(dnp no)
 		(uuid "2b4ab465-3a65-5e95-8c45-c478e09df693")
 		(property "Reference" "#PWR94002"
-			(at 250.19 100.33 0)
+			(at 251.46 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8848,7 +6613,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.19 104.6353 0)
+			(at 251.46 133.8453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8859,7 +6624,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 100.33 0)
+			(at 251.46 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8871,7 +6636,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 100.33 0)
+			(at 251.46 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8883,7 +6648,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.19 100.33 0)
+			(at 251.46 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8908,7 +6673,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 120.65 153.67 0)
+		(at 121.92 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8918,7 +6683,7 @@
 		(dnp no)
 		(uuid "30102883-973a-4cd0-a71d-c02cfa9ff38e")
 		(property "Reference" "#PWR061"
-			(at 120.65 153.67 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8930,7 +6695,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 157.9753 0)
+			(at 121.92 187.1853 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8941,7 +6706,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 153.67 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8953,7 +6718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 153.67 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8965,7 +6730,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 120.65 153.67 0)
+			(at 121.92 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8990,7 +6755,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 68.58 135.89 0)
+		(at 69.85 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9000,7 +6765,7 @@
 		(dnp no)
 		(uuid "34779e8e-693c-5aa8-b9f6-53ffa604b05f")
 		(property "Reference" "#PWR0403"
-			(at 68.58 135.89 0)
+			(at 69.85 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9012,7 +6777,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 140.1953 0)
+			(at 69.85 169.4053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9023,7 +6788,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 135.89 0)
+			(at 69.85 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9035,7 +6800,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 135.89 0)
+			(at 69.85 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9047,7 +6812,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 68.58 135.89 0)
+			(at 69.85 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9072,7 +6837,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 273.05 55.88 0)
+		(at 274.32 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9082,7 +6847,7 @@
 		(dnp no)
 		(uuid "367d2b74-aee6-475b-9e70-e1255b01a69f")
 		(property "Reference" "C19"
-			(at 276.225 54.61 0)
+			(at 277.495 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9094,7 +6859,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 276.225 57.15 0)
+			(at 277.495 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9106,7 +6871,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9118,7 +6883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9130,7 +6895,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9142,7 +6907,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9154,7 +6919,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9166,7 +6931,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9178,7 +6943,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9190,7 +6955,7 @@
 			)
 		)
 		(property "Note" "at U7 VCC2 (pin 16) to GND2"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9202,7 +6967,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9214,7 +6979,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 273.05 55.88 0)
+			(at 274.32 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9242,7 +7007,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 237.49 55.88 0)
+		(at 238.76 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9252,7 +7017,7 @@
 		(dnp no)
 		(uuid "3ffd7f73-d212-4ee1-9736-217299495f8d")
 		(property "Reference" "C17"
-			(at 234.315 54.61 0)
+			(at 235.585 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9264,7 +7029,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 234.315 57.15 0)
+			(at 235.585 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9276,7 +7041,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9288,7 +7053,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9300,7 +7065,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9312,7 +7077,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9324,7 +7089,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9336,7 +7101,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9348,7 +7113,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9360,7 +7125,7 @@
 			)
 		)
 		(property "Note" "at U7 VCC1 (pin 1) to GND1"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9372,7 +7137,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9384,7 +7149,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 237.49 55.88 0)
+			(at 238.76 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9412,7 +7177,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 186.69 72.39 0)
+		(at 187.96 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9422,7 +7187,7 @@
 		(dnp no)
 		(uuid "45e97dec-aaf7-5627-8150-b03045c6879a")
 		(property "Reference" "#PWR0402"
-			(at 186.69 72.39 0)
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9434,7 +7199,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 186.69 68.7959 0)
+			(at 187.96 98.0059 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9445,7 +7210,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 72.39 0)
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9457,7 +7222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 72.39 0)
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9469,7 +7234,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
-			(at 186.69 72.39 0)
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9494,7 +7259,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 146.05 176.53 0)
+		(at 147.32 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9504,7 +7269,7 @@
 		(dnp no)
 		(uuid "53b6bdc0-a89b-491c-969a-b201533f4031")
 		(property "Reference" "#PWR067"
-			(at 146.05 176.53 0)
+			(at 147.32 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9516,7 +7281,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 180.8353 0)
+			(at 147.32 210.0453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9527,7 +7292,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 176.53 0)
+			(at 147.32 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9539,7 +7304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 176.53 0)
+			(at 147.32 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9551,7 +7316,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 146.05 176.53 0)
+			(at 147.32 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9576,7 +7341,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 311.15 72.39 0)
+		(at 312.42 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9586,7 +7351,7 @@
 		(dnp no)
 		(uuid "59d05569-aa07-5e89-824c-d1f0ccaa1294")
 		(property "Reference" "#PWR94003"
-			(at 311.15 72.39 0)
+			(at 312.42 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9598,7 +7363,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 311.15 68.7959 0)
+			(at 312.42 98.0059 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9609,7 +7374,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 311.15 72.39 0)
+			(at 312.42 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9621,7 +7386,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 72.39 0)
+			(at 312.42 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9633,7 +7398,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 311.15 72.39 0)
+			(at 312.42 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9658,7 +7423,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO7740")
-		(at 151.13 153.67 0)
+		(at 152.4 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9668,7 +7433,7 @@
 		(dnp no)
 		(uuid "5c733476-d4d9-58ab-bc47-abc113d1314e")
 		(property "Reference" "U19"
-			(at 140.97 172.72 0)
+			(at 142.24 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9680,7 +7445,7 @@
 			)
 		)
 		(property "Value" "ISO7740FDWR"
-			(at 140.97 175.26 0)
+			(at 142.24 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9692,7 +7457,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOIC-16W_7.5x10.3mm_P1.27mm"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9704,7 +7469,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso7741.pdf"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9716,7 +7481,7 @@
 			)
 		)
 		(property "Description" "4-channel 3/1 reinforced digital isolator, 5 kVrms, 100 Mbps, output enables, SOIC-16 DW"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9728,7 +7493,7 @@
 			)
 		)
 		(property "MPN" "ISO7740FDWR"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9740,7 +7505,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9752,7 +7517,7 @@
 			)
 		)
 		(property "LCSC" "C2865567"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9764,7 +7529,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9776,7 +7541,7 @@
 			)
 		)
 		(property "Note" "Default output LOW (F): A = ENABLE, B = MOSI, C = SCLK -> board; D = FAULT_N board -> FPGA (pulled up by R12). With J3 unplugged or the FPGA unpowered ISO_ENABLE / ISO_SCLK / ISO_MOSI are LOW: PhotoMOS open."
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9788,7 +7553,7 @@
 			)
 		)
 		(property "Alternate" "No drop-in: three forward channels are used, so ISO7742F does not fit. Same part elsewhere: DigiKey 296-48141-1-ND (0 on DigiKey.ca 2026-11-18) or the ISO7741FDW tube"
-			(at 151.13 153.67 0)
+			(at 152.4 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9858,7 +7623,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3_FPGA")
-		(at 250.19 125.73 0)
+		(at 251.46 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9868,7 +7633,7 @@
 		(dnp no)
 		(uuid "66ff16fa-7ee1-5d21-b042-d505bd9875d4")
 		(property "Reference" "#PWR94001"
-			(at 250.19 125.73 0)
+			(at 251.46 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9880,7 +7645,7 @@
 			)
 		)
 		(property "Value" "+3V3_FPGA"
-			(at 250.19 122.1359 0)
+			(at 251.46 151.3459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9891,7 +7656,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 125.73 0)
+			(at 251.46 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9903,7 +7668,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 125.73 0)
+			(at 251.46 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9915,7 +7680,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.19 125.73 0)
+			(at 251.46 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9940,7 +7705,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 360.68 138.43 0)
+		(at 361.95 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9950,7 +7715,7 @@
 		(dnp no)
 		(uuid "6e379dbc-fd40-4274-9429-4d6d56a8de19")
 		(property "Reference" "#PWR080"
-			(at 360.68 138.43 0)
+			(at 361.95 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9962,7 +7727,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 360.68 142.7353 0)
+			(at 361.95 171.9453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9973,7 +7738,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 360.68 138.43 0)
+			(at 361.95 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9985,7 +7750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 138.43 0)
+			(at 361.95 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9997,7 +7762,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 360.68 138.43 0)
+			(at 361.95 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10022,7 +7787,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 133.35 135.89 0)
+		(at 134.62 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10032,7 +7797,7 @@
 		(dnp no)
 		(uuid "6f0d0a83-41e1-445e-a84e-1a96e2600a1b")
 		(property "Reference" "#PWR063"
-			(at 133.35 135.89 0)
+			(at 134.62 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10044,7 +7809,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 140.1953 0)
+			(at 134.62 169.4053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10055,7 +7820,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 135.89 0)
+			(at 134.62 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10067,7 +7832,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 135.89 0)
+			(at 134.62 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10079,7 +7844,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 133.35 135.89 0)
+			(at 134.62 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10104,7 +7869,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 133.35 59.69 0)
+		(at 134.62 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10114,7 +7879,7 @@
 		(dnp no)
 		(uuid "760a5df2-1668-57bd-bfc4-82dbcb53b195")
 		(property "Reference" "#PWR0406"
-			(at 133.35 59.69 0)
+			(at 134.62 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10126,7 +7891,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 63.9953 0)
+			(at 134.62 93.2053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10137,7 +7902,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 59.69 0)
+			(at 134.62 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10149,7 +7914,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 59.69 0)
+			(at 134.62 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10161,7 +7926,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 133.35 59.69 0)
+			(at 134.62 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10186,7 +7951,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3_FPGA")
-		(at 68.58 90.17 0)
+		(at 69.85 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10196,7 +7961,7 @@
 		(dnp no)
 		(uuid "7703243d-3897-552a-90fa-d27d126d4f61")
 		(property "Reference" "#PWR0401"
-			(at 68.58 90.17 0)
+			(at 69.85 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10208,7 +7973,7 @@
 			)
 		)
 		(property "Value" "+3V3_FPGA"
-			(at 68.58 86.5759 0)
+			(at 69.85 115.7859 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10219,7 +7984,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 90.17 0)
+			(at 69.85 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10231,7 +7996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 90.17 0)
+			(at 69.85 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10243,7 +8008,7 @@
 			)
 		)
 		(property "Description" "FPGA-side 3.3 V rail from J3 (isolator side 1), not a board rail"
-			(at 68.58 90.17 0)
+			(at 69.85 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10268,7 +8033,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 290.83 64.77 0)
+		(at 292.1 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10278,7 +8043,7 @@
 		(dnp no)
 		(uuid "7bb953af-cc54-4338-b6e9-9d40aa178b99")
 		(property "Reference" "#PWR076"
-			(at 290.83 64.77 0)
+			(at 292.1 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10290,7 +8055,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 290.83 61.1759 0)
+			(at 292.1 90.3859 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10301,7 +8066,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 290.83 64.77 0)
+			(at 292.1 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10313,7 +8078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 290.83 64.77 0)
+			(at 292.1 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10325,7 +8090,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
-			(at 290.83 64.77 0)
+			(at 292.1 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10350,7 +8115,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Conn_01x15")
-		(at 370.84 118.11 0)
+		(at 372.11 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10360,7 +8125,7 @@
 		(dnp yes)
 		(uuid "80b0e2a0-ff69-4fea-9e02-8aec92999c2d")
 		(property "Reference" "J4"
-			(at 364.49 90.17 0)
+			(at 365.76 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10371,7 +8136,7 @@
 			)
 		)
 		(property "Value" "ISO_TEST 1x15 2.54mm"
-			(at 364.49 92.71 0)
+			(at 365.76 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10382,7 +8147,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:PinHeader_1x15_P2.54mm_Vertical"
-			(at 370.84 118.11 0)
+			(at 372.11 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10395,7 +8160,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 118.11 0)
+			(at 372.11 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10408,7 +8173,7 @@
 			)
 		)
 		(property "Description" "pin header 1x15, 2.54 mm, vertical"
-			(at 370.84 118.11 0)
+			(at 372.11 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10421,7 +8186,7 @@
 			)
 		)
 		(property "MPN" "TBD"
-			(at 370.84 118.11 0)
+			(at 372.11 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10434,7 +8199,7 @@
 			)
 		)
 		(property "Manufacturer" "TBD"
-			(at 370.84 118.11 0)
+			(at 372.11 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10447,7 +8212,7 @@
 			)
 		)
 		(property "LCSC" "TBD"
-			(at 370.84 118.11 0)
+			(at 372.11 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10460,7 +8225,7 @@
 			)
 		)
 		(property "Note" "Board-side test header. 1 ISO_ENABLE, 2 ISO_MOSI, 3 ISO_SCLK, 4 ISO_FAULT_N, 5 ISO_CS_ADC, 6 ISO_LDAC, 7 ISO_CS_DAC, 8 ISO_MISO, 9 ISO_CLR, 10 ISO_CS_ADC_B, 11 ISO_CONVST, 12 ISO_ADC_RST, 13 ISO_BUSY, 14 ISO_EN2, 15 ISO_GND. Shunt on 14-15 pulls EN2 of U6, U7, U19 and U20 low = all board-side isolator outputs high-impedance, so the bus can be driven from this header. Open for normal (isolated) operation. No +3V3 on purpose."
-			(at 370.84 118.11 0)
+			(at 372.11 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10528,7 +8293,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 156.21 100.33 0)
+		(at 157.48 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10538,7 +8303,7 @@
 		(dnp no)
 		(uuid "816a9987-4f6f-5459-a5f0-87493ff6de28")
 		(property "Reference" "#PWR0408"
-			(at 156.21 100.33 0)
+			(at 157.48 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10550,7 +8315,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 156.21 104.6353 0)
+			(at 157.48 133.8453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10561,7 +8326,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 100.33 0)
+			(at 157.48 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10573,7 +8338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 100.33 0)
+			(at 157.48 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,7 +8350,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 156.21 100.33 0)
+			(at 157.48 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10610,7 +8375,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 250.19 176.53 0)
+		(at 251.46 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10620,7 +8385,7 @@
 		(dnp no)
 		(uuid "8c5c8e6d-31db-42ed-aec9-4dd36036488c")
 		(property "Reference" "#PWR95003"
-			(at 250.19 176.53 0)
+			(at 251.46 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10632,7 +8397,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 250.19 180.8353 0)
+			(at 251.46 210.0453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10643,7 +8408,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 176.53 0)
+			(at 251.46 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10655,7 +8420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 176.53 0)
+			(at 251.46 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10667,7 +8432,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 250.19 176.53 0)
+			(at 251.46 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10692,7 +8457,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 168.91 59.69 0)
+		(at 170.18 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10702,7 +8467,7 @@
 		(dnp no)
 		(uuid "8c5f095c-6d80-56f0-9dd3-9c26e36ba442")
 		(property "Reference" "#PWR0404"
-			(at 168.91 59.69 0)
+			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10714,7 +8479,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 168.91 63.9953 0)
+			(at 170.18 93.2053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10725,7 +8490,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 59.69 0)
+			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10737,7 +8502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 59.69 0)
+			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10749,7 +8514,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 168.91 59.69 0)
+			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10774,7 +8539,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 186.69 163.83 0)
+		(at 187.96 193.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10784,7 +8549,7 @@
 		(dnp no)
 		(uuid "8f309daf-509c-5735-8114-6e52844830da")
 		(property "Reference" "#PWR0409"
-			(at 186.69 163.83 0)
+			(at 187.96 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10796,7 +8561,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 186.69 168.1353 0)
+			(at 187.96 197.3453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10807,7 +8572,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 163.83 0)
+			(at 187.96 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10819,7 +8584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 163.83 0)
+			(at 187.96 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10831,7 +8596,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 186.69 163.83 0)
+			(at 187.96 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10856,7 +8621,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3_FPGA")
-		(at 146.05 49.53 0)
+		(at 147.32 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10866,7 +8631,7 @@
 		(dnp no)
 		(uuid "91c4fdbf-ac9d-4d01-bf19-c3665605c532")
 		(property "Reference" "#PWR055"
-			(at 146.05 49.53 0)
+			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10878,7 +8643,7 @@
 			)
 		)
 		(property "Value" "+3V3_FPGA"
-			(at 146.05 45.9359 0)
+			(at 147.32 75.1459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10889,7 +8654,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 49.53 0)
+			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10901,7 +8666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 49.53 0)
+			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10913,7 +8678,7 @@
 			)
 		)
 		(property "Description" "FPGA-side 3.3 V rail from J3 (isolator side 1), not a board rail"
-			(at 146.05 49.53 0)
+			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10938,7 +8703,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 186.69 160.02 0)
+		(at 187.96 189.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10948,7 +8713,7 @@
 		(dnp no)
 		(uuid "95fd0af1-5b73-57b1-a67d-e5b41867e19d")
 		(property "Reference" "R42"
-			(at 188.595 158.75 0)
+			(at 189.865 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10960,7 +8725,7 @@
 			)
 		)
 		(property "Value" "100k 1% 0603"
-			(at 188.595 161.29 0)
+			(at 189.865 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10972,7 +8737,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0603_1608Metric"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10984,7 +8749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10996,7 +8761,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11008,7 +8773,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11020,7 +8785,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11032,7 +8797,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11044,7 +8809,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11056,7 +8821,7 @@
 			)
 		)
 		(property "Note" "ISO_FAULT_N idle high (not faulted) until Rev 2 logic drives it low"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11068,7 +8833,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11080,7 +8845,7 @@
 			)
 		)
 		(property "Sim.Params" "r=100000"
-			(at 186.69 160.02 0)
+			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11108,7 +8873,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 85.09 92.71 0)
+		(at 86.36 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11118,7 +8883,7 @@
 		(dnp no)
 		(uuid "9cc8bfe5-e0d3-4fc3-ab54-9a90671786b1")
 		(property "Reference" "TP13"
-			(at 86.36 86.995 0)
+			(at 87.63 116.205 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11130,7 +8895,7 @@
 			)
 		)
 		(property "Value" "+3V3_FPGA"
-			(at 86.36 89.535 0)
+			(at 87.63 118.745 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11142,7 +8907,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_Pad_D1.2mm"
-			(at 85.09 92.71 0)
+			(at 86.36 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11154,7 +8919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 92.71 0)
+			(at 86.36 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11166,7 +8931,7 @@
 			)
 		)
 		(property "Description" "test pad 1.2 mm (bare copper)"
-			(at 85.09 92.71 0)
+			(at 86.36 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11178,7 +8943,7 @@
 			)
 		)
 		(property "Note" "bench probe pad"
-			(at 85.09 92.71 0)
+			(at 86.36 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11203,7 +8968,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 260.35 176.53 0)
+		(at 261.62 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11213,7 +8978,7 @@
 		(dnp no)
 		(uuid "a09d28e6-5a8a-45e8-8ad7-fe235d6aa9f0")
 		(property "Reference" "#PWR077"
-			(at 260.35 176.53 0)
+			(at 261.62 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11225,7 +8990,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 260.35 180.8353 0)
+			(at 261.62 210.0453 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11236,7 +9001,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 176.53 0)
+			(at 261.62 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11248,7 +9013,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 176.53 0)
+			(at 261.62 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11260,7 +9025,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 260.35 176.53 0)
+			(at 261.62 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11285,7 +9050,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Conn_02x13_Odd_Even")
-		(at 67.31 113.03 0)
+		(at 68.58 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11295,7 +9060,7 @@
 		(dnp yes)
 		(uuid "a79bab1a-7c69-4449-8e6a-1b545fd5ec9c")
 		(property "Reference" "J3"
-			(at 68.58 143.51 0)
+			(at 69.85 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11306,7 +9071,7 @@
 			)
 		)
 		(property "Value" "FPGA_IF 2x13 2.54mm (Red Pitaya E1)"
-			(at 68.58 146.05 0)
+			(at 69.85 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11317,7 +9082,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:IDC-Header_2x13_P2.54mm_Vertical"
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11329,7 +9094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11341,7 +9106,7 @@
 			)
 		)
 		(property "Description" "IDC header 2x13, 2.54 mm, shrouded"
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11353,7 +9118,7 @@
 			)
 		)
 		(property "MPN" "302-S261"
-			(at 68.58 148.59 0)
+			(at 69.85 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11364,7 +9129,7 @@
 			)
 		)
 		(property "Manufacturer" "On Shore Technology"
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11376,7 +9141,7 @@
 			)
 		)
 		(property "LCSC" "C9040"
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11388,7 +9153,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11400,7 +9165,7 @@
 			)
 		)
 		(property "Note" "Pin-for-pin copy of Red Pitaya extension connector E1 (2x13, 2.54 mm; straight 26-way ribbon): 1-2 +3V3, 25-26 GND, 5 SPI_MISO, 7 SPI_CS_DAC, 9 SPI_CS_ADC2, 11 SPI_CS_ADC, 12 FAULT_N, 13 SPI_SCLK, 15 SPI_MOSI, 17 ENABLE. Pin order set by the PCB placement (J3 pin 1 down: 17 ... 5 run like U6 A-D, U7 A-D). 3 / 4 = Red Pitaya external trigger in / out, left free. One SPI bus, three chip selects. See ICD_J3.md"
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11412,7 +9177,7 @@
 			)
 		)
 		(property "Alternate" "LCSC C9040 = BOOMELE 2.54-2*13P; DigiKey ED10526-ND; ribbon socket BOOMELE C16471"
-			(at 67.31 113.03 0)
+			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11512,7 +9277,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3_FPGA")
-		(at 146.05 125.73 0)
+		(at 147.32 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11522,7 +9287,7 @@
 		(dnp no)
 		(uuid "ab38831c-6586-4017-af4f-5cc2dbad333c")
 		(property "Reference" "#PWR056"
-			(at 146.05 125.73 0)
+			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11534,7 +9299,7 @@
 			)
 		)
 		(property "Value" "+3V3_FPGA"
-			(at 146.05 122.1359 0)
+			(at 147.32 151.3459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11545,7 +9310,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 125.73 0)
+			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11557,7 +9322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 125.73 0)
+			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11569,7 +9334,7 @@
 			)
 		)
 		(property "Description" "FPGA-side 3.3 V rail from J3 (isolator side 1), not a board rail"
-			(at 146.05 125.73 0)
+			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11594,7 +9359,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 92.71 140.97 0)
+		(at 93.98 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11604,7 +9369,7 @@
 		(dnp no)
 		(uuid "ac212ed7-33e4-4722-9d0b-a07b7bda661f")
 		(property "Reference" "TP15"
-			(at 93.98 135.255 0)
+			(at 95.25 164.465 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11616,7 +9381,7 @@
 			)
 		)
 		(property "Value" "FAULT_N"
-			(at 93.98 137.795 0)
+			(at 95.25 167.005 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11628,7 +9393,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_Pad_D1.2mm"
-			(at 92.71 140.97 0)
+			(at 93.98 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11640,7 +9405,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 140.97 0)
+			(at 93.98 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11652,7 +9417,7 @@
 			)
 		)
 		(property "Description" "test pad 1.2 mm (bare copper)"
-			(at 92.71 140.97 0)
+			(at 93.98 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11664,7 +9429,7 @@
 			)
 		)
 		(property "Note" "bench probe pad"
-			(at 92.71 140.97 0)
+			(at 93.98 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11689,7 +9454,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 237.49 59.69 0)
+		(at 238.76 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11699,7 +9464,7 @@
 		(dnp no)
 		(uuid "aceda9d0-8b59-4472-9818-e8018d83d540")
 		(property "Reference" "#PWR068"
-			(at 237.49 59.69 0)
+			(at 238.76 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11711,7 +9476,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 63.9953 0)
+			(at 238.76 93.2053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11722,7 +9487,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 59.69 0)
+			(at 238.76 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11734,7 +9499,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 59.69 0)
+			(at 238.76 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11746,7 +9511,7 @@
 			)
 		)
 		(property "Description" "FPGA-side ground from J3 (isolator side 1), separate from board ISO_GND"
-			(at 237.49 59.69 0)
+			(at 238.76 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11771,7 +9536,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 168.91 55.88 0)
+		(at 170.18 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11781,7 +9546,7 @@
 		(dnp no)
 		(uuid "af6cc6d0-abc9-48cc-9e78-c317e6dd52eb")
 		(property "Reference" "C18"
-			(at 172.085 54.61 0)
+			(at 173.355 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11793,7 +9558,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 172.085 57.15 0)
+			(at 173.355 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11805,7 +9570,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11817,7 +9582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11829,7 +9594,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11841,7 +9606,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11853,7 +9618,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11865,7 +9630,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11877,7 +9642,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11889,7 +9654,7 @@
 			)
 		)
 		(property "Note" "at U6 VCC2 (pin 16) to GND2"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11901,7 +9666,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11913,7 +9678,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 168.91 55.88 0)
+			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11941,7 +9706,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 273.05 59.69 0)
+		(at 274.32 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11951,7 +9716,7 @@
 		(dnp no)
 		(uuid "b56b0600-304a-43d4-ab68-a0d4a00e0acb")
 		(property "Reference" "#PWR072"
-			(at 273.05 59.69 0)
+			(at 274.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11963,7 +9728,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 273.05 63.9953 0)
+			(at 274.32 93.2053 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11974,7 +9739,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 273.05 59.69 0)
+			(at 274.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11986,7 +9751,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 59.69 0)
+			(at 274.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11998,7 +9763,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"ISO_GND\" , ground"
-			(at 273.05 59.69 0)
+			(at 274.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12023,7 +9788,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO7741")
-		(at 151.13 77.47 0)
+		(at 152.4 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12033,7 +9798,7 @@
 		(dnp no)
 		(uuid "b6e3a550-a8da-4cc3-85bb-b0df718f433d")
 		(property "Reference" "U6"
-			(at 140.97 96.52 0)
+			(at 142.24 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12045,7 +9810,7 @@
 			)
 		)
 		(property "Value" "ISO7741FDWR"
-			(at 140.97 99.06 0)
+			(at 142.24 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12057,7 +9822,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOIC-16W_7.5x10.3mm_P1.27mm"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12069,7 +9834,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso7741.pdf"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12081,7 +9846,7 @@
 			)
 		)
 		(property "Description" "4-channel 3/1 reinforced digital isolator, 5 kVrms, 100 Mbps, output enables, SOIC-16 DW"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12093,7 +9858,7 @@
 			)
 		)
 		(property "MPN" "ISO7741FDWR"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12105,7 +9870,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12117,7 +9882,7 @@
 			)
 		)
 		(property "LCSC" "C485810"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12129,7 +9894,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12141,7 +9906,7 @@
 			)
 		)
 		(property "Note" "Default output LOW (F): A = ENABLE, B = MOSI, C = SCLK -> board; D = FAULT_N board -> FPGA (pulled up by R12). With J3 unplugged or the FPGA unpowered ISO_ENABLE / ISO_SCLK / ISO_MOSI are LOW: PhotoMOS open."
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12153,7 +9918,7 @@
 			)
 		)
 		(property "Alternate" "No drop-in: three forward channels are used, so ISO7742F does not fit. Same part elsewhere: DigiKey 296-48141-1-ND (0 on DigiKey.ca 2026-11-18) or the ISO7741FDW tube"
-			(at 151.13 77.47 0)
+			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12223,7 +9988,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:PWR_FLAG")
-		(at 49.53 133.35 0)
+		(at 50.8 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12233,7 +9998,7 @@
 		(dnp no)
 		(uuid "b9f5e646-05c0-4fb5-bed5-6557df0f7e8e")
 		(property "Reference" "#PWR064"
-			(at 49.53 133.35 0)
+			(at 50.8 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12245,7 +10010,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 49.53 129.54 0)
+			(at 50.8 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12256,7 +10021,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 133.35 0)
+			(at 50.8 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12268,7 +10033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 133.35 0)
+			(at 50.8 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12280,7 +10045,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 49.53 133.35 0)
+			(at 50.8 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12304,7 +10069,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 133.35 132.08 0)
+		(at 134.62 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12314,7 +10079,7 @@
 		(dnp no)
 		(uuid "be0cdd19-b904-5d7b-8f67-5a4de0d37720")
 		(property "Reference" "C50"
-			(at 130.175 130.81 0)
+			(at 131.445 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12326,7 +10091,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 130.175 133.35 0)
+			(at 131.445 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12338,7 +10103,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12350,7 +10115,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12362,7 +10127,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12374,7 +10139,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12386,7 +10151,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12398,7 +10163,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12410,7 +10175,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12422,7 +10187,7 @@
 			)
 		)
 		(property "Note" "at U6 VCC1 (pin 1) to GND1"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12434,7 +10199,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12446,7 +10211,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 133.35 132.08 0)
+			(at 134.62 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12474,7 +10239,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 260.35 49.53 0)
+		(at 261.62 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12484,7 +10249,7 @@
 		(dnp no)
 		(uuid "c0cc15a1-875d-42ed-8f9d-1e4e66e8eaea")
 		(property "Reference" "#PWR95001"
-			(at 260.35 49.53 0)
+			(at 261.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12496,7 +10261,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 260.35 45.9359 0)
+			(at 261.62 75.1459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12507,7 +10272,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 49.53 0)
+			(at 261.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12519,7 +10284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 49.53 0)
+			(at 261.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12531,7 +10296,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
-			(at 260.35 49.53 0)
+			(at 261.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12556,7 +10321,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 156.21 125.73 0)
+		(at 157.48 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12566,7 +10331,7 @@
 		(dnp no)
 		(uuid "c3633212-35ea-4e1f-ada6-957f131a2886")
 		(property "Reference" "#PWR075"
-			(at 156.21 125.73 0)
+			(at 157.48 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12578,7 +10343,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 156.21 122.1359 0)
+			(at 157.48 151.3459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12589,7 +10354,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 125.73 0)
+			(at 157.48 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12601,7 +10366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 125.73 0)
+			(at 157.48 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12613,7 +10378,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
-			(at 156.21 125.73 0)
+			(at 157.48 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12638,7 +10403,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:PWR_FLAG")
-		(at 49.53 92.71 0)
+		(at 50.8 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12648,7 +10413,7 @@
 		(dnp no)
 		(uuid "c5588de6-29f5-4cc3-bf77-4d2214c6b3fa")
 		(property "Reference" "#PWR057"
-			(at 49.53 92.71 0)
+			(at 50.8 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12660,7 +10425,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 49.53 88.9 0)
+			(at 50.8 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12671,7 +10436,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 92.71 0)
+			(at 50.8 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12683,7 +10448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 92.71 0)
+			(at 50.8 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12695,7 +10460,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 49.53 92.71 0)
+			(at 50.8 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12719,7 +10484,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 133.35 55.88 0)
+		(at 134.62 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12729,7 +10494,7 @@
 		(dnp no)
 		(uuid "d1d9320e-1d36-4694-bc3b-0947071ee1f3")
 		(property "Reference" "C16"
-			(at 130.175 54.61 0)
+			(at 131.445 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12741,7 +10506,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 130.175 57.15 0)
+			(at 131.445 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12753,7 +10518,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12765,7 +10530,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12777,7 +10542,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12789,7 +10554,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12801,7 +10566,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12813,7 +10578,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12825,7 +10590,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12837,7 +10602,7 @@
 			)
 		)
 		(property "Note" "at U6 VCC1 (pin 1) to GND1"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12849,7 +10614,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12861,7 +10626,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 133.35 55.88 0)
+			(at 134.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12889,7 +10654,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 168.91 132.08 0)
+		(at 170.18 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12899,7 +10664,7 @@
 		(dnp no)
 		(uuid "da45336b-cae5-57d6-8ae8-8679c7112cc3")
 		(property "Reference" "C51"
-			(at 172.085 130.81 0)
+			(at 173.355 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12911,7 +10676,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 172.085 133.35 0)
+			(at 173.355 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12923,7 +10688,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12935,7 +10700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12947,7 +10712,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12959,7 +10724,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12971,7 +10736,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12983,7 +10748,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12995,7 +10760,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13007,7 +10772,7 @@
 			)
 		)
 		(property "Note" "at U6 VCC1 (pin 1) to GND1"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13019,7 +10784,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13031,7 +10796,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-07"
-			(at 168.91 132.08 0)
+			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13059,7 +10824,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3_FPGA")
-		(at 250.19 49.53 0)
+		(at 251.46 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13069,7 +10834,7 @@
 		(dnp no)
 		(uuid "dbdc60e9-165b-43d7-9f99-a7b58934aef8")
 		(property "Reference" "#PWR058"
-			(at 250.19 49.53 0)
+			(at 251.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13081,7 +10846,7 @@
 			)
 		)
 		(property "Value" "+3V3_FPGA"
-			(at 250.19 45.9359 0)
+			(at 251.46 75.1459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13092,7 +10857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 250.19 49.53 0)
+			(at 251.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13104,7 +10869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 49.53 0)
+			(at 251.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13116,7 +10881,7 @@
 			)
 		)
 		(property "Description" "FPGA-side 3.3 V rail from J3 (isolator side 1), not a board rail"
-			(at 250.19 49.53 0)
+			(at 251.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13141,7 +10906,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 186.69 76.2 0)
+		(at 187.96 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13151,7 +10916,7 @@
 		(dnp no)
 		(uuid "de58908b-0a8b-4767-a2f7-d61564edbdb9")
 		(property "Reference" "R12"
-			(at 188.595 74.93 0)
+			(at 189.865 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13163,7 +10928,7 @@
 			)
 		)
 		(property "Value" "100k 1% 0603"
-			(at 188.595 77.47 0)
+			(at 189.865 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13175,7 +10940,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0603_1608Metric"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13187,7 +10952,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13199,7 +10964,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13211,7 +10976,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13223,7 +10988,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13235,7 +11000,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13247,7 +11012,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13259,7 +11024,7 @@
 			)
 		)
 		(property "Note" "ISO_FAULT_N idle high (not faulted) until Rev 2 logic drives it low"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13271,7 +11036,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13283,7 +11048,7 @@
 			)
 		)
 		(property "Sim.Params" "r=100000"
-			(at 186.69 76.2 0)
+			(at 187.96 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13311,7 +11076,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 311.15 76.2 0)
+		(at 312.42 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13321,7 +11086,7 @@
 		(dnp no)
 		(uuid "e695cfcf-a9a0-4023-924c-cc742e0bd82f")
 		(property "Reference" "R13"
-			(at 313.055 74.93 0)
+			(at 314.325 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13333,7 +11098,7 @@
 			)
 		)
 		(property "Value" "100k 1% 0603"
-			(at 313.055 77.47 0)
+			(at 314.325 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13345,7 +11110,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0603_1608Metric"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13357,7 +11122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13369,7 +11134,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13381,7 +11146,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13393,7 +11158,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13405,7 +11170,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13417,7 +11182,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13429,7 +11194,7 @@
 			)
 		)
 		(property "Note" "ISO_MISO pull-up: node is tri-state between SPI frames (U8 SDO, U15 / U16 SDO-0); CPEN request 2026-11-09"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13441,7 +11206,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13453,7 +11218,7 @@
 			)
 		)
 		(property "Sim.Params" "r=100000"
-			(at 311.15 76.2 0)
+			(at 312.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13481,7 +11246,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 237.49 132.08 0)
+		(at 238.76 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13491,7 +11256,7 @@
 		(dnp yes)
 		(uuid "ec44bd05-5ec1-5611-852f-126e0693ea83")
 		(property "Reference" "C100"
-			(at 234.315 130.81 0)
+			(at 235.585 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13503,7 +11268,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 234.315 133.35 0)
+			(at 235.585 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13515,7 +11280,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 237.49 132.08 0)
+			(at 238.76 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13527,7 +11292,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 132.08 0)
+			(at 238.76 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13539,7 +11304,7 @@
 			)
 		)
 		(property "Description" "U20 decoupling, +3V3_FPGA side"
-			(at 237.49 132.08 0)
+			(at 238.76 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13551,7 +11316,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 237.49 132.08 0)
+			(at 238.76 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13563,7 +11328,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 237.49 132.08 0)
+			(at 238.76 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13575,7 +11340,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 237.49 132.08 0)
+			(at 238.76 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13587,7 +11352,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 237.49 132.08 0)
+			(at 238.76 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13615,7 +11380,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO7741")
-		(at 255.27 77.47 0)
+		(at 256.54 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13625,7 +11390,7 @@
 		(dnp no)
 		(uuid "ee5c27c1-1192-4cdf-a235-c4365ad437d0")
 		(property "Reference" "U7"
-			(at 245.11 96.52 0)
+			(at 246.38 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13637,7 +11402,7 @@
 			)
 		)
 		(property "Value" "ISO7741DWR"
-			(at 245.11 99.06 0)
+			(at 246.38 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13649,7 +11414,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOIC-16W_7.5x10.3mm_P1.27mm"
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13661,7 +11426,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso7741.pdf"
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13673,7 +11438,7 @@
 			)
 		)
 		(property "Description" "4-channel 3/1 reinforced digital isolator, 5 kVrms, 100 Mbps, output enables, SOIC-16 DW"
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13685,7 +11450,7 @@
 			)
 		)
 		(property "MPN" "ISO7741DWR"
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13697,7 +11462,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13709,7 +11474,7 @@
 			)
 		)
 		(property "LCSC" "C571196"
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13721,7 +11486,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13733,7 +11498,7 @@
 			)
 		)
 		(property "Note" "Default output HIGH: A = CS_ADC (U15), B = CS_ADC2 (U16), C = CS_DAC (U8) -> board (all three converters deselected when the FPGA side is unpowered); D = MISO back (R13 pull-up)."
-			(at 255.27 77.47 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13803,7 +11568,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO7741")
-		(at 255.27 153.67 0)
+		(at 256.54 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13813,7 +11578,7 @@
 		(dnp yes)
 		(uuid "f542d3ef-ab85-5b46-a974-ff35226a1f5e")
 		(property "Reference" "U20"
-			(at 245.11 172.72 0)
+			(at 246.38 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13825,7 +11590,7 @@
 			)
 		)
 		(property "Value" "ISO7741DWR"
-			(at 245.11 175.26 0)
+			(at 246.38 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13837,7 +11602,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:SOIC-16W_7.5x10.3mm_P1.27mm"
-			(at 255.27 153.67 0)
+			(at 256.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13849,7 +11614,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso7741.pdf"
-			(at 255.27 153.67 0)
+			(at 256.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13861,7 +11626,7 @@
 			)
 		)
 		(property "Description" "Isolator 4: CS_ADC_B, CONVST, ADC reset out; BUSY back. Default HIGH part: second ADC deselected and both ADCs held in reset while the FPGA side is unpowered"
-			(at 255.27 153.67 0)
+			(at 256.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13873,7 +11638,7 @@
 			)
 		)
 		(property "MPN" "ISO7741DWR"
-			(at 255.27 153.67 0)
+			(at 256.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13885,7 +11650,7 @@
 			)
 		)
 		(property "LCSC" "C571196"
-			(at 255.27 153.67 0)
+			(at 256.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13955,7 +11720,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 273.05 132.08 0)
+		(at 274.32 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13965,7 +11730,7 @@
 		(dnp yes)
 		(uuid "fbcdd97d-3258-5155-903d-ba7a9b7aeea4")
 		(property "Reference" "C101"
-			(at 276.225 130.81 0)
+			(at 277.495 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13977,7 +11742,7 @@
 			)
 		)
 		(property "Value" "100n X7R 50V 0603"
-			(at 276.225 133.35 0)
+			(at 277.495 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13989,7 +11754,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0603_1608Metric"
-			(at 273.05 132.08 0)
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14001,7 +11766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 132.08 0)
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14013,7 +11778,7 @@
 			)
 		)
 		(property "Description" "U20 decoupling, +3V3 side"
-			(at 273.05 132.08 0)
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14025,7 +11790,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 273.05 132.08 0)
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14037,7 +11802,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 273.05 132.08 0)
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14049,7 +11814,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 273.05 132.08 0)
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14061,7 +11826,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 273.05 132.08 0)
+			(at 274.32 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

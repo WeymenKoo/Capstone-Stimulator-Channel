@@ -2563,25 +2563,13 @@
 		(at 124.46 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "29391003-a0da-4f15-a757-bf0beea87ec6")
-	)
-	(junction
-		(at 127 214.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8d0c2512-e861-49d0-a895-973180d75e71")
-	)
-	(junction
-		(at 124.46 212.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9a0e1df9-3e51-4ff7-b83b-ff38da2b3224")
+		(uuid "37bc8f48-9e0e-44a2-aee8-45439629961c")
 	)
 	(junction
 		(at 127 217.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cb87dc05-6ceb-4285-b6c3-e55c28e02415")
+		(uuid "c8e5212e-7692-4051-bc0f-4cff2fffa2d4")
 	)
 	(junction
 		(at 165.1 80.01)
@@ -2806,6 +2794,17 @@
 	)
 	(wire
 		(pts
+			(xy 127 217.17) (xy 335.28 217.17)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "4dd28dbb-26eb-46b6-9c6b-217346146ac0")
+	)
+	(wire
+		(pts
 			(xy 71.12 214.63) (xy 124.46 214.63)
 		)
 		(stroke
@@ -2905,17 +2904,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 214.63) (xy 124.46 212.09)
-		)
-		(stroke
-			(width 0.3)
-			(type default)
-			(color 110 40 170 1)
-		)
-		(uuid "65b72ba9-b5d4-45d2-b488-ef9f6832e0fe")
-	)
-	(wire
-		(pts
 			(xy 241.3 179.07) (xy 241.3 203.2)
 		)
 		(stroke
@@ -2927,7 +2915,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 217.17) (xy 335.28 217.17)
+			(xy 68.58 217.17) (xy 127 217.17)
 		)
 		(stroke
 			(width 0.3)
@@ -2957,17 +2945,6 @@
 			(color 110 40 170 1)
 		)
 		(uuid "76aa43b0-1300-4745-93c2-9299f89df92e")
-	)
-	(wire
-		(pts
-			(xy 124.46 214.63) (xy 332.74 214.63)
-		)
-		(stroke
-			(width 0.3)
-			(type default)
-			(color 110 40 170 1)
-		)
-		(uuid "7841da59-03fa-43ae-b936-19233be83981")
 	)
 	(wire
 		(pts
@@ -3026,17 +3003,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 217.17) (xy 127 214.63)
-		)
-		(stroke
-			(width 0.3)
-			(type default)
-			(color 110 40 170 1)
-		)
-		(uuid "90305094-0afd-41de-bb44-40955f625a71")
-	)
-	(wire
-		(pts
 			(xy 289.56 140.97) (xy 320.04 140.97)
 		)
 		(stroke
@@ -3092,17 +3058,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 207.01) (xy 124.46 212.09)
-		)
-		(stroke
-			(width 0.3)
-			(type default)
-			(color 110 40 170 1)
-		)
-		(uuid "a6cf88e9-e06c-479a-8f32-bbdc7be2ba79")
-	)
-	(wire
-		(pts
 			(xy 289.56 194.31) (xy 320.04 194.31)
 		)
 		(stroke
@@ -3111,6 +3066,17 @@
 			(color 0 100 200 1)
 		)
 		(uuid "a786222f-c4cd-4b85-91ed-36b1f708c243")
+	)
+	(wire
+		(pts
+			(xy 127 207.01) (xy 127 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "a86b3591-b8f9-4783-9d4f-2fa2c790e250")
 	)
 	(wire
 		(pts
@@ -3136,6 +3102,17 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 214.63) (xy 332.74 214.63)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "aa914006-0909-4f6f-b9f9-7c2d41ec9e21")
+	)
+	(wire
+		(pts
 			(xy 223.52 49.53) (xy 233.68 49.53)
 		)
 		(stroke
@@ -3158,17 +3135,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 207.01) (xy 127 214.63)
-		)
-		(stroke
-			(width 0.3)
-			(type default)
-			(color 110 40 170 1)
-		)
-		(uuid "bead40d2-27dc-4147-8bcb-39c7a608c9a6")
-	)
-	(wire
-		(pts
 			(xy 220.98 161.29) (xy 259.08 161.29)
 		)
 		(stroke
@@ -3177,17 +3143,6 @@
 			(color 0 100 200 1)
 		)
 		(uuid "c3010152-ea49-4b05-9164-a2a823003849")
-	)
-	(wire
-		(pts
-			(xy 68.58 217.17) (xy 127 217.17)
-		)
-		(stroke
-			(width 0.3)
-			(type default)
-			(color 110 40 170 1)
-		)
-		(uuid "c6685456-fb35-4fd8-9b73-4c28e30d4393")
 	)
 	(wire
 		(pts
@@ -3232,6 +3187,17 @@
 			(color 110 40 170 1)
 		)
 		(uuid "cdfbead5-0320-40c0-ab35-b7d808469f97")
+	)
+	(wire
+		(pts
+			(xy 124.46 207.01) (xy 124.46 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 110 40 170 1)
+		)
+		(uuid "d07313a2-5b16-4c46-8875-1fccc1ba1b49")
 	)
 	(wire
 		(pts
@@ -3760,6 +3726,96 @@
 			(justify left bottom)
 		)
 		(uuid "fb542009-f8a4-45a8-aa47-0f43b6a11d60")
+	)
+	(symbol
+		(lib_id "STIM_Rev1:MountingHole")
+		(at 68.58 265.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "006c1dc7-c7fe-45da-9a9f-c989e1b256e4")
+		(property "Reference" "H5"
+			(at 68.58 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 3.4mm NPTH"
+			(at 68.58 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "mid-span, top and bottom edges"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+9V")
@@ -4444,6 +4500,96 @@
 		)
 	)
 	(symbol
+		(lib_id "STIM_Rev1:MountingHole")
+		(at 83.82 265.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "50b11084-c1de-4c93-8e0a-b9e2a5e8393d")
+		(property "Reference" "H6"
+			(at 83.82 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 3.4mm NPTH"
+			(at 83.82 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
+			(at 83.82 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
+			(at 83.82 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "mid-span, top and bottom edges"
+			(at 83.82 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "JetBrains Mono")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STIM_Rev1"
+				(path "/801725e5-e50b-4629-8dff-f10f88598334"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "STIM_Rev1:Fiducial")
 		(at 38.1 265.43 0)
 		(unit 1)
@@ -4954,186 +5100,6 @@
 			(project "STIM_Rev1"
 				(path "/801725e5-e50b-4629-8dff-f10f88598334"
 					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "STIM_Rev1:MountingHole")
-		(at 68.58 265.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "006c1dc7-c7fe-45da-9a9f-c989e1b256e4")
-		(property "Reference" "H5"
-			(at 68.58 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3 3.4mm NPTH"
-			(at 68.58 269.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
-			(at 68.58 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
-			(at 68.58 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "mid-span, top and bottom edges"
-			(at 68.58 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "STIM_Rev1"
-				(path "/801725e5-e50b-4629-8dff-f10f88598334"
-					(reference "H5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "STIM_Rev1:MountingHole")
-		(at 83.82 265.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "50b11084-c1de-4c93-8e0a-b9e2a5e8393d")
-		(property "Reference" "H6"
-			(at 83.82 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3 3.4mm NPTH"
-			(at 83.82 269.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "STIM_Rev1:MountingHole_3.4mm_M3_Keepout6.5mm"
-			(at 83.82 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "mounting hole M3, 3.4 mm non-plated, 6.5 mm copper keep-out"
-			(at 83.82 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "mid-span, top and bottom edges"
-			(at 83.82 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "JetBrains Mono")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "STIM_Rev1"
-				(path "/801725e5-e50b-4629-8dff-f10f88598334"
-					(reference "H6")
 					(unit 1)
 				)
 			)

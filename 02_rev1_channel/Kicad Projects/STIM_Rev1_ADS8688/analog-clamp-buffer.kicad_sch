@@ -1713,14 +1713,46 @@
 		)
 		(uuid "f51b7faa-3445-58cf-8cec-32c14b66fd71")
 	)
+	(wire
+		(pts
+			(xy 207.01 151.13) (xy 194.31 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "173b5cb5-e432-4482-b9d2-b2ccc4f09877")
+	)
+	(wire
+		(pts
+			(xy 181.61 140.97) (xy 193.04 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4031d1b-92a8-4fa2-9fb6-d8c45c6ff3ba")
+	)
+	(junction
+		(at 207.01 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "536ed0fb-7fbe-4273-b29e-b9a8712a2f82")
+	)
+	(junction
+		(at 181.61 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81f0ea63-2691-4e32-beb2-9a1d9c0e9cd1")
+	)
 	(label "DAC_BUF_FB"
-		(at 207.01 151.13 180)
+		(at 194.31 151.13 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "3509fb8f-541e-5fde-b73b-e15ffaed5010")
 	)
@@ -1736,13 +1768,13 @@
 		(uuid "3770995d-f63a-574c-89a5-1a2ba436a937")
 	)
 	(label "CLAMP_MID"
-		(at 181.61 140.97 0)
+		(at 193.04 140.97 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b8f7a719-8d50-5379-b032-99daea80206c")
 	)

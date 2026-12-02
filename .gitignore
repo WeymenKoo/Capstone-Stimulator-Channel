@@ -6,9 +6,9 @@
 *.fft
 *.mout
 *.tmp
-# ...except the acceptance-test results, kept as raw data
-!01_client_board/tests/**/*.raw
-!01_client_board/tests/**/*.log
+# ...except the acceptance-test results, kept as raw data (moved from tests/ to LTSpice_SIM/ on 2026-12-02)
+!01_client_board/LTSpice_SIM/**/*.raw
+!01_client_board/LTSpice_SIM/**/*.log
 
 # macOS / editor clutter
 .DS_Store
@@ -35,6 +35,7 @@ CLAUDE.md
 
 # Not published: client's schematic (excerpt in tests/B0-bringup/figs), superseded block diagram
 01_client_board/Client_Prototype_HowlandPump.pdf
+01_client_board/Schematic_Client_Prototype_HowlandPump.pdf
 02_rev1_channel/Kicad Projects/STIM_Rev1/Documentation/rev1_block_diagram.*
 
 # Dated KiCad backups made before scripted board edits (kept on the design PC only)

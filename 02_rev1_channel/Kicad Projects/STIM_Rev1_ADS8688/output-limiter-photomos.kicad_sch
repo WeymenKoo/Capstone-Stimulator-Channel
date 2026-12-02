@@ -3407,14 +3407,46 @@
 		)
 		(uuid "f9f4af74-8c78-5318-a246-6d8e36972177")
 	)
+	(wire
+		(pts
+			(xy 288.29 118.11) (xy 298.45 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db8c894f-a813-4b0a-9108-134e334e4ac1")
+	)
+	(wire
+		(pts
+			(xy 214.63 128.27) (xy 228.6 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3ca3710-1b59-4f5b-8c43-359d8bafcd5c")
+	)
+	(junction
+		(at 288.29 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "828f94fd-ea85-4e6e-8254-2274fb39cbe6")
+	)
+	(junction
+		(at 214.63 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5dfae63f-af80-41b7-b4c0-082ca1666238")
+	)
 	(label "VDIV_MID"
-		(at 288.29 118.11 0)
+		(at 298.45 118.11 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "02bed95f-20cf-5f00-a6a8-24f414f0f687")
 	)
@@ -3441,13 +3473,13 @@
 		(uuid "612882fb-b230-5ce6-8d8f-8cc85b8f939a")
 	)
 	(label "PMOS_LED_M1"
-		(at 214.63 128.27 0)
+		(at 228.6 128.27 180)
 		(effects
 			(font
 				(face "JetBrains Mono")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "722c13fa-33ca-5a78-bba3-9e165c7e2974")
 	)
