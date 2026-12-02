@@ -1751,10 +1751,10 @@
 		)
 		(uuid "f0c7c232-a1e2-5d9a-8976-7761e8e0f337")
 	)
-	(text_box "DESIGN NOTE:\n• RSn01 1k + Dn04/Dn05 7V5: clamp ~+/-8 V\n• Runaway DAC: max ~8.7 mA\n• Un09 G = 1 (RGn01 DNP): +/-5 V = +/-5 mA"
+	(text_box "DESIGN NOTE:\n• RSn01 1k + 2 x 7V5: clamp ~+/-8 V\n• Runaway DAC: max ~8.7 mA"
 		(exclude_from_sim no)
-		(at 20.32 236.22 0)
-		(size 63.5 10.84)
+		(at 129.54 158.75 0)
+		(size 44.45 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -1772,12 +1772,57 @@
 			)
 			(justify left top)
 		)
-		(uuid "6c21a96d-9db8-45d1-8140-d94bff731dfc")
+		(uuid "bec35851-b4d4-4823-b244-aa0cd901cfb6")
+	)
+	(text_box "DESIGN NOTE:\n• G = 1 (RGn01 DNP)\n• +/-5 V in = +/-5 mA out"
+		(exclude_from_sim no)
+		(at 185.42 107.95 0)
+		(size 32.75 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "58ef1f7f-b568-4d54-807c-07d3cff46357")
+	)
+	(polyline
+		(pts
+			(xy 221.25 124.73) (xy 233.41 124.73) (xy 233.41 136.89) (xy 221.25 136.89) (xy 221.25 124.73)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "c07e0d73-7912-4d6c-830f-afda88c9fb45")
+	)
+	(polyline
+		(pts
+			(xy 221.25 124.73) (xy 218.17 116.73)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "0ed3e80f-a1bd-4a58-8a4a-cfaac43d292c")
 	)
 	(text_box "LAYOUT NOTE:\n• Cn26/Cn27 at Un09 supply pins"
 		(exclude_from_sim no)
-		(at 86.36 236.22 0)
-		(size 63.5 6.72)
+		(at 237.49 101.6 0)
+		(size 39.77 6.72)
 		(margins 1 1 1 1)
 		(stroke
 			(width 1)
@@ -1795,12 +1840,12 @@
 			)
 			(justify left top)
 		)
-		(uuid "3bb9148f-32e8-4227-8818-266cf9a0240b")
+		(uuid "d7b31da2-3640-49d9-b88f-f663537b53c9")
 	)
-	(text_box "MISC NOTE:\n• TPn19 vs TPn21: clamp action\n• DAC zero cal per board, +/-5 mV"
+	(text_box "MISC NOTE:\n• vs TPn19: clamp action\n• DAC zero cal per board, +/-5 mV"
 		(exclude_from_sim no)
-		(at 152.4 236.22 0)
-		(size 63.5 8.78)
+		(at 269.24 134.62 0)
+		(size 42.11 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -1818,7 +1863,29 @@
 			)
 			(justify left top)
 		)
-		(uuid "9c160864-83c3-4287-b4b4-3f2a1f5d7ae1")
+		(uuid "8f4369fd-0f17-42ac-93a7-5f960237ed32")
+	)
+	(polyline
+		(pts
+			(xy 266.208 125.746) (xy 269.732 125.746) (xy 269.732 129.27) (xy 266.208 129.27) (xy 266.208 125.746)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "a46a9c41-0c54-45f8-affa-314aac55a00c")
+	)
+	(polyline
+		(pts
+			(xy 269.486 129.27) (xy 269.486 134.62)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "d03ebfe7-97cf-4d37-b772-b2c1f3786936")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:BZX84C6V2")

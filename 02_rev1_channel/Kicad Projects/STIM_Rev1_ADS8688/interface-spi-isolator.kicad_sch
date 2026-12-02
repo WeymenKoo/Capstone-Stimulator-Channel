@@ -5767,10 +5767,10 @@
 		)
 		(uuid "eb7d954d-990c-547c-9d3b-bfb0264362a7")
 	)
-	(text_box "DESIGN NOTE:\n• J3 = Red Pitaya E1 pinout, 26-way ribbon\n• One SPI bus, three chip selects\n• EN2 low: board-side outputs Hi-Z\n• Isolation barrier 7.0 mm"
+	(text_box "DESIGN NOTE:\n• Red Pitaya E1 pinout, 26-way ribbon"
 		(exclude_from_sim no)
-		(at 20.32 236.22 0)
-		(size 63.5 12.9)
+		(at 80.01 130.81 0)
+		(size 46.79 6.72)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -5788,12 +5788,57 @@
 			)
 			(justify left top)
 		)
-		(uuid "50927a02-a681-4c00-bc6a-bf9c7e99a71a")
+		(uuid "07b70307-3ec6-4052-a90d-09e9bbcb7963")
+	)
+	(polyline
+		(pts
+			(xy 66.31 101.87) (xy 73.39 101.87) (xy 73.39 136.89) (xy 66.31 136.89) (xy 66.31 101.87)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "f37f013b-2b6b-4be2-a62f-8aa5dd0e86d4")
+	)
+	(polyline
+		(pts
+			(xy 73.39 133.85) (xy 80.01 133.85)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "07dc940f-6d6b-4021-9bb6-7bbb76752862")
+	)
+	(text_box "DESIGN NOTE:\n• ISO7741: one SPI bus, three chip selects\n• EN low: that side outputs Hi-Z"
+		(exclude_from_sim no)
+		(at 167.64 118.11 0)
+		(size 52.64 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "3db37313-d676-4905-a23a-f987e8f5dbd4")
 	)
 	(text_box "LAYOUT NOTE:\n• Isolators straddle the 7.0 mm barrier"
 		(exclude_from_sim no)
-		(at 86.36 236.22 0)
-		(size 63.5 6.72)
+		(at 279.4 118.11 0)
+		(size 49.13 6.72)
 		(margins 1 1 1 1)
 		(stroke
 			(width 1)
@@ -5811,12 +5856,12 @@
 			)
 			(justify left top)
 		)
-		(uuid "e1bdf90a-57a8-4d01-a61c-e84aae825af5")
+		(uuid "a5cebbd1-3c68-4e5a-9317-b90321f8188c")
 	)
-	(text_box "MISC NOTE:\n• J4 14-15 shunt: drive the bus from J4\n• J4 has no +3V3, on purpose\n• J3, J4, U20: not fitted by assembly"
+	(text_box "MISC NOTE:\n• 14-15 shunt: drive the bus from J4\n• No +3V3 on J4, on purpose"
 		(exclude_from_sim no)
-		(at 152.4 236.22 0)
-		(size 63.5 10.84)
+		(at 351.79 175.26 0)
+		(size 45.62 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -5834,7 +5879,29 @@
 			)
 			(justify left top)
 		)
-		(uuid "0af4dcde-fa10-4e8b-838b-8ae823e580c5")
+		(uuid "9c4de729-5ceb-42b8-b345-dfa9a857553a")
+	)
+	(polyline
+		(pts
+			(xy 369.84 127.27) (xy 374.38 127.27) (xy 374.38 167.37) (xy 369.84 167.37) (xy 369.84 127.27)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "ba1a04e3-1ec8-4e07-9ae5-5e4808192ecb")
+	)
+	(polyline
+		(pts
+			(xy 372.11 167.37) (xy 372.11 175.26)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "2ca31de7-6379-409d-b39c-0bd106f904a5")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")

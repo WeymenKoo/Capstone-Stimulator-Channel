@@ -7385,10 +7385,10 @@
 		)
 		(uuid "eabf35a6-d71f-515b-8b3c-ae805c9ce8f5")
 	)
-	(text_box "DESIGN NOTE:\n• U1: VBAT 9.0-12.6 V to isolated +/-12 V\n• LDO Vout = Vref x (1 + Rtop/Rbot)\n• +9 V: 1.194 x (1 + 68k/10k) = 9.31 V\n• -9 V: -1.184 x (1 + 68k/10k) = -9.24 V\n• +5 V: 1.194 x (1 + 32.4k/10k) = 5.06 V\n• +3.3 V: 1.194 x (1 + 18k/10k) = 3.34 V"
+	(text_box "DESIGN NOTE:\n• RS3-1212D: 9-18 V in\n• Isolated +/-12 V out\n• VBAT 9.0-12.6 V"
 		(exclude_from_sim no)
-		(at 20.32 236.22 0)
-		(size 63.5 17.02)
+		(at 100.33 90.17 0)
+		(size 29.24 10.84)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -7406,17 +7406,39 @@
 			)
 			(justify left top)
 		)
-		(uuid "5e189419-0f26-47dc-9510-40f411644fcc")
+		(uuid "cc7dbd9e-4fcb-4994-a2cc-5cd45e128c72")
 	)
-	(text_box "LAYOUT NOTE:\n• U1 straddles the 7.0 mm barrier"
+	(polyline
+		(pts
+			(xy 128.54 68.85) (xy 145.78 68.85) (xy 145.78 81.01) (xy 128.54 81.01) (xy 128.54 68.85)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "01b70f8d-dd6e-4560-83ef-f94ed2619497")
+	)
+	(polyline
+		(pts
+			(xy 129.055 81.01) (xy 129.055 90.17)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "b382684f-ef81-4615-bddf-9fa11622945f")
+	)
+	(text_box "DESIGN NOTE:\n• 1.185 x (1 + 68k/10k) = 9.24 V"
 		(exclude_from_sim no)
-		(at 86.36 236.22 0)
-		(size 63.5 6.72)
+		(at 215.9 86.36 0)
+		(size 40.94 6.72)
 		(margins 1 1 1 1)
 		(stroke
-			(width 1)
+			(width 0.8)
 			(type solid)
-			(color 0 0 255 1)
+			(color 200 200 200 1)
 		)
 		(fill
 			(type color)
@@ -7425,16 +7447,173 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(color 0 0 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left top)
 		)
-		(uuid "a97beed9-ef3f-4e08-a053-f32a115411fc")
+		(uuid "48c1dd98-88ce-4f76-8248-bbb24545fa30")
 	)
-	(text_box "MISC NOTE:\n• TP3-TP8: ISO_GND clips\n• D3: power-on LED\n• R58/R59 +5 V monitor: not fitted"
+	(polyline
+		(pts
+			(xy 231.41 59.96) (xy 253.73 59.96) (xy 253.73 77.2) (xy 231.41 77.2) (xy 231.41 59.96)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "4e6fc2db-377e-48c5-9489-a159c8eb2c60")
+	)
+	(polyline
+		(pts
+			(xy 242.57 77.2) (xy 242.57 86.36)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "a81f7613-71f2-4db9-b7f3-d6f79ec2c46f")
+	)
+	(text_box "DESIGN NOTE:\n• -1.184 x (1 + 68k/10k) = -9.24 V"
 		(exclude_from_sim no)
-		(at 152.4 236.22 0)
-		(size 63.5 10.84)
+		(at 257.81 99.06 0)
+		(size 43.28 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "ee86a50b-d52c-4892-92f0-cc3f7796264d")
+	)
+	(polyline
+		(pts
+			(xy 231.41 105.68) (xy 253.73 105.68) (xy 253.73 122.92) (xy 231.41 122.92) (xy 231.41 105.68)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "242c0ce9-3c23-4ee7-b21b-0a7eea3b3b92")
+	)
+	(polyline
+		(pts
+			(xy 253.73 105.73) (xy 257.81 105.73)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "422d23a2-6191-4fb4-84de-7168059579d4")
+	)
+	(text_box "DESIGN NOTE:\n• 1.185 x (1 + 32.4k/10k) = 5.02 V"
+		(exclude_from_sim no)
+		(at 245.11 140.97 0)
+		(size 43.28 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "87961a09-daa9-4430-a07a-852eb9eeb655")
+	)
+	(polyline
+		(pts
+			(xy 231.41 151.4) (xy 253.73 151.4) (xy 253.73 168.64) (xy 231.41 168.64) (xy 231.41 151.4)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "ccc4a588-4865-4b41-8552-cef0fe9c9f1a")
+	)
+	(polyline
+		(pts
+			(xy 249.42 151.4) (xy 249.42 147.69)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "58fe9462-f2eb-4694-882f-3d82c594732b")
+	)
+	(text_box "DESIGN NOTE:\n• 1.185 x (1 + 18k/10k) = 3.32 V"
+		(exclude_from_sim no)
+		(at 245.11 186.69 0)
+		(size 40.94 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "646dd45c-64dd-4e16-9c06-522e976fa77a")
+	)
+	(polyline
+		(pts
+			(xy 231.41 197.12) (xy 253.73 197.12) (xy 253.73 214.36) (xy 231.41 214.36) (xy 231.41 197.12)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "e35fd3a1-fdbe-4cd5-b642-d76ac3e425db")
+	)
+	(polyline
+		(pts
+			(xy 249.42 197.12) (xy 249.42 193.41)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "fc20522d-9833-464a-b5dc-b9bda9501760")
+	)
+	(text_box "MISC NOTE:\n• Power-on LED"
+		(exclude_from_sim no)
+		(at 330.2 83.82 0)
+		(size 19.88 6.72)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -7452,7 +7631,29 @@
 			)
 			(justify left top)
 		)
-		(uuid "7d0f7f97-c242-4108-bece-9620ce050df3")
+		(uuid "7e5ef699-fe89-487d-baf7-cf1d53fc4499")
+	)
+	(polyline
+		(pts
+			(xy 321.58 76.47) (xy 327.136 76.47) (xy 327.136 84.312) (xy 321.58 84.312) (xy 321.58 76.47)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "36a8abe4-183b-4df4-b248-ad2dfe94c05e")
+	)
+	(polyline
+		(pts
+			(xy 327.136 84.066) (xy 330.2 84.066)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "deaf1b9a-cfb0-4f7b-a217-9fd82c95f411")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")

@@ -4549,10 +4549,10 @@
 			)
 		)
 	)
-	(text_box "DESIGN NOTE:\n• 1 mA/V: Rn24 1.00k 0.1 % 25 ppm\n• Un10 forces V(Rn24) = DAC_BUF: source = sink\n• Un11 buffers I_SENSE to REF\n• Qn01/Qn02 bootstrap PUMP_V+/- around PUMP_OUT\n• Dn08 36 V: span <= 38 V if a rail is lost\n• 5 mA into 11.8-15.2 kOhm at +/-100 V\n• Un15: I_MON = 1 V/mA"
+	(text_box "DESIGN NOTE:\n• 1.00k 0.1 % 25 ppm: 1 mA/V\n• 5 mA into 11.8-15.2 kOhm at +/-100 V"
 		(exclude_from_sim no)
-		(at 20.32 236.22 0)
-		(size 63.5 19.08)
+		(at 297.18 114.3 0)
+		(size 47.96 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -4570,12 +4570,237 @@
 			)
 			(justify left top)
 		)
-		(uuid "4da6c380-5495-4acb-8b05-6973c277addf")
+		(uuid "75805572-0615-4e87-85be-266e636bff33")
 	)
-	(text_box "LAYOUT NOTE:\n• Qn01/Qn02: >= 300 mm^2 L1 pour per tab\n• 1.5 mm clearance, no vias into L2\n• Cn28 at Un10 p7/p4, Cn47 at Un11 p5/p2\n• Un10 straddles HV/LV gap, inputs to LV"
+	(polyline
+		(pts
+			(xy 294.91 130.064) (xy 301.99 130.064) (xy 301.99 134.096) (xy 294.91 134.096) (xy 294.91 130.064)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "28e8eb63-486c-4be0-8602-80aa827c9073")
+	)
+	(polyline
+		(pts
+			(xy 299.585 130.064) (xy 299.585 123.08)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "d17a462a-66ea-4b35-ab40-fa6f1f4aebce")
+	)
+	(text_box "DESIGN NOTE:\n• INA149 forces V(Rn24) = DAC_BUF\n• Source = sink, CM range +/-275 V"
 		(exclude_from_sim no)
-		(at 86.36 236.22 0)
-		(size 63.5 12.9)
+		(at 104.14 110.49 0)
+		(size 43.28 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "45a5453c-0a83-47f9-ab6b-64cbdc9676fb")
+	)
+	(polyline
+		(pts
+			(xy 82.82 123.46) (xy 100.06 123.46) (xy 100.06 140.7) (xy 82.82 140.7) (xy 82.82 123.46)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "35705e8a-eef7-4ca3-aebe-c07532d7fd4a")
+	)
+	(polyline
+		(pts
+			(xy 100.06 123.46) (xy 104.14 119.27)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "20f3477c-0a17-4357-80cb-d6e7e545a448")
+	)
+	(text_box "DESIGN NOTE:\n• Buffers I_SENSE to REF"
+		(exclude_from_sim no)
+		(at 156.21 139.7 0)
+		(size 31.58 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "c48503eb-8b67-45ec-9a4b-6b52ddda5588")
+	)
+	(polyline
+		(pts
+			(xy 139.97 146.32) (xy 152.13 146.32) (xy 152.13 158.48) (xy 139.97 158.48) (xy 139.97 146.32)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "593011e1-2517-45d7-8684-1a263e234f81")
+	)
+	(polyline
+		(pts
+			(xy 152.13 146.37) (xy 156.21 146.37)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "bdfbcc9f-9333-4bf2-b080-89f6e92d83a5")
+	)
+	(text_box "DESIGN NOTE:\n• Qn01/Qn02 bootstrap PUMP_V+/-\n• around PUMP_OUT"
+		(exclude_from_sim no)
+		(at 209.55 191.77 0)
+		(size 39.77 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9fb94543-c61d-471e-9ac1-a7855d05b0d3")
+	)
+	(text_box "DESIGN NOTE:\n• 36 V: span <= 38 V if a rail is lost"
+		(exclude_from_sim no)
+		(at 298.45 102.87 0)
+		(size 47.96 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "5a568398-59d8-42e7-ac5a-1f57643044a2")
+	)
+	(polyline
+		(pts
+			(xy 260.62 120.92) (xy 265.16 120.92) (xy 265.16 125.46) (xy 260.62 125.46) (xy 260.62 120.92)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "dfaf1561-7458-413c-ab62-81f475ca12e2")
+	)
+	(polyline
+		(pts
+			(xy 265.16 120.92) (xy 298.45 109.59)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "bd9ac8c6-117a-4ced-b449-a91ce921eee5")
+	)
+	(text_box "DESIGN NOTE:\n• I_MON = 1 V/mA"
+		(exclude_from_sim no)
+		(at 302.26 175.26 0)
+		(size 22.22 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "1b3e5bcc-5171-455a-b6e9-23bc738567e5")
+	)
+	(polyline
+		(pts
+			(xy 327.93 161.56) (xy 345.17 161.56) (xy 345.17 178.8) (xy 327.93 178.8) (xy 327.93 161.56)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "004c3163-6a69-4dbc-b6a1-2d1624de50e6")
+	)
+	(polyline
+		(pts
+			(xy 327.93 177.03) (xy 324.48 177.03)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "a3faa33b-fef8-45d3-a1ac-99dd65d16801")
+	)
+	(text_box "LAYOUT NOTE:\n• >= 300 mm^2 L1 pour per tab\n• 1.5 mm clearance, no vias into L2"
+		(exclude_from_sim no)
+		(at 149.86 90.17 0)
+		(size 44.45 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 1)
@@ -4593,12 +4818,79 @@
 			)
 			(justify left top)
 		)
-		(uuid "965a1b02-387c-444f-89f8-c36423521af8")
+		(uuid "4d21ddf7-2ad8-41cd-872d-91afd8ac3033")
 	)
-	(text_box "MISC NOTE:\n• Floats to +/-110 V: differential probe only\n• TPn25-TPn26 across Rn24: 1 V = 1 mA\n• JPn02/JPn03: close at <= +/-50 V only\n• Lift Rn50/Rn51: channel off the rails\n• Loop stability sim, Rev 1 values: pending"
+	(polyline
+		(pts
+			(xy 198.1106 102.8606) (xy 206.74 102.8606) (xy 206.74 110.4994) (xy 198.1106 110.4994) (xy 198.1106 102.8606)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "ed4cbddf-f07c-4652-a2cb-17b3ee657bed")
+	)
+	(polyline
+		(pts
+			(xy 198.1106 102.8606) (xy 194.31 98.95)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "eff02ba2-ee8f-446c-b91e-9038802aa753")
+	)
+	(text_box "LAYOUT NOTE:\n• At Un10 p7/p4"
 		(exclude_from_sim no)
-		(at 152.4 236.22 0)
-		(size 63.5 14.96)
+		(at 33.02 137.16 0)
+		(size 21.05 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "05d39b07-10b0-4118-973f-cbf1aaed2ac8")
+	)
+	(polyline
+		(pts
+			(xy 52.848 130.318) (xy 58.912 130.318) (xy 58.912 133.842) (xy 52.848 133.842) (xy 52.848 130.318)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "dd3fb77d-992e-4344-a889-d21002a3035c")
+	)
+	(polyline
+		(pts
+			(xy 53.459 133.842) (xy 53.459 137.16)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "0c8e45e1-d5fc-4834-b7a3-1aa753f28153")
+	)
+	(text_box "MISC NOTE:\n• TPn25-TPn26: 1 V = 1 mA\n• Floats to +/-110 V: diff probe only"
+		(exclude_from_sim no)
+		(at 347.98 118.11 0)
+		(size 46.79 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -4616,7 +4908,97 @@
 			)
 			(justify left top)
 		)
-		(uuid "ec98a628-42e1-49a6-88d5-0f4e226b73fd")
+		(uuid "e7888daf-48f0-4e92-ac23-c1654f508e10")
+	)
+	(text_box "MISC NOTE:\n• JPn02/JPn03: close at <= +/-50 V only"
+		(exclude_from_sim no)
+		(at 256.54 71.12 0)
+		(size 49.13 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "790416dc-fb71-4648-9949-050109969997")
+	)
+	(polyline
+		(pts
+			(xy 269.002 86.63) (xy 273.288 86.63) (xy 273.288 93.71) (xy 269.002 93.71) (xy 269.002 86.63)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "62f8178a-bc11-45d2-abfc-74b3c6f2a48d")
+	)
+	(polyline
+		(pts
+			(xy 271.145 86.63) (xy 271.145 77.84)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "cbb14f47-3237-464e-8ead-9228fb8f6de5")
+	)
+	(text_box "MISC NOTE:\n• Lift Rn50/Rn51: channel off the rails"
+		(exclude_from_sim no)
+		(at 124.46 74.93 0)
+		(size 49.13 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "4245710c-bd7d-4b44-844f-8c7f98218ee3")
+	)
+	(polyline
+		(pts
+			(xy 181.88 79.264) (xy 188.96 79.264) (xy 188.96 83.296) (xy 181.88 83.296) (xy 181.88 79.264)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "11e47d04-01fb-4e3b-be18-9a7d9d90b119")
+	)
+	(polyline
+		(pts
+			(xy 181.88 80.457) (xy 173.59 80.457)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "6014c5ac-7686-45f2-a7d8-308c5d17f1dc")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")

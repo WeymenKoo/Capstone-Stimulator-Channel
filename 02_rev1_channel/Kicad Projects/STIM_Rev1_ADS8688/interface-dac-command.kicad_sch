@@ -2874,10 +2874,10 @@
 		)
 		(uuid "dba630a0-4c06-57d5-b360-8c2347b45392")
 	)
-	(text_box "DESIGN NOTE:\n• OUT0-OUT3 = DAC_CMD4-DAC_CMD1\n• LDAC: all channels update together\n• SDO Hi-Z when CS high: shared MISO\n• VCC/VSS: +/-12 V via 10R + 10u\n• ALMOUT = ISO_FAULT_N, R47 pull-up\n• Thermal pad to ISO_GND"
+	(text_box "DESIGN NOTE:\n• OUT0-OUT3 = DAC_CMD4-DAC_CMD1\n• LDAC: all channels update together\n• SDO Hi-Z when CS high: shared MISO\n• Thermal pad to ISO_GND"
 		(exclude_from_sim no)
-		(at 20.32 236.22 0)
-		(size 63.5 17.02)
+		(at 237.49 161.29 0)
+		(size 45.62 12.9)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -2895,12 +2895,124 @@
 			)
 			(justify left top)
 		)
-		(uuid "15e94cd3-79be-4549-8cc7-d92c3b3dd4f2")
+		(uuid "c21b5296-804f-4e4b-9f77-0c70eccf41e2")
 	)
-	(text_box "MISC NOTE:\n• TP43-TP46: spare outputs\n• TP47: DAC_TEMP"
+	(polyline
+		(pts
+			(xy 200.93 109.49) (xy 233.41 109.49) (xy 233.41 177.53) (xy 200.93 177.53) (xy 200.93 109.49)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "62d79f69-c376-4ea4-8a28-0a08bded0517")
+	)
+	(polyline
+		(pts
+			(xy 233.41 167.74) (xy 237.49 167.74)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "46b04e75-6043-4224-b082-554b3ac20cd6")
+	)
+	(text_box "DESIGN NOTE:\n• ALMOUT open drain: 10k to +3V3"
 		(exclude_from_sim no)
-		(at 86.36 236.22 0)
-		(size 63.5 8.78)
+		(at 68.58 142.24 0)
+		(size 40.94 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "7c642314-807e-44c4-aa90-ef5b68a42b8e")
+	)
+	(polyline
+		(pts
+			(xy 108.474 131.08) (xy 112.506 131.08) (xy 112.506 138.16) (xy 108.474 138.16) (xy 108.474 131.08)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "7ac2bedc-b163-4649-8d23-5f6f1c2dc575")
+	)
+	(polyline
+		(pts
+			(xy 108.997 138.16) (xy 108.997 142.24)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "822d60d3-6794-4e30-87c4-245618717dfe")
+	)
+	(text_box "DESIGN NOTE:\n• VCC/VSS: +/-12 V via 10R + 10u"
+		(exclude_from_sim no)
+		(at 280.67 86.36 0)
+		(size 40.94 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0219a6e7-67fc-43c2-af71-c6421e1853c7")
+	)
+	(polyline
+		(pts
+			(xy 325.644 92.98) (xy 329.676 92.98) (xy 329.676 100.06) (xy 325.644 100.06) (xy 325.644 92.98)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "9617482e-2b62-4e12-9e2a-034c8ecdff9b")
+	)
+	(polyline
+		(pts
+			(xy 325.644 93.03) (xy 321.61 93.03)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "832f1e0b-346c-4e97-b07b-d726dcb1fb6c")
+	)
+	(text_box "MISC NOTE:\n• TP43-TP46: spare outputs\n• TP47: TEMPOUT, 1.34 V at 0 C"
+		(exclude_from_sim no)
+		(at 299.72 144.78 0)
+		(size 38.6 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -2918,7 +3030,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "d37872c8-452f-4da8-826d-c0931fe19732")
+		(uuid "fd77fa90-4f20-49b5-889d-36243343b8e1")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")

@@ -3086,10 +3086,10 @@
 		)
 		(uuid "fac156f2-4283-494d-b6b1-c0d53d5bd46c")
 	)
-	(text_box "DESIGN NOTE:\n• U15: I_MON1-4 (1 V/mA), V_ELEC1-4 (V/101)\n• Input 1 MOhm; ranges +/-10.24, 5.12, 2.56 V\n• U16 not fitted: rails, return current, spares"
+	(text_box "DESIGN NOTE:\n• I_MON1-4 (1 V/mA), V_ELEC1-4 (V/101)\n• Input 1 MOhm\n• Ranges +/-10.24, 5.12, 2.56 V"
 		(exclude_from_sim no)
-		(at 20.32 236.22 0)
-		(size 63.5 10.84)
+		(at 57.15 160.02 0)
+		(size 47.96 10.84)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -3107,17 +3107,39 @@
 			)
 			(justify left top)
 		)
-		(uuid "74a81296-68e7-47ea-9997-715563f5484b")
+		(uuid "96aea8b0-759d-4704-a14d-5b78569fd211")
 	)
-	(text_box "MISC NOTE:\n• TP49-TP52: spare inputs\n• R48-R51 0R to ground: not fitted"
+	(polyline
+		(pts
+			(xy 106.95 94.25) (xy 129.27 94.25) (xy 129.27 157.21) (xy 106.95 157.21) (xy 106.95 94.25)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "02d5d5b3-f4e2-4472-b610-481be8975f12")
+	)
+	(polyline
+		(pts
+			(xy 106.95 157.21) (xy 105.11 160.02)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "1c04b4c4-a7a2-4ddf-b104-b6c690393911")
+	)
+	(text_box "DESIGN NOTE:\n• Not fitted: rails, return current, spares"
 		(exclude_from_sim no)
-		(at 86.36 236.22 0)
-		(size 63.5 8.78)
+		(at 229.87 160.02 0)
+		(size 53.81 6.72)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
 			(type solid)
-			(color 255 165 0 1)
+			(color 200 200 200 1)
 		)
 		(fill
 			(type color)
@@ -3130,7 +3152,29 @@
 			)
 			(justify left top)
 		)
-		(uuid "1d2fade9-fbc7-4185-bb33-ce53b586541d")
+		(uuid "f0309d07-7343-4f6b-a028-275cf03e2eef")
+	)
+	(polyline
+		(pts
+			(xy 284.75 94.25) (xy 307.07 94.25) (xy 307.07 157.21) (xy 284.75 157.21) (xy 284.75 94.25)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "eb80692f-2174-417d-8c57-e4f693a57506")
+	)
+	(polyline
+		(pts
+			(xy 284.75 157.21) (xy 283.68 160.02)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "e407023f-f14b-4c3a-84da-7568579599da")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")

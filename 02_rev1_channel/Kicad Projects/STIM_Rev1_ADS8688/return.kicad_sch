@@ -1143,10 +1143,10 @@
 		)
 		(uuid "fa09f542-ed26-5b21-8f17-caf125fe0290")
 	)
-	(text_box "DESIGN NOTE:\n• RSHR1 100 Ohm 0.1 %: I_RET_SENSE = 0.1 V/mA\n• Channel mismatch current returns here\n• J6 must always be connected"
+	(text_box "DESIGN NOTE:\n• 100 Ohm 0.1 %: I_RET_SENSE = 0.1 V/mA\n• Channel mismatch current returns here"
 		(exclude_from_sim no)
-		(at 20.32 236.22 0)
-		(size 63.5 10.84)
+		(at 180.34 144.78 0)
+		(size 49.13 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -1164,12 +1164,34 @@
 			)
 			(justify left top)
 		)
-		(uuid "db77f149-ef61-4307-851c-fe86a6c07c95")
+		(uuid "501e3853-58ba-4188-9493-c29d3868c9ca")
 	)
-	(text_box "MISC NOTE:\n• TP28-TP31 across RSHR1\n• J6 CT3151SP-0, black, hand-solder"
+	(polyline
+		(pts
+			(xy 231.664 134.89) (xy 235.696 134.89) (xy 235.696 141.97) (xy 231.664 141.97) (xy 231.664 134.89)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "30d49c76-10f4-4542-95ee-d25667c7571e")
+	)
+	(polyline
+		(pts
+			(xy 231.664 141.97) (xy 229.47 144.78)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "42720501-f0da-4643-9527-0cad219ae5d7")
+	)
+	(text_box "MISC NOTE:\n• CT3151SP-0, black, hand-solder\n• Must always be connected"
 		(exclude_from_sim no)
-		(at 86.36 236.22 0)
-		(size 63.5 8.78)
+		(at 133.35 147.32 0)
+		(size 40.94 8.78)
 		(margins 1 1 1 1)
 		(stroke
 			(width 0.8)
@@ -1187,7 +1209,29 @@
 			)
 			(justify left top)
 		)
-		(uuid "f9d0e0ec-e1d1-4ef2-b60b-0c4052c8e5f0")
+		(uuid "24ae6290-6e6b-418f-9275-88641436abac")
+	)
+	(polyline
+		(pts
+			(xy 185.69 130.572) (xy 188.96 130.572) (xy 188.96 133.588) (xy 185.69 133.588) (xy 185.69 130.572)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "af6f16bc-ab55-44ec-b343-c14df5fa926e")
+	)
+	(polyline
+		(pts
+			(xy 185.69 133.588) (xy 174.29 147.32)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "0248fd9d-5636-4f40-83a9-3f4f851aa2cb")
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
