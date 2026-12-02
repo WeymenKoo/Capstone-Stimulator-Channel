@@ -9,8 +9,10 @@
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
-		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
+		(comment 1 "PRELIMINARY - design review issue")
+		(comment 2 "Not released for fabrication")
+		(comment 3 "Bench use with dummy loads only")
+		(comment 4 "Functional insulation, not IEC 60601")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -429,7 +431,7 @@
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
@@ -455,7 +457,7 @@
 					)
 				)
 			)
-			(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
+			(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -549,24 +551,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Return Electrode & Shunt"
-		(exclude_from_sim no)
-		(at 210 22.86 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 7 7)
-				(thickness 1.4)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-		)
-		(uuid "52f03a1b-452e-5498-a666-96223ece5d75")
-	)
 	(text "A  Return electrode, shunt and COM star point"
 		(exclude_from_sim no)
-		(at 137.16 120.65 0)
+		(at 148.59 116.84 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -581,26 +568,26 @@
 		(uuid "c5ffa7d1-3cfa-457a-be20-558db4e57255")
 	)
 	(junction
-		(at 222.25 135.89)
+		(at 233.68 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6afc8d5a-3256-5fb0-86c4-94ef91812ac5")
 	)
 	(junction
-		(at 200.66 135.89)
+		(at 212.09 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba047a54-3785-5d17-8606-0ed9a567e58b")
 	)
 	(junction
-		(at 222.25 151.13)
+		(at 233.68 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec97dd9c-c6d4-52b8-b531-3a7751ff6aab")
 	)
 	(wire
 		(pts
-			(xy 180.34 135.89) (xy 200.66 135.89)
+			(xy 191.77 132.08) (xy 212.09 132.08)
 		)
 		(stroke
 			(width 0)
@@ -610,7 +597,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 151.13) (xy 234.95 151.13)
+			(xy 233.68 147.32) (xy 246.38 147.32)
 		)
 		(stroke
 			(width 0)
@@ -620,7 +607,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 135.89) (xy 247.65 135.89)
+			(xy 233.68 132.08) (xy 259.08 132.08)
 		)
 		(stroke
 			(width 0)
@@ -630,7 +617,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 135.89) (xy 222.25 135.89)
+			(xy 212.09 132.08) (xy 233.68 132.08)
 		)
 		(stroke
 			(width 0)
@@ -640,7 +627,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 135.89) (xy 222.25 138.43)
+			(xy 233.68 132.08) (xy 233.68 134.62)
 		)
 		(stroke
 			(width 0)
@@ -650,7 +637,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 151.13) (xy 222.25 156.21)
+			(xy 233.68 147.32) (xy 233.68 152.4)
 		)
 		(stroke
 			(width 0)
@@ -660,7 +647,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 146.05) (xy 222.25 151.13)
+			(xy 233.68 142.24) (xy 233.68 147.32)
 		)
 		(stroke
 			(width 0)
@@ -670,7 +657,7 @@
 	)
 	(hierarchical_label "I_RET_SENSE"
 		(shape output)
-		(at 247.65 135.89 0)
+		(at 259.08 132.08 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -682,7 +669,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 222.25 142.24 0)
+		(at 233.68 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -692,7 +679,7 @@
 		(dnp no)
 		(uuid "2527bc4c-962e-5024-89a8-48582d3c1421")
 		(property "Reference" "RSHR1"
-			(at 224.536 140.97 0)
+			(at 235.966 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -704,7 +691,7 @@
 			)
 		)
 		(property "Value" "100 0.1% 25ppm 0805"
-			(at 224.536 143.51 0)
+			(at 235.966 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -716,7 +703,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0805_2012Metric"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -728,7 +715,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -740,7 +727,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -752,7 +739,7 @@
 			)
 		)
 		(property "MPN" "RT0805BRD07100RL"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -764,7 +751,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -776,7 +763,7 @@
 			)
 		)
 		(property "LCSC" "C110773"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -788,7 +775,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -800,7 +787,7 @@
 			)
 		)
 		(property "Note" "return shunt: 1 mV = 10 uA; 10 mA -> 1 V, 10 mW; 15 mA fault -> 22 mW"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -812,7 +799,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -824,7 +811,7 @@
 			)
 		)
 		(property "Sim.Params" "r=100"
-			(at 222.25 142.24 0)
+			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -852,7 +839,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 222.25 156.21 0)
+		(at 233.68 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -862,7 +849,7 @@
 		(dnp no)
 		(uuid "5965b7a0-9f95-5b89-a3a9-e979f3c5b2fc")
 		(property "Reference" "#PWR0301"
-			(at 222.25 156.21 0)
+			(at 233.68 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -874,7 +861,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 222.25 161.036 0)
+			(at 233.68 157.226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -885,7 +872,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 156.21 0)
+			(at 233.68 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -897,7 +884,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 156.21 0)
+			(at 233.68 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -909,7 +896,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 156.21 0)
+			(at 233.68 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -934,17 +921,17 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 200.66 135.89 0)
+		(at 212.09 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d14a8d86-fa59-5ba5-983a-bc90a5d41058")
 		(property "Reference" "TP28"
-			(at 201.93 130.175 0)
+			(at 213.36 126.365 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -956,7 +943,7 @@
 			)
 		)
 		(property "Value" "I_RET_SENSE"
-			(at 201.93 132.715 0)
+			(at 213.36 128.905 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -967,8 +954,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 200.66 135.89 0)
+		(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
+			(at 212.09 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -980,7 +967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 135.89 0)
+			(at 212.09 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -991,8 +978,8 @@
 				)
 			)
 		)
-		(property "Description" "test pin 1x01 2.54 mm: return shunt, electrode side"
-			(at 200.66 135.89 0)
+		(property "Description" "test point, 1.0 mm plated hole for one header pin: return shunt, electrode side"
+			(at 212.09 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1017,7 +1004,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Conn_01x01_Socket")
-		(at 175.26 135.89 180)
+		(at 186.69 132.08 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1027,7 +1014,7 @@
 		(dnp no)
 		(uuid "d7980c33-d1a6-5360-9be3-166bd36b5a26")
 		(property "Reference" "J6"
-			(at 170.18 133.35 0)
+			(at 181.61 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1039,7 +1026,7 @@
 			)
 		)
 		(property "Value" "RET 4 mm banana (black)"
-			(at 161.29 140.335 0)
+			(at 172.72 136.525 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1051,7 +1038,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:CalTest_CT3151"
-			(at 175.26 135.89 0)
+			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1063,7 +1050,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.caltestelectronics.com/images/attachments/P315100rH_drawing.pdf"
-			(at 175.26 135.89 0)
+			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1075,7 +1062,7 @@
 			)
 		)
 		(property "Description" "return electrode: sheathed 4 mm safety jack, right angle, hand-solder"
-			(at 175.26 135.89 0)
+			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1087,7 +1074,7 @@
 			)
 		)
 		(property "MPN" "CT3151SP-0"
-			(at 175.26 135.89 0)
+			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1099,7 +1086,7 @@
 			)
 		)
 		(property "Manufacturer" "Cal Test Electronics"
-			(at 175.26 135.89 0)
+			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1111,7 +1098,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 175.26 135.89 0)
+			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1123,7 +1110,7 @@
 			)
 		)
 		(property "Note" "hand-solder; black = RET; electrodes E1-E4 another colour (phase 4)"
-			(at 175.26 135.89 0)
+			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1148,17 +1135,17 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 234.95 151.13 0)
+		(at 246.38 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "efbaf72e-c066-5c54-8481-2c9b2405f356")
 		(property "Reference" "TP31"
-			(at 236.22 145.415 0)
+			(at 247.65 141.605 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1170,7 +1157,7 @@
 			)
 		)
 		(property "Value" "COM (shunt)"
-			(at 236.22 147.955 0)
+			(at 247.65 144.145 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1181,8 +1168,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 234.95 151.13 0)
+		(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
+			(at 246.38 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1194,7 +1181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 151.13 0)
+			(at 246.38 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1205,8 +1192,8 @@
 				)
 			)
 		)
-		(property "Description" "test pin 1x01 2.54 mm: return shunt, COM side (Kelvin to the RSHR1 pad)"
-			(at 234.95 151.13 0)
+		(property "Description" "test point, 1.0 mm plated hole for one header pin: return shunt, COM side (Kelvin to the RSHR1 pad)"
+			(at 246.38 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

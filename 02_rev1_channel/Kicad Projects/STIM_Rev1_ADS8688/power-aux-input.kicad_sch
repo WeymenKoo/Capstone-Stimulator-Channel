@@ -5,12 +5,14 @@
 	(uuid "72ffb2f1-ae13-5145-9887-f498a8b07bfc")
 	(paper "A3")
 	(title_block
-		(title "Power - Aux Input & +/-12 V Module")
+		(title "Aux Input & Isolated +/-12 V")
 		(date "${RELEASE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
-		(comment 1 "PRELIMINARY - design review issue, not released for fabrication")
-		(comment 4 "Functional insulation, bench use with dummy loads only - not an IEC 60601 assessment")
+		(comment 1 "PRELIMINARY - design review issue")
+		(comment 2 "Not released for fabrication")
+		(comment 3 "Bench use with dummy loads only")
+		(comment 4 "Functional insulation, not IEC 60601")
 		(comment 9 "${REVIEWER}")
 	)
 	(lib_symbols
@@ -1448,7 +1450,7 @@
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
@@ -1474,7 +1476,7 @@
 					)
 				)
 			)
-			(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
+			(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1702,7 +1704,7 @@
 	)
 	(text "ISOLATION BARRIER (7.0 mm rule)"
 		(exclude_from_sim no)
-		(at 165.1 132.08 0)
+		(at 231.14 148.59 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -1715,7 +1717,7 @@
 	)
 	(text "A  VBAT input and isolated +/-12 V (U1)"
 		(exclude_from_sim no)
-		(at 88.9 78.74 0)
+		(at 154.94 95.25 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -1729,24 +1731,9 @@
 		)
 		(uuid "492efd04-5b17-5325-9b99-69ec15ecea3b")
 	)
-	(text "Aux Input & Isolated +/-12 V"
-		(exclude_from_sim no)
-		(at 210 22.86 0)
-		(effects
-			(font
-				(face "JetBrains Mono")
-				(size 7 7)
-				(thickness 1.4)
-				(bold yes)
-				(italic yes)
-				(color 162 22 34 1)
-			)
-		)
-		(uuid "8d48d2d8-7cab-5217-a82e-a940e6b3ea01")
-	)
 	(text "B  ISO_GND test loops (scope and DMM ground clips)"
 		(exclude_from_sim no)
-		(at 88.9 144.78 0)
+		(at 154.94 161.29 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -1762,7 +1749,7 @@
 	)
 	(text "Board side (ISO_GND)"
 		(exclude_from_sim no)
-		(at 168.91 87.63 0)
+		(at 234.95 104.14 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -1774,7 +1761,7 @@
 	)
 	(text "FPGA side (GND)"
 		(exclude_from_sim no)
-		(at 105.41 87.63 0)
+		(at 171.45 104.14 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -1785,42 +1772,42 @@
 		(uuid "d3c52d4b-578d-5364-bd0b-957f1b230435")
 	)
 	(junction
-		(at 115.57 115.57)
+		(at 181.61 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "57dd45f1-2017-586a-b793-fb60806eebd8")
 	)
 	(junction
-		(at 143.51 102.87)
+		(at 209.55 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6151bd9a-5bad-5dab-a08d-2fde93c8c053")
 	)
 	(junction
-		(at 133.35 102.87)
+		(at 199.39 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f078c8c-c940-576e-8322-f94ac26f8598")
 	)
 	(junction
-		(at 133.35 115.57)
+		(at 199.39 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4e80fe5-9358-564f-8db1-91f894027255")
 	)
 	(junction
-		(at 123.19 102.87)
+		(at 189.23 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac055d29-5b1a-511b-bac8-7fef828b3383")
 	)
 	(no_connect
-		(at 153.67 105.41)
+		(at 219.71 121.92)
 		(uuid "42c3a539-040e-5859-a0ce-ac488349614a")
 	)
 	(wire
 		(pts
-			(xy 105.41 102.87) (xy 123.19 102.87)
+			(xy 171.45 119.38) (xy 189.23 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1830,7 +1817,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 102.87) (xy 153.67 102.87)
+			(xy 209.55 119.38) (xy 219.71 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1840,7 +1827,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 115.57) (xy 148.59 115.57)
+			(xy 199.39 132.08) (xy 214.63 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1850,7 +1837,7 @@
 	)
 	(polyline
 		(pts
-			(xy 163.83 87.63) (xy 163.83 133.35)
+			(xy 229.87 104.14) (xy 229.87 149.86)
 		)
 		(stroke
 			(width 0.5)
@@ -1861,7 +1848,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 156.21) (xy 168.91 158.75)
+			(xy 234.95 172.72) (xy 234.95 175.26)
 		)
 		(stroke
 			(width 0)
@@ -1871,7 +1858,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 156.21) (xy 100.33 158.75)
+			(xy 166.37 172.72) (xy 166.37 175.26)
 		)
 		(stroke
 			(width 0)
@@ -1881,7 +1868,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 105.41) (xy 115.57 115.57)
+			(xy 181.61 121.92) (xy 181.61 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1891,7 +1878,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 115.57) (xy 148.59 107.95)
+			(xy 214.63 132.08) (xy 214.63 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1901,7 +1888,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 156.21) (xy 191.77 158.75)
+			(xy 257.81 172.72) (xy 257.81 175.26)
 		)
 		(stroke
 			(width 0)
@@ -1911,7 +1898,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 105.41) (xy 186.69 107.95)
+			(xy 252.73 121.92) (xy 252.73 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1921,7 +1908,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 107.95) (xy 153.67 107.95)
+			(xy 214.63 124.46) (xy 219.71 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1931,7 +1918,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 121.92) (xy 194.31 121.92)
+			(xy 242.57 138.43) (xy 260.35 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1941,7 +1928,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 102.87) (xy 143.51 102.87)
+			(xy 199.39 119.38) (xy 209.55 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1951,7 +1938,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 102.87) (xy 133.35 105.41)
+			(xy 199.39 119.38) (xy 199.39 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1961,7 +1948,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 113.03) (xy 133.35 115.57)
+			(xy 199.39 129.54) (xy 199.39 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1971,7 +1958,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 107.95) (xy 176.53 107.95)
+			(xy 240.03 124.46) (xy 242.57 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1981,7 +1968,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 115.57) (xy 133.35 115.57)
+			(xy 181.61 132.08) (xy 199.39 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1991,7 +1978,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 102.87) (xy 123.19 100.33)
+			(xy 189.23 119.38) (xy 189.23 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2001,7 +1988,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 105.41) (xy 186.69 105.41)
+			(xy 240.03 121.92) (xy 252.73 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2011,7 +1998,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 102.87) (xy 133.35 102.87)
+			(xy 189.23 119.38) (xy 199.39 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2021,7 +2008,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 102.87) (xy 194.31 102.87)
+			(xy 240.03 119.38) (xy 260.35 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2031,7 +2018,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 156.21) (xy 146.05 158.75)
+			(xy 212.09 172.72) (xy 212.09 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2041,7 +2028,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 102.87) (xy 143.51 100.33)
+			(xy 209.55 119.38) (xy 209.55 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2051,7 +2038,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 107.95) (xy 176.53 121.92)
+			(xy 242.57 124.46) (xy 242.57 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2061,7 +2048,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 115.57) (xy 115.57 118.11)
+			(xy 181.61 132.08) (xy 181.61 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2071,7 +2058,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 156.21) (xy 123.19 158.75)
+			(xy 189.23 172.72) (xy 189.23 175.26)
 		)
 		(stroke
 			(width 0)
@@ -2081,7 +2068,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 105.41) (xy 115.57 105.41)
+			(xy 171.45 121.92) (xy 181.61 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2091,7 +2078,7 @@
 	)
 	(hierarchical_label "+12V"
 		(shape passive)
-		(at 194.31 102.87 0)
+		(at 260.35 119.38 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -2103,7 +2090,7 @@
 	)
 	(hierarchical_label "-12V"
 		(shape passive)
-		(at 194.31 121.92 0)
+		(at 260.35 138.43 0)
 		(effects
 			(font
 				(face "JetBrains Mono")
@@ -2115,7 +2102,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:VBAT")
-		(at 123.19 100.33 0)
+		(at 189.23 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2125,7 +2112,7 @@
 		(dnp no)
 		(uuid "23e92d48-f44a-4769-b2b4-f5e094112a48")
 		(property "Reference" "#PWR014"
-			(at 123.19 100.33 0)
+			(at 189.23 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2137,7 +2124,7 @@
 			)
 		)
 		(property "Value" "VBAT"
-			(at 123.19 96.52 0)
+			(at 189.23 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2148,7 +2135,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 100.33 0)
+			(at 189.23 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2159,7 +2146,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 100.33 0)
+			(at 189.23 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2170,7 +2157,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 100.33 0)
+			(at 189.23 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2194,7 +2181,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 146.05 158.75 0)
+		(at 212.09 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2204,7 +2191,7 @@
 		(dnp no)
 		(uuid "290d9b0f-84af-5714-9453-8cca0747c2ef")
 		(property "Reference" "#PWR024"
-			(at 146.05 158.75 0)
+			(at 212.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2216,7 +2203,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 146.05 163.576 0)
+			(at 212.09 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2227,7 +2214,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 158.75 0)
+			(at 212.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2239,7 +2226,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 158.75 0)
+			(at 212.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2251,7 +2238,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 146.05 158.75 0)
+			(at 212.09 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2275,7 +2262,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:PWR_FLAG")
-		(at 143.51 100.33 0)
+		(at 209.55 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2285,7 +2272,7 @@
 		(dnp no)
 		(uuid "3f7804c1-2a93-5391-b6b8-64457745868e")
 		(property "Reference" "#FLG06"
-			(at 143.51 100.33 0)
+			(at 209.55 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2297,7 +2284,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 143.51 96.52 0)
+			(at 209.55 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2308,7 +2295,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 100.33 0)
+			(at 209.55 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2320,7 +2307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 100.33 0)
+			(at 209.55 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2332,7 +2319,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 143.51 100.33 0)
+			(at 209.55 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2356,7 +2343,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 191.77 158.75 0)
+		(at 257.81 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2366,7 +2353,7 @@
 		(dnp no)
 		(uuid "528671f5-2ca8-4bbe-aae5-5b01860eca75")
 		(property "Reference" "#PWR0152"
-			(at 191.77 158.75 0)
+			(at 257.81 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2378,7 +2365,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 191.77 163.576 0)
+			(at 257.81 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2389,7 +2376,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 158.75 0)
+			(at 257.81 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2401,7 +2388,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 158.75 0)
+			(at 257.81 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2400,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 158.75 0)
+			(at 257.81 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2437,7 +2424,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:GND")
-		(at 115.57 118.11 0)
+		(at 181.61 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2447,7 +2434,7 @@
 		(dnp no)
 		(uuid "585c828c-0e1e-47ea-879a-c556e238b7e7")
 		(property "Reference" "#PWR015"
-			(at 115.57 118.11 0)
+			(at 181.61 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,7 +2446,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 115.57 122.936 0)
+			(at 181.61 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2470,7 +2457,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 118.11 0)
+			(at 181.61 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2481,7 +2468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 118.11 0)
+			(at 181.61 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2492,7 +2479,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 118.11 0)
+			(at 181.61 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2516,7 +2503,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 100.33 158.75 0)
+		(at 166.37 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2526,7 +2513,7 @@
 		(dnp no)
 		(uuid "6cfbd440-2052-5d20-aabf-e2eb2aee7088")
 		(property "Reference" "#PWR022"
-			(at 100.33 158.75 0)
+			(at 166.37 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2538,7 +2525,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 100.33 163.576 0)
+			(at 166.37 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2549,7 +2536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 158.75 0)
+			(at 166.37 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2561,7 +2548,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 158.75 0)
+			(at 166.37 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2573,7 +2560,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 100.33 158.75 0)
+			(at 166.37 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2597,7 +2584,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 168.91 158.75 0)
+		(at 234.95 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2607,7 +2594,7 @@
 		(dnp no)
 		(uuid "7b536458-7e39-4c97-9e24-7b5f21e78d79")
 		(property "Reference" "#PWR0151"
-			(at 168.91 158.75 0)
+			(at 234.95 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2619,7 +2606,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 168.91 163.576 0)
+			(at 234.95 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2630,7 +2617,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 158.75 0)
+			(at 234.95 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2642,7 +2629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 158.75 0)
+			(at 234.95 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2654,7 +2641,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 168.91 158.75 0)
+			(at 234.95 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2678,17 +2665,17 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 100.33 156.21 0)
+		(at 166.37 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "8038b5f1-8f19-4b29-8c09-0c48c31f6205")
 		(property "Reference" "TP3"
-			(at 101.6 150.495 0)
+			(at 167.64 167.005 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2700,7 +2687,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 101.6 153.035 0)
+			(at 167.64 169.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2712,7 +2699,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:GND_ClipSlot_2x8mm_Plated"
-			(at 100.33 156.21 0)
+			(at 166.37 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +2711,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 156.21 0)
+			(at 166.37 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2736,7 +2723,7 @@
 			)
 		)
 		(property "Description" "ground clip slot: plated 2 x 8 mm slot, 1.5 mm ring, via stitched (PCB feature, no part)"
-			(at 100.33 156.21 0)
+			(at 166.37 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2748,7 +2735,7 @@
 			)
 		)
 		(property "Note" "scope / DMM ground clip point, takes two alligator clips"
-			(at 100.33 156.21 0)
+			(at 166.37 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2773,7 +2760,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 123.19 158.75 0)
+		(at 189.23 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2783,7 +2770,7 @@
 		(dnp no)
 		(uuid "81b188de-ecb7-53fb-af5e-a7ecaa0e6c47")
 		(property "Reference" "#PWR023"
-			(at 123.19 158.75 0)
+			(at 189.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,7 +2782,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 123.19 163.576 0)
+			(at 189.23 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2806,7 +2793,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 158.75 0)
+			(at 189.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,7 +2805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 158.75 0)
+			(at 189.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +2817,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 158.75 0)
+			(at 189.23 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2854,7 +2841,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Conn_01x02")
-		(at 100.33 102.87 0)
+		(at 166.37 119.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2865,7 +2852,7 @@
 		(dnp no)
 		(uuid "90a63a30-09a9-489f-be24-0c432d848d2b")
 		(property "Reference" "J2"
-			(at 100.33 97.79 0)
+			(at 166.37 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2876,7 +2863,7 @@
 			)
 		)
 		(property "Value" "VBAT_IN Micro-Fit 2P"
-			(at 100.33 110.49 0)
+			(at 166.37 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2887,7 +2874,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:Molex_Micro-Fit_3.0_43650-0202_1x02_P3.00mm_Horizontal"
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2899,7 +2886,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/436500202"
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2911,7 +2898,7 @@
 			)
 		)
 		(property "Description" "Molex Micro-Fit 3.0 header, 2 circuits, right angle, 3.0 mm pitch, keyed"
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2923,7 +2910,7 @@
 			)
 		)
 		(property "MPN" "43650-0202"
-			(at 100.33 113.03 0)
+			(at 166.37 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2934,7 +2921,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2946,7 +2933,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2958,7 +2945,7 @@
 			)
 		)
 		(property "JLC" "THT, hand-solder"
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2970,7 +2957,7 @@
 			)
 		)
 		(property "Note" "1 VBAT (+, 3S pack 9.0-12.6 V), 2 GND (FPGA side); cable: 43645-0200 receptacle + 43030 crimps"
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2982,7 +2969,7 @@
 			)
 		)
 		(property "Alternate" "43650-0200 / 43650-0201 fit the same land pattern (single 3.0 mm centre peg); 43650-0203 (metal clips) needs the old footprint"
-			(at 100.33 102.87 0)
+			(at 166.37 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3010,7 +2997,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 186.69 107.95 0)
+		(at 252.73 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3020,7 +3007,7 @@
 		(dnp no)
 		(uuid "b92a93ea-4aa6-48fd-95b8-00dc88dcff59")
 		(property "Reference" "#PWR018"
-			(at 186.69 107.95 0)
+			(at 252.73 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3032,7 +3019,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 186.69 112.776 0)
+			(at 252.73 129.286 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3043,7 +3030,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 107.95 0)
+			(at 252.73 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3054,7 +3041,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 107.95 0)
+			(at 252.73 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3065,7 +3052,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 186.69 107.95 0)
+			(at 252.73 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3089,17 +3076,17 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 146.05 156.21 0)
+		(at 212.09 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "b9bb245c-b966-5ba6-a023-14737cb9fb55")
 		(property "Reference" "TP6"
-			(at 147.32 150.495 0)
+			(at 213.36 167.005 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3111,7 +3098,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 147.32 153.035 0)
+			(at 213.36 169.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3122,8 +3109,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 146.05 156.21 0)
+		(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
+			(at 212.09 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3135,7 +3122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 156.21 0)
+			(at 212.09 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3146,8 +3133,8 @@
 				)
 			)
 		)
-		(property "Description" "test pin 1x01 2.54 mm (ISO_GND, scope / DMM ground clip)"
-			(at 146.05 156.21 0)
+		(property "Description" "test point, 1.0 mm plated hole for one header pin (ISO_GND, scope / DMM ground clip)"
+			(at 212.09 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3159,7 +3146,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 146.05 156.21 0)
+			(at 212.09 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3184,17 +3171,17 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 168.91 156.21 0)
+		(at 234.95 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d652204c-378a-5ee0-a98b-a2f2fac98e18")
 		(property "Reference" "TP7"
-			(at 170.18 150.495 0)
+			(at 236.22 167.005 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3206,7 +3193,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 170.18 153.035 0)
+			(at 236.22 169.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3217,8 +3204,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 168.91 156.21 0)
+		(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
+			(at 234.95 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3230,7 +3217,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 156.21 0)
+			(at 234.95 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3241,8 +3228,8 @@
 				)
 			)
 		)
-		(property "Description" "test pin 1x01 2.54 mm (ISO_GND, scope / DMM ground clip)"
-			(at 168.91 156.21 0)
+		(property "Description" "test point, 1.0 mm plated hole for one header pin (ISO_GND, scope / DMM ground clip)"
+			(at 234.95 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3254,7 +3241,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 168.91 156.21 0)
+			(at 234.95 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3279,17 +3266,17 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 191.77 156.21 0)
+		(at 257.81 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "e043b512-8d39-505d-acb2-cffc6419c011")
 		(property "Reference" "TP8"
-			(at 193.04 150.495 0)
+			(at 259.08 167.005 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3301,7 +3288,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 193.04 153.035 0)
+			(at 259.08 169.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3312,8 +3299,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "STIM_Rev1:TestPoint_PinHeader_1x01_P2.54mm_Vertical"
-			(at 191.77 156.21 0)
+		(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
+			(at 257.81 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3325,7 +3312,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 156.21 0)
+			(at 257.81 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3336,8 +3323,8 @@
 				)
 			)
 		)
-		(property "Description" "test pin 1x01 2.54 mm (ISO_GND, scope / DMM ground clip)"
-			(at 191.77 156.21 0)
+		(property "Description" "test point, 1.0 mm plated hole for one header pin (ISO_GND, scope / DMM ground clip)"
+			(at 257.81 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3349,7 +3336,7 @@
 			)
 		)
 		(property "Note" "bench probe pin"
-			(at 191.77 156.21 0)
+			(at 257.81 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3374,7 +3361,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:RS3-1212D")
-		(at 163.83 105.41 0)
+		(at 229.87 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3384,7 +3371,7 @@
 		(dnp no)
 		(uuid "e430d6e6-7853-4bc8-ba5d-9d984f3b4560")
 		(property "Reference" "U1"
-			(at 156.21 99.06 0)
+			(at 222.25 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3396,7 +3383,7 @@
 			)
 		)
 		(property "Value" "RS3-1212D"
-			(at 156.21 112.395 0)
+			(at 222.25 128.905 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3408,7 +3395,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:Converter_DCDC_RECOM_RS3_SIP-8_P2.54mm"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3420,7 +3407,7 @@
 			)
 		)
 		(property "Datasheet" "https://recom-power.com/pdf/Econoline/RS3.pdf"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3432,7 +3419,7 @@
 			)
 		)
 		(property "Description" "isolated DC-DC 9-18 V -> +/-12 V regulated, 3 W, 1 kVDC, SIP-8"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3444,7 +3431,7 @@
 			)
 		)
 		(property "MPN" "RS3-1212D"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3456,7 +3443,7 @@
 			)
 		)
 		(property "Manufacturer" "RECOM"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3468,7 +3455,7 @@
 			)
 		)
 		(property "LCSC" "C46594378"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3480,7 +3467,7 @@
 			)
 		)
 		(property "JLC" "THT, hand-solder"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3479,7 @@
 			)
 		)
 		(property "Note" "straddles the FPGA barrier: input side (pins 1-3) on VBAT / GND, output side (pins 5-8) on ISO_GND; CTRL open = on (never drive it low) [DS]; DigiKey.ca 945-1563-5-ND, 505 in stock 2026-11-18"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3504,7 +3491,7 @@
 			)
 		)
 		(property "Alternate" "Traco TMR 3-1222 (same SIP-8 pin-out [ASSUME], DigiKey.ca 1951-2598-ND, 55 in stock / 20 wk 2026-11-18)"
-			(at 163.83 105.41 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3547,7 +3534,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
-		(at 133.35 109.22 0)
+		(at 199.39 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3557,7 +3544,7 @@
 		(dnp no)
 		(uuid "e4ed327d-b4fb-44bd-a12c-386f44fd1f14")
 		(property "Reference" "C3"
-			(at 130.81 107.95 0)
+			(at 196.85 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3569,7 +3556,7 @@
 			)
 		)
 		(property "Value" "10u X5R 25V 0805"
-			(at 133.35 118.11 0)
+			(at 199.39 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3580,7 +3567,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:C_0805_2012Metric"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3592,7 +3579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3603,7 +3590,7 @@
 			)
 		)
 		(property "Description" "capacitor"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +3602,7 @@
 			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3627,7 +3614,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3639,7 +3626,7 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3651,7 +3638,7 @@
 			)
 		)
 		(property "JLC" "Basic"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3663,7 +3650,7 @@
 			)
 		)
 		(property "Note" "U1 input capacitor"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3675,7 +3662,7 @@
 			)
 		)
 		(property "Sim.Device" "C"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3687,7 +3674,7 @@
 			)
 		)
 		(property "Sim.Params" "c=1e-05"
-			(at 133.35 109.22 0)
+			(at 199.39 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3715,17 +3702,17 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 123.19 156.21 0)
+		(at 189.23 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "eb898710-bc9c-46b8-b99e-7731f1e5cbbc")
 		(property "Reference" "TP4"
-			(at 124.46 150.495 0)
+			(at 190.5 167.005 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3737,7 +3724,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 124.46 153.035 0)
+			(at 190.5 169.545 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3749,7 +3736,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:GND_ClipSlot_2x8mm_Plated"
-			(at 123.19 156.21 0)
+			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3761,7 +3748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 156.21 0)
+			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3773,7 +3760,7 @@
 			)
 		)
 		(property "Description" "ground clip slot: plated 2 x 8 mm slot, 1.5 mm ring, via stitched (PCB feature, no part)"
-			(at 123.19 156.21 0)
+			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3785,7 +3772,7 @@
 			)
 		)
 		(property "Note" "scope / DMM ground clip point, takes two alligator clips"
-			(at 123.19 156.21 0)
+			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
