@@ -4388,6 +4388,17 @@
 		)
 		(uuid "da1f51aa-5cec-5028-8cac-e8d7a8ce8666")
 	)
+	(label "PARK_OUT"
+		(at 171.45 152.4 0)
+		(effects
+			(font
+				(face "JetBrains Mono")
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a56f2aa-9879-4211-b5a9-56b837c7063b")
+	)
 	(label "LIM_SRC_B"
 		(at 72.39 105.41 0)
 		(effects

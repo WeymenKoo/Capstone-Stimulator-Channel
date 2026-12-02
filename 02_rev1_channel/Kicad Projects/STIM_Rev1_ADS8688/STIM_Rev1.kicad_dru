@@ -50,14 +50,6 @@
     (constraint clearance (min 1.5mm))
     (condition "A.Net != B.Net && (A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && ((A.NetName == '/CH1/*' && B.NetName != '/CH1/*') || (A.NetName == '/CH2/*' && B.NetName != '/CH2/*') || (A.NetName == '/CH3/*' && B.NetName != '/CH3/*') || (A.NetName == '/CH4/*' && B.NetName != '/CH4/*'))"))
 
-# 2026-12-02 review: Net-(Un14-OUT1) (park switch Un14 to Rn27) is an unnamed net, so it has no /CHn/ path and the
-# channel-to-channel rule above treats it as another channel. Against its own channel it is the 150 V band.
-# Cleaner fix: put a PARK_OUT net label on that wire in output-limiter-photomos.kicad_sch, then delete this rule.
-(rule "Park net, same channel"
-    (layer outer)
-    (constraint clearance (min 0.75mm))
-    (condition "(A.hasNetclass('HV_POS') || A.hasNetclass('HV_NEG') || A.hasNetclass('HV_OUT') || A.hasNetclass('HV_FLT_P') || A.hasNetclass('HV_FLT_N') || A.hasNetclass('HV_ELEC')) && (B.hasNetclass('HV_POS') || B.hasNetclass('HV_NEG') || B.hasNetclass('HV_OUT') || B.hasNetclass('HV_FLT_P') || B.hasNetclass('HV_FLT_N') || B.hasNetclass('HV_ELEC')) && ((A.NetName == 'Net-(U114-OUT1)' && B.NetName == '/CH1/*') || (B.NetName == 'Net-(U114-OUT1)' && A.NetName == '/CH1/*') || (A.NetName == 'Net-(U214-OUT1)' && B.NetName == '/CH2/*') || (B.NetName == 'Net-(U214-OUT1)' && A.NetName == '/CH2/*') || (A.NetName == 'Net-(U314-OUT1)' && B.NetName == '/CH3/*') || (B.NetName == 'Net-(U314-OUT1)' && A.NetName == '/CH3/*') || (A.NetName == 'Net-(U414-OUT1)' && B.NetName == '/CH4/*') || (B.NetName == 'Net-(U414-OUT1)' && A.NetName == '/CH4/*'))"))
-
 (rule "HV inner layers"
     (layer inner)
     (constraint clearance (min 0.3mm))
