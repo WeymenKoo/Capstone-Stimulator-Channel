@@ -2231,7 +2231,7 @@
 				)
 			)
 		)
-		(property "Note" "DNP (2026-11-16, review M2): U9 is a unity buffer for the AD5761R +/-5 V range (G = 1). Fit 10.0k only for a +/-1 V source (G = 5.02); then the D4/D5 clamp no longer bounds the command"
+		(property "Note" "DNP (review M2, cost-down 2026-12-02): U9 is a unity buffer for the DAC81408 +/-5 V range (G = 1). Fit only for a lower-range source, G = 1 + RF1/RG1 with RF1 and RG1 both 0.1 %; the D4/D5 clamp then no longer bounds the command"
 			(at 207.01 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -2316,7 +2316,7 @@
 				)
 			)
 		)
-		(property "Value" "40.2k 0.1% 25ppm 0603"
+		(property "Value" "10.0k 1% 0603"
 			(at 227.33 166.751 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2363,7 +2363,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0740K2L"
+		(property "MPN" "0603WAF1002T5E"
 			(at 227.33 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -2375,7 +2375,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 227.33 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -2387,7 +2387,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C723489"
+		(property "LCSC" "C25804"
 			(at 227.33 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -2399,7 +2399,7 @@
 				)
 			)
 		)
-		(property "JLC" "Extended"
+		(property "JLC" "Basic"
 			(at 227.33 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -2411,7 +2411,7 @@
 				)
 			)
 		)
-		(property "Note" "U9 gain: G = 1 + RF1/RG1 = 1 with RG1 DNP (RF1 is then only the feedback path)"
+		(property "Note" "U9 is a unity follower (G = 1, RG1 DNP): RF1 only closes the feedback loop and carries no current, so 1 % is enough. If RG1 is fitted (G = 1 + RF1/RG1), make RF1 and RG1 0.1 % parts for that gain."
 			(at 227.33 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -2435,7 +2435,7 @@
 				)
 			)
 		)
-		(property "Sim.Params" "r=40200"
+		(property "Sim.Params" "r=10000"
 			(at 227.33 163.83 0)
 			(hide yes)
 			(show_name no)
