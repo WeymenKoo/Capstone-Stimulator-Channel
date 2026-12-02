@@ -2874,6 +2874,52 @@
 		)
 		(uuid "dba630a0-4c06-57d5-b360-8c2347b45392")
 	)
+	(text_box "DESIGN NOTE:\n• OUT0-OUT3 = DAC_CMD4-DAC_CMD1\n• LDAC: all channels update together\n• SDO Hi-Z when CS high: shared MISO\n• VCC/VSS: +/-12 V via 10R + 10u\n• ALMOUT = ISO_FAULT_N, R47 pull-up\n• Thermal pad to ISO_GND"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 17.02)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "15e94cd3-79be-4549-8cc7-d92c3b3dd4f2")
+	)
+	(text_box "MISC NOTE:\n• TP43-TP46: spare outputs\n• TP47: DAC_TEMP"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "d37872c8-452f-4da8-826d-c0931fe19732")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
 		(at 330.2 190.5 180)

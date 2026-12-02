@@ -7385,6 +7385,75 @@
 		)
 		(uuid "eabf35a6-d71f-515b-8b3c-ae805c9ce8f5")
 	)
+	(text_box "DESIGN NOTE:\n• U1: VBAT 9.0-12.6 V to isolated +/-12 V\n• LDO Vout = Vref x (1 + Rtop/Rbot)\n• +9 V: 1.194 x (1 + 68k/10k) = 9.31 V\n• -9 V: -1.184 x (1 + 68k/10k) = -9.24 V\n• +5 V: 1.194 x (1 + 32.4k/10k) = 5.06 V\n• +3.3 V: 1.194 x (1 + 18k/10k) = 3.34 V"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 17.02)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "5e189419-0f26-47dc-9510-40f411644fcc")
+	)
+	(text_box "LAYOUT NOTE:\n• U1 straddles the 7.0 mm barrier"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "a97beed9-ef3f-4e08-a053-f32a115411fc")
+	)
+	(text_box "MISC NOTE:\n• TP3-TP8: ISO_GND clips\n• D3: power-on LED\n• R58/R59 +5 V monitor: not fitted"
+		(exclude_from_sim no)
+		(at 152.4 236.22 0)
+		(size 63.5 10.84)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "7d0f7f97-c242-4108-bece-9620ce050df3")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
 		(at 209.55 209.55 0)

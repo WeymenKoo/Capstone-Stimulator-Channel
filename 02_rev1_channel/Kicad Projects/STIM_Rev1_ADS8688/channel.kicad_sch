@@ -280,6 +280,29 @@
 		)
 		(uuid "e22aa838-e399-501f-9763-fa767f5a86cc")
 	)
+	(text_box "DESIGN NOTE:\n• Return shared, never switched\n• J6 always connected; commands sum to zero\n• ISO_ENABLE shared by all four channels\n• n = channel 1-4: Un09 = U109 ... U409"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 12.9)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9c6ab8e0-5dbf-4bcd-97be-e43ae4172393")
+	)
 	(sheet
 		(at 189.23 120.65)
 		(size 38.1 22.86)

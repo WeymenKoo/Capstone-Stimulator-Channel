@@ -5767,6 +5767,75 @@
 		)
 		(uuid "eb7d954d-990c-547c-9d3b-bfb0264362a7")
 	)
+	(text_box "DESIGN NOTE:\n• J3 = Red Pitaya E1 pinout, 26-way ribbon\n• One SPI bus, three chip selects\n• EN2 low: board-side outputs Hi-Z\n• Isolation barrier 7.0 mm"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 12.9)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "50927a02-a681-4c00-bc6a-bf9c7e99a71a")
+	)
+	(text_box "LAYOUT NOTE:\n• Isolators straddle the 7.0 mm barrier"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "e1bdf90a-57a8-4d01-a61c-e84aae825af5")
+	)
+	(text_box "MISC NOTE:\n• J4 14-15 shunt: drive the bus from J4\n• J4 has no +3V3, on purpose\n• J3, J4, U20: not fitted by assembly"
+		(exclude_from_sim no)
+		(at 152.4 236.22 0)
+		(size 63.5 10.84)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0af4dcde-fa10-4e8b-838b-8ae823e580c5")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
 		(at 269.24 129.54 0)

@@ -6162,6 +6162,52 @@
 		)
 		(uuid "d1fa5ee4-2383-5be5-81d6-e852d69c05e9")
 	)
+	(text_box "DESIGN NOTE:\n• F1/F2 500 mA on each rail\n• RSP1/RSN1 10 Ohm 1 W in series\n• D1/D2 S2J: reverse clamp to COM\n• C1/C2 1u 400 V; R1/R2 200k bleed, 0.2 s\n• R52-R57 monitors 1:101: not fitted"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 14.96)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9fdaf2a5-45e9-44b2-9a43-f94949043f55")
+	)
+	(text_box "MISC NOTE:\n• J1: 1 +HV_IN, 2 COM, 3 -HV_IN\n• Cable: 43645-0300 + 43030 crimps"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b1d7d8f5-7541-4652-abd0-4e82e02ea8c8")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:PWR_FLAG")
 		(at 87.63 115.57 0)

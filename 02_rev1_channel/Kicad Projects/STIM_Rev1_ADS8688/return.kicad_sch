@@ -1143,6 +1143,52 @@
 		)
 		(uuid "fa09f542-ed26-5b21-8f17-caf125fe0290")
 	)
+	(text_box "DESIGN NOTE:\n• RSHR1 100 Ohm 0.1 %: I_RET_SENSE = 0.1 V/mA\n• Channel mismatch current returns here\n• J6 must always be connected"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 10.84)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "db77f149-ef61-4307-851c-fe86a6c07c95")
+	)
+	(text_box "MISC NOTE:\n• TP28-TP31 across RSHR1\n• J6 CT3151SP-0, black, hand-solder"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f9d0e0ec-e1d1-4ef2-b60b-0c4052c8e5f0")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
 		(at 233.68 138.43 0)

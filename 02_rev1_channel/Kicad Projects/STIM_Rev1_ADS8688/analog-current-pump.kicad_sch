@@ -4549,6 +4549,75 @@
 			)
 		)
 	)
+	(text_box "DESIGN NOTE:\n• 1 mA/V: Rn24 1.00k 0.1 % 25 ppm\n• Un10 forces V(Rn24) = DAC_BUF: source = sink\n• Un11 buffers I_SENSE to REF\n• Qn01/Qn02 bootstrap PUMP_V+/- around PUMP_OUT\n• Dn08 36 V: span <= 38 V if a rail is lost\n• 5 mA into 11.8-15.2 kOhm at +/-100 V\n• Un15: I_MON = 1 V/mA"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 19.08)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "4da6c380-5495-4acb-8b05-6973c277addf")
+	)
+	(text_box "LAYOUT NOTE:\n• Qn01/Qn02: >= 300 mm^2 L1 pour per tab\n• 1.5 mm clearance, no vias into L2\n• Cn28 at Un10 p7/p4, Cn47 at Un11 p5/p2\n• Un10 straddles HV/LV gap, inputs to LV"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 12.9)
+		(margins 1 1 1 1)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "965a1b02-387c-444f-89f8-c36423521af8")
+	)
+	(text_box "MISC NOTE:\n• Floats to +/-110 V: differential probe only\n• TPn25-TPn26 across Rn24: 1 V = 1 mA\n• JPn02/JPn03: close at <= +/-50 V only\n• Lift Rn50/Rn51: channel off the rails\n• Loop stability sim, Rev 1 values: pending"
+		(exclude_from_sim no)
+		(at 152.4 236.22 0)
+		(size 63.5 14.96)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "ec98a628-42e1-49a6-88d5-0f4e226b73fd")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
 		(at 185.42 81.28 90)

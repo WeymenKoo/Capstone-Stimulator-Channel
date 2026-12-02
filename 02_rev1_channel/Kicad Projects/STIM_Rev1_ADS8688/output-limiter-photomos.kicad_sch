@@ -9062,6 +9062,75 @@
 		)
 		(uuid "88679a7c-a929-544c-af13-707743413214")
 	)
+	(text_box "DESIGN NOTE:\n• Limiter DNP, Rn25 0R fitted\n• Mn01/Mn02 + RLIMn01: 7.6 mA (6.4-8.8)\n• Un12 switch, Un14 park: one LED string, ~10 mA\n• EN low: Un12 open, I_SENSE parked via Rn27\n• V_MON = V_electrode / 101 (20M : 200k)\n• U21-U24 buffer V_MON to the ADC\n• Un12 400 V peak = 1.8 x 220 V worst case\n• Dn10 TVS DNP: VBR 111 V min"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 21.14)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "464ce565-3c48-4826-90bf-f1a868043212")
+	)
+	(text_box "LAYOUT NOTE:\n• R20An01 in HV zone, R20Bn01 across the gap\n• Rn28/Cn30 on LV side\n• PhotoMOS straddle gap: LED LV, switch HV\n• Jn05 at board edge"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 12.9)
+		(margins 1 1 1 1)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "5fc23c28-ed0d-477d-b1da-e0a6c68d3c9d")
+	)
+	(text_box "MISC NOTE:\n• DN2540: buy ~10 per channel\n• Match Vgs pair to 100 mV\n• Jn05 CT3151SP-2: hand-solder"
+		(exclude_from_sim no)
+		(at 152.4 236.22 0)
+		(size 63.5 10.84)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "4c9e9696-d14b-4a39-a5a2-cd932103f059")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:C")
 		(at 344.17 147.32 0)

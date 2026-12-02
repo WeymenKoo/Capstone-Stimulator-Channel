@@ -1751,6 +1751,75 @@
 		)
 		(uuid "f0c7c232-a1e2-5d9a-8976-7761e8e0f337")
 	)
+	(text_box "DESIGN NOTE:\n• RSn01 1k + Dn04/Dn05 7V5: clamp ~+/-8 V\n• Runaway DAC: max ~8.7 mA\n• Un09 G = 1 (RGn01 DNP): +/-5 V = +/-5 mA"
+		(exclude_from_sim no)
+		(at 20.32 236.22 0)
+		(size 63.5 10.84)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "6c21a96d-9db8-45d1-8140-d94bff731dfc")
+	)
+	(text_box "LAYOUT NOTE:\n• Cn26/Cn27 at Un09 supply pins"
+		(exclude_from_sim no)
+		(at 86.36 236.22 0)
+		(size 63.5 6.72)
+		(margins 1 1 1 1)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "3bb9148f-32e8-4227-8818-266cf9a0240b")
+	)
+	(text_box "MISC NOTE:\n• TPn19 vs TPn21: clamp action\n• DAC zero cal per board, +/-5 mV"
+		(exclude_from_sim no)
+		(at 152.4 236.22 0)
+		(size 63.5 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9c160864-83c3-4287-b4b4-3f2a1f5d7ae1")
+	)
 	(symbol
 		(lib_id "STIM_Rev1:BZX84C6V2")
 		(at 181.61 134.62 270)
