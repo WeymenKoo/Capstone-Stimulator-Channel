@@ -536,9 +536,37 @@
 			(embedded_fonts no)
 		)
 	)
+	(polyline
+		(pts
+			(xy 235.474 133.62) (xy 239.506 133.62) (xy 239.506 140.7) (xy 235.474 140.7) (xy 235.474 133.62)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "30d49c76-10f4-4542-95ee-d25667c7571e")
+	)
+	(polyline
+		(pts
+			(xy 189.5 129.302) (xy 192.77 129.302) (xy 192.77 132.318) (xy 189.5 132.318) (xy 189.5 129.302)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "af6f16bc-ab55-44ec-b343-c14df5fa926e")
+	)
 	(text "A  Return electrode, shunt and COM star point"
 		(exclude_from_sim no)
-		(at 148.59 116.84 0)
+		(at 152.4 115.57 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -551,27 +579,84 @@
 		)
 		(uuid "c5ffa7d1-3cfa-457a-be20-558db4e57255")
 	)
+	(text_box "MISC NOTE:\n• CT3151SP-0, black, hand-solder\n• Must always be connected"
+		(exclude_from_sim no)
+		(at 137.16 146.05 0)
+		(size 40.94 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "24ae6290-6e6b-418f-9275-88641436abac")
+	)
+	(text_box "DESIGN NOTE:\n• 100 Ohm 0.1 %: I_RET_SENSE = 0.1 V/mA\n• Channel mismatch current returns here"
+		(exclude_from_sim no)
+		(at 184.15 143.51 0)
+		(size 49.13 8.78)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "501e3853-58ba-4188-9493-c29d3868c9ca")
+	)
 	(junction
-		(at 233.68 132.08)
+		(at 237.49 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6afc8d5a-3256-5fb0-86c4-94ef91812ac5")
 	)
 	(junction
-		(at 212.09 132.08)
+		(at 215.9 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba047a54-3785-5d17-8606-0ed9a567e58b")
 	)
 	(junction
-		(at 233.68 147.32)
+		(at 237.49 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec97dd9c-c6d4-52b8-b531-3a7751ff6aab")
 	)
+	(polyline
+		(pts
+			(xy 189.5 132.318) (xy 178.1 146.05)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "0248fd9d-5636-4f40-83a9-3f4f851aa2cb")
+	)
 	(wire
 		(pts
-			(xy 191.77 132.08) (xy 212.09 132.08)
+			(xy 195.58 130.81) (xy 215.9 130.81)
 		)
 		(stroke
 			(width 0)
@@ -579,9 +664,20 @@
 		)
 		(uuid "296d762d-ed2d-5b14-a6db-97f66232db66")
 	)
+	(polyline
+		(pts
+			(xy 235.474 140.7) (xy 233.28 143.51)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 255 0 0 1)
+		)
+		(uuid "42720501-f0da-4643-9527-0cad219ae5d7")
+	)
 	(wire
 		(pts
-			(xy 233.68 147.32) (xy 246.38 147.32)
+			(xy 237.49 146.05) (xy 250.19 146.05)
 		)
 		(stroke
 			(width 0)
@@ -591,7 +687,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 132.08) (xy 259.08 132.08)
+			(xy 237.49 130.81) (xy 262.89 130.81)
 		)
 		(stroke
 			(width 0)
@@ -601,7 +697,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 132.08) (xy 233.68 132.08)
+			(xy 215.9 130.81) (xy 237.49 130.81)
 		)
 		(stroke
 			(width 0)
@@ -611,7 +707,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 132.08) (xy 233.68 134.62)
+			(xy 237.49 130.81) (xy 237.49 133.35)
 		)
 		(stroke
 			(width 0)
@@ -621,7 +717,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 147.32) (xy 233.68 152.4)
+			(xy 237.49 146.05) (xy 237.49 151.13)
 		)
 		(stroke
 			(width 0)
@@ -631,7 +727,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 142.24) (xy 233.68 147.32)
+			(xy 237.49 140.97) (xy 237.49 146.05)
 		)
 		(stroke
 			(width 0)
@@ -640,7 +736,7 @@
 		(uuid "fa63b149-6961-571c-af17-7dfded59ebec")
 	)
 	(image
-		(at 157.48 137.16)
+		(at 161.29 135.89)
 		(uuid "5ffba2fb-43e6-4a22-a6c7-d190fb790cfa")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAQAAAADACAIAAABkjyoxAAAAA3NCSVQICAjb4U/gAAAgAElEQVR4"
 			"nOy9WbBm11UmuPZ0xn+6c96bNwdlKiVlSrZbRkbGZRsDXRQ2xmBXQzUEBB1RNBFFREP4oV+r/UYD"
@@ -1134,7 +1230,7 @@
 	)
 	(hierarchical_label "I_RET_SENSE"
 		(shape output)
-		(at 259.08 132.08 0)
+		(at 262.89 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1143,99 +1239,9 @@
 		)
 		(uuid "fa09f542-ed26-5b21-8f17-caf125fe0290")
 	)
-	(text_box "DESIGN NOTE:\n• 100 Ohm 0.1 %: I_RET_SENSE = 0.1 V/mA\n• Channel mismatch current returns here"
-		(exclude_from_sim no)
-		(at 180.34 144.78 0)
-		(size 49.13 8.78)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 200 200 200 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "501e3853-58ba-4188-9493-c29d3868c9ca")
-	)
-	(polyline
-		(pts
-			(xy 231.664 134.89) (xy 235.696 134.89) (xy 235.696 141.97) (xy 231.664 141.97) (xy 231.664 134.89)
-		)
-		(stroke
-			(width 0.2)
-			(type dot)
-			(color 255 0 0 1)
-		)
-		(uuid "30d49c76-10f4-4542-95ee-d25667c7571e")
-	)
-	(polyline
-		(pts
-			(xy 231.664 141.97) (xy 229.47 144.78)
-		)
-		(stroke
-			(width 0.2)
-			(type dot)
-			(color 255 0 0 1)
-		)
-		(uuid "42720501-f0da-4643-9527-0cad219ae5d7")
-	)
-	(text_box "MISC NOTE:\n• CT3151SP-0, black, hand-solder\n• Must always be connected"
-		(exclude_from_sim no)
-		(at 133.35 147.32 0)
-		(size 40.94 8.78)
-		(margins 1 1 1 1)
-		(stroke
-			(width 0.8)
-			(type solid)
-			(color 255 165 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 255 1)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "24ae6290-6e6b-418f-9275-88641436abac")
-	)
-	(polyline
-		(pts
-			(xy 185.69 130.572) (xy 188.96 130.572) (xy 188.96 133.588) (xy 185.69 133.588) (xy 185.69 130.572)
-		)
-		(stroke
-			(width 0.2)
-			(type dot)
-			(color 255 0 0 1)
-		)
-		(uuid "af6f16bc-ab55-44ec-b343-c14df5fa926e")
-	)
-	(polyline
-		(pts
-			(xy 185.69 133.588) (xy 174.29 147.32)
-		)
-		(stroke
-			(width 0.2)
-			(type dot)
-			(color 255 0 0 1)
-		)
-		(uuid "0248fd9d-5636-4f40-83a9-3f4f851aa2cb")
-	)
 	(symbol
 		(lib_id "STIM_Rev1:R")
-		(at 233.68 138.43 0)
+		(at 237.49 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1245,7 +1251,7 @@
 		(dnp no)
 		(uuid "2527bc4c-962e-5024-89a8-48582d3c1421")
 		(property "Reference" "RSHR1"
-			(at 235.966 137.16 0)
+			(at 239.776 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1256,7 +1262,7 @@
 			)
 		)
 		(property "Value" "100 0.1% 25ppm 0805"
-			(at 235.966 139.7 0)
+			(at 239.776 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1267,7 +1273,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:R_0805_2012Metric"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1278,7 +1284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1289,7 +1295,7 @@
 			)
 		)
 		(property "Description" "resistor"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1300,7 +1306,7 @@
 			)
 		)
 		(property "MPN" "RT0805BRD07100RL"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1311,7 +1317,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1322,7 +1328,7 @@
 			)
 		)
 		(property "LCSC" "C110773"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1333,7 +1339,7 @@
 			)
 		)
 		(property "JLC" "Extended"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1344,7 +1350,7 @@
 			)
 		)
 		(property "Note" "return shunt: 1 mV = 10 uA; 10 mA -> 1 V, 10 mW; 15 mA fault -> 22 mW"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1355,7 +1361,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1366,7 +1372,7 @@
 			)
 		)
 		(property "Sim.Params" "r=100"
-			(at 233.68 138.43 0)
+			(at 237.49 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1393,7 +1399,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:ISO_GND")
-		(at 233.68 152.4 0)
+		(at 237.49 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1403,7 +1409,7 @@
 		(dnp no)
 		(uuid "5965b7a0-9f95-5b89-a3a9-e979f3c5b2fc")
 		(property "Reference" "#PWR0301"
-			(at 233.68 152.4 0)
+			(at 237.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1414,7 +1420,7 @@
 			)
 		)
 		(property "Value" "ISO_GND"
-			(at 233.68 157.226 0)
+			(at 237.49 155.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1424,7 +1430,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 152.4 0)
+			(at 237.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1435,7 +1441,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 152.4 0)
+			(at 237.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1446,7 +1452,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.68 152.4 0)
+			(at 237.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1470,7 +1476,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 212.09 132.08 0)
+		(at 215.9 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1480,7 +1486,7 @@
 		(dnp no)
 		(uuid "d14a8d86-fa59-5ba5-983a-bc90a5d41058")
 		(property "Reference" "TP28"
-			(at 213.36 126.365 0)
+			(at 217.17 125.095 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1491,7 +1497,7 @@
 			)
 		)
 		(property "Value" "I_RET_SENSE"
-			(at 213.36 128.905 0)
+			(at 217.17 127.635 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1502,7 +1508,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
-			(at 212.09 132.08 0)
+			(at 215.9 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1513,7 +1519,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 132.08 0)
+			(at 215.9 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1524,7 +1530,7 @@
 			)
 		)
 		(property "Description" "test point, 1.0 mm plated hole for one header pin: return shunt, electrode side"
-			(at 212.09 132.08 0)
+			(at 215.9 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1548,7 +1554,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:Conn_01x01_Socket")
-		(at 186.69 132.08 180)
+		(at 190.5 130.81 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1558,7 +1564,7 @@
 		(dnp no)
 		(uuid "d7980c33-d1a6-5360-9be3-166bd36b5a26")
 		(property "Reference" "J6"
-			(at 181.61 129.54 0)
+			(at 185.42 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1569,7 +1575,7 @@
 			)
 		)
 		(property "Value" "RET 4 mm banana (black)"
-			(at 172.72 136.525 0)
+			(at 176.53 135.255 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1580,7 +1586,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:CalTest_CT3151"
-			(at 186.69 132.08 0)
+			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1591,7 +1597,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.caltestelectronics.com/images/attachments/P315100rH_drawing.pdf"
-			(at 186.69 132.08 0)
+			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1602,7 +1608,7 @@
 			)
 		)
 		(property "Description" "return electrode: sheathed 4 mm safety jack, right angle, hand-solder"
-			(at 186.69 132.08 0)
+			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1613,7 +1619,7 @@
 			)
 		)
 		(property "MPN" "CT3151SP-0"
-			(at 172.72 139.065 0)
+			(at 176.53 137.795 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1624,7 +1630,7 @@
 			)
 		)
 		(property "Manufacturer" "Cal Test Electronics"
-			(at 186.69 132.08 0)
+			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1635,7 +1641,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 186.69 132.08 0)
+			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1646,7 +1652,7 @@
 			)
 		)
 		(property "Note" "hand-solder; black = RET; electrodes E1-E4 another colour (phase 4)"
-			(at 186.69 132.08 0)
+			(at 190.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1670,7 +1676,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:TestPoint")
-		(at 246.38 147.32 0)
+		(at 250.19 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1680,7 +1686,7 @@
 		(dnp no)
 		(uuid "efbaf72e-c066-5c54-8481-2c9b2405f356")
 		(property "Reference" "TP31"
-			(at 247.65 141.605 0)
+			(at 251.46 140.335 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1691,7 +1697,7 @@
 			)
 		)
 		(property "Value" "COM (shunt)"
-			(at 247.65 144.145 0)
+			(at 251.46 142.875 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1702,7 +1708,7 @@
 			)
 		)
 		(property "Footprint" "STIM_Rev1:TestPoint_THTPad_D1.7mm_Drill1.0mm"
-			(at 246.38 147.32 0)
+			(at 250.19 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1713,7 +1719,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 147.32 0)
+			(at 250.19 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1724,7 +1730,7 @@
 			)
 		)
 		(property "Description" "test point, 1.0 mm plated hole for one header pin: return shunt, COM side (Kelvin to the RSHR1 pad)"
-			(at 246.38 147.32 0)
+			(at 250.19 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
