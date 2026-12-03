@@ -757,6 +757,30 @@
         "wire_width": 16
       },
       {
+        "line_style": 0,
+        "name": "SCH_CMD",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 14,
+        "schematic_color": "rgb(200, 0, 160)",
+        "tuning_profile": ""
+      },
+      {
+        "line_style": 0,
+        "name": "SCH_FAULT",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 9,
+        "schematic_color": "rgb(0, 132, 132)",
+        "tuning_profile": ""
+      },
+      {
+        "line_style": 0,
+        "name": "SCH_MEAS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 15,
+        "schematic_color": "rgb(0, 100, 200)",
+        "tuning_profile": ""
+      },
+      {
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
@@ -773,30 +797,6 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 16
-      },
-      {
-        "name": "SCH_FAULT",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 9,
-        "schematic_color": "rgb(0, 132, 132)",
-        "line_style": 0,
-        "tuning_profile": ""
-      },
-      {
-        "name": "SCH_CMD",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 14,
-        "schematic_color": "rgb(200, 0, 160)",
-        "line_style": 0,
-        "tuning_profile": ""
-      },
-      {
-        "name": "SCH_MEAS",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 15,
-        "schematic_color": "rgb(0, 100, 200)",
-        "line_style": 0,
-        "tuning_profile": ""
       }
     ],
     "meta": {

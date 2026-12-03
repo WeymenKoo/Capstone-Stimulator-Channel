@@ -2347,7 +2347,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 49.53) (xy 247.65 49.53)
+			(xy 237.49 58.42) (xy 247.65 58.42)
 		)
 		(stroke
 			(width 0.3)
@@ -2358,7 +2358,7 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 52.07) (xy 344.17 85.09)
+			(xy 344.17 60.96) (xy 344.17 85.09)
 		)
 		(stroke
 			(width 0.3)
@@ -2369,7 +2369,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 49.53) (xy 349.25 90.17)
+			(xy 349.25 58.42) (xy 349.25 90.17)
 		)
 		(stroke
 			(width 0.3)
@@ -2380,7 +2380,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 36.83) (xy 247.65 36.83)
+			(xy 237.49 45.72) (xy 247.65 45.72)
 		)
 		(stroke
 			(width 0.3)
@@ -2424,7 +2424,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 41.91) (xy 247.65 41.91)
+			(xy 237.49 50.8) (xy 247.65 50.8)
 		)
 		(stroke
 			(width 0.3)
@@ -2435,7 +2435,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 44.45) (xy 382.27 44.45)
+			(xy 372.11 53.34) (xy 382.27 53.34)
 		)
 		(stroke
 			(width 0.3)
@@ -2512,7 +2512,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 49.53) (xy 346.71 87.63)
+			(xy 346.71 58.42) (xy 346.71 87.63)
 		)
 		(stroke
 			(width 0.3)
@@ -2710,7 +2710,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 39.37) (xy 382.27 39.37)
+			(xy 372.11 48.26) (xy 382.27 48.26)
 		)
 		(stroke
 			(width 0.3)
@@ -2831,7 +2831,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 44.45) (xy 247.65 44.45)
+			(xy 237.49 53.34) (xy 247.65 53.34)
 		)
 		(stroke
 			(width 0.3)
@@ -2908,7 +2908,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 39.37) (xy 247.65 39.37)
+			(xy 237.49 48.26) (xy 247.65 48.26)
 		)
 		(stroke
 			(width 0.3)
@@ -2974,7 +2974,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 46.99) (xy 247.65 46.99)
+			(xy 237.49 55.88) (xy 247.65 55.88)
 		)
 		(stroke
 			(width 0.3)
@@ -2985,7 +2985,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 52.07) (xy 344.17 52.07)
+			(xy 237.49 60.96) (xy 344.17 60.96)
 		)
 		(stroke
 			(width 0.3)
@@ -3319,7 +3319,7 @@
 		(uuid "912e971c-c186-45d6-9510-d722b29c99ad")
 	)
 	(label "V_ISO5_MON"
-		(at 259.08 52.07 0)
+		(at 259.08 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3504,7 +3504,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+9V")
-		(at 247.65 41.91 270)
+		(at 247.65 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3514,7 +3514,7 @@
 		(dnp no)
 		(uuid "1e3da60b-5b0a-4de5-831e-f9c480e30bcd")
 		(property "Reference" "#PWR08"
-			(at 247.65 41.91 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3525,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 251.46 41.91 90)
+			(at 251.46 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3536,7 +3536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 41.91 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3547,7 +3547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 41.91 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3558,7 +3558,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 41.91 0)
+			(at 247.65 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3581,7 +3581,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:-HV")
-		(at 382.27 44.45 270)
+		(at 382.27 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3591,7 +3591,7 @@
 		(dnp no)
 		(uuid "32289e2f-06c3-492e-a61b-310a7917a142")
 		(property "Reference" "#PWR02"
-			(at 382.27 44.45 0)
+			(at 382.27 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3602,7 +3602,7 @@
 			)
 		)
 		(property "Value" "-HV"
-			(at 386.08 44.45 90)
+			(at 386.08 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3613,7 +3613,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 44.45 0)
+			(at 382.27 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3624,7 +3624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 44.45 0)
+			(at 382.27 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3635,7 +3635,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 382.27 44.45 0)
+			(at 382.27 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3742,7 +3742,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+5V")
-		(at 247.65 46.99 270)
+		(at 247.65 55.88 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3752,7 +3752,7 @@
 		(dnp no)
 		(uuid "3eee2d8a-0f5f-4a2f-8b0a-80bca61a8327")
 		(property "Reference" "#PWR05"
-			(at 247.65 46.99 0)
+			(at 247.65 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3763,7 +3763,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 251.46 46.99 90)
+			(at 251.46 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3774,7 +3774,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 46.99 0)
+			(at 247.65 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3785,7 +3785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 46.99 0)
+			(at 247.65 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3796,7 +3796,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\": ADC AVDD rail from U4 [4]"
-			(at 247.65 46.99 0)
+			(at 247.65 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3904,7 +3904,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:-12V")
-		(at 247.65 39.37 270)
+		(at 247.65 48.26 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3914,7 +3914,7 @@
 		(dnp no)
 		(uuid "480dc4c7-7189-40ba-8996-f0455f4eb7fa")
 		(property "Reference" "#PWR04"
-			(at 247.65 39.37 0)
+			(at 247.65 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3925,7 +3925,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 251.46 39.37 90)
+			(at 251.46 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3936,7 +3936,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 39.37 0)
+			(at 247.65 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,7 +3947,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 39.37 0)
+			(at 247.65 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3958,7 +3958,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 39.37 0)
+			(at 247.65 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4065,7 +4065,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+3V3")
-		(at 247.65 49.53 270)
+		(at 247.65 58.42 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4075,7 +4075,7 @@
 		(dnp no)
 		(uuid "4c7c7b4f-08b0-486a-886b-c3afa442e8f2")
 		(property "Reference" "#PWR07"
-			(at 247.65 49.53 0)
+			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4086,7 +4086,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 251.46 49.53 90)
+			(at 251.46 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4097,7 +4097,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 49.53 0)
+			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4108,7 +4108,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 49.53 0)
+			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4119,7 +4119,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\": board-side logic rail from U5 [4]"
-			(at 247.65 49.53 0)
+			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4395,7 +4395,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+HV")
-		(at 382.27 39.37 270)
+		(at 382.27 48.26 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4405,7 +4405,7 @@
 		(dnp no)
 		(uuid "757df120-25d2-4596-af2e-105f0680f766")
 		(property "Reference" "#PWR01"
-			(at 382.27 39.37 0)
+			(at 382.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4416,7 +4416,7 @@
 			)
 		)
 		(property "Value" "+HV"
-			(at 386.08 39.37 90)
+			(at 386.08 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4427,7 +4427,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 39.37 0)
+			(at 382.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4438,7 +4438,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 39.37 0)
+			(at 382.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4449,7 +4449,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 382.27 39.37 0)
+			(at 382.27 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4472,7 +4472,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:+12V")
-		(at 247.65 36.83 270)
+		(at 247.65 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4482,7 +4482,7 @@
 		(dnp no)
 		(uuid "97558427-c682-4315-93fb-b5ebf730fc43")
 		(property "Reference" "#PWR03"
-			(at 247.65 36.83 0)
+			(at 247.65 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4493,7 +4493,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 251.46 36.83 90)
+			(at 251.46 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4504,7 +4504,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 36.83 0)
+			(at 247.65 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4515,7 +4515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 36.83 0)
+			(at 247.65 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4526,7 +4526,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 36.83 0)
+			(at 247.65 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4549,7 +4549,7 @@
 	)
 	(symbol
 		(lib_id "STIM_Rev1:-9V")
-		(at 247.65 44.45 270)
+		(at 247.65 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4559,7 +4559,7 @@
 		(dnp no)
 		(uuid "bbc74db2-d425-41ca-afe6-75a1f1034fa5")
 		(property "Reference" "#PWR06"
-			(at 247.65 44.45 0)
+			(at 247.65 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4570,7 +4570,7 @@
 			)
 		)
 		(property "Value" "-9V"
-			(at 251.46 44.45 90)
+			(at 251.46 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4581,7 +4581,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 44.45 0)
+			(at 247.65 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4592,7 +4592,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 44.45 0)
+			(at 247.65 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4603,7 +4603,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 44.45 0)
+			(at 247.65 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5336,7 +5336,7 @@
 		)
 	)
 	(sheet
-		(at 196.85 34.29)
+		(at 196.85 43.18)
 		(size 40.64 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5353,7 +5353,7 @@
 		)
 		(uuid "5d3b7a1e-2f44-4c0e-9a61-13c0f0e3a0d1")
 		(property "Sheetname" "[22] Power - LV Distribution"
-			(at 196.85 33.21 0)
+			(at 196.85 42.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5367,7 +5367,7 @@
 			)
 		)
 		(property "Sheetfile" "power-lv-distribution.kicad_sch"
-			(at 196.85 55.21 0)
+			(at 196.85 64.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5379,7 +5379,7 @@
 			)
 		)
 		(pin "+12V" passive
-			(at 237.49 36.83 0)
+			(at 237.49 45.72 0)
 			(uuid "9877037e-5571-4a6e-be68-71a578ba4580")
 			(effects
 				(font
@@ -5392,7 +5392,7 @@
 			)
 		)
 		(pin "-12V" passive
-			(at 237.49 39.37 0)
+			(at 237.49 48.26 0)
 			(uuid "15fd4dee-f4b0-4b50-8a89-c6a3cfa0fc56")
 			(effects
 				(font
@@ -5405,7 +5405,7 @@
 			)
 		)
 		(pin "+9V" passive
-			(at 237.49 41.91 0)
+			(at 237.49 50.8 0)
 			(uuid "c994c769-025a-4748-93c3-790860b4f1a3")
 			(effects
 				(font
@@ -5418,7 +5418,7 @@
 			)
 		)
 		(pin "-9V" passive
-			(at 237.49 44.45 0)
+			(at 237.49 53.34 0)
 			(uuid "dfc487e9-7092-4e2d-8672-bb2146401397")
 			(effects
 				(font
@@ -5431,7 +5431,7 @@
 			)
 		)
 		(pin "+5V" passive
-			(at 237.49 46.99 0)
+			(at 237.49 55.88 0)
 			(uuid "22e74e11-5497-4049-9eef-1d4ce5f5efcc")
 			(effects
 				(font
@@ -5444,7 +5444,7 @@
 			)
 		)
 		(pin "+3V3" passive
-			(at 237.49 49.53 0)
+			(at 237.49 58.42 0)
 			(uuid "9a736331-d7c9-4125-a468-58e0c9754914")
 			(effects
 				(font
@@ -5457,7 +5457,7 @@
 			)
 		)
 		(pin "V_ISO5_MON" output
-			(at 237.49 52.07 0)
+			(at 237.49 60.96 0)
 			(uuid "207ea4cc-bd5c-4392-974c-11697acf72a2")
 			(effects
 				(font
@@ -5981,7 +5981,7 @@
 		)
 	)
 	(sheet
-		(at 334.01 34.29)
+		(at 334.01 43.18)
 		(size 38.1 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5998,7 +5998,7 @@
 		)
 		(uuid "a3a00a2e-c646-512b-a4ef-7587689cfda9")
 		(property "Sheetname" "[23] Power - HV Distribution"
-			(at 334.01 33.21 0)
+			(at 334.01 42.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6012,7 +6012,7 @@
 			)
 		)
 		(property "Sheetfile" "power-hv-distribution.kicad_sch"
-			(at 334.01 50.13 0)
+			(at 334.01 59.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6024,7 +6024,7 @@
 			)
 		)
 		(pin "+HV" passive
-			(at 372.11 39.37 0)
+			(at 372.11 48.26 0)
 			(uuid "94187f7c-2fa4-4cbb-b7f4-f83366819a77")
 			(effects
 				(font
@@ -6037,7 +6037,7 @@
 			)
 		)
 		(pin "-HV" passive
-			(at 372.11 44.45 0)
+			(at 372.11 53.34 0)
 			(uuid "3bfca95e-dec7-4c73-8991-5449b26fe18c")
 			(effects
 				(font
@@ -6050,7 +6050,7 @@
 			)
 		)
 		(pin "V_RAILP_MON" output
-			(at 346.71 49.53 270)
+			(at 346.71 58.42 270)
 			(uuid "6c419349-3dc9-4b27-bb07-785a15625fe5")
 			(effects
 				(font
@@ -6063,7 +6063,7 @@
 			)
 		)
 		(pin "V_RAILN_MON" output
-			(at 349.25 49.53 270)
+			(at 349.25 58.42 270)
 			(uuid "0663d610-ad60-4f04-9490-77e19f0ec32d")
 			(effects
 				(font
